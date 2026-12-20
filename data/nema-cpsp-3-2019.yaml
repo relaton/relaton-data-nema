@@ -1,0 +1,54 @@
+---
+id: NEMACPSP32019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cyber Hygiene Best Practices Part 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Cyber Hygiene Best Practices Part 2
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cyber-hygiene-best-practices-part-2
+- type: product_id
+  content: prod_01KK1T3984113E13MQ5D9NA9ZA
+docidentifier:
+- content: NEMA CPSP 3-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 509 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

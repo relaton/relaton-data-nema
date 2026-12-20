@@ -1,0 +1,56 @@
+---
+id: ANSIC78301997S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedure for Use in Preparation
+    of Lamp Space Drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedure for Use in Preparation
+    of Lamp Space Drawings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsprocedure-for-use-in-preparation-of-lamp-space-drawings
+- type: product_id
+  content: prod_01KJWMS646Z8HGYFXHCSEHSCYY
+docidentifier:
+- content: ANSI C78.30-1997 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '44'
+  - type: fileSize
+    content: 2.00 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

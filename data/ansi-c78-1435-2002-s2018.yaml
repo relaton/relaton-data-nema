@@ -1,0 +1,56 @@
+---
+id: ANSIC7814352002S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Projection Lamps—Tungsten Halogen Lamps
+    with G5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Projection Lamps—Tungsten Halogen Lamps
+    with G5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-projection-lampstungsten-halogen-lamps-with-g53-bases
+- type: product_id
+  content: prod_01KJE0BP4QNQ2QWHEH4WTF49K8
+docidentifier:
+- content: ANSI C78.1435-2002 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2004-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 124 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAIA100132024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preventive Maintenance of Industrial Control and Systems Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Preventive Maintenance of Industrial Control and Systems Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/preventive-maintenance-of-industrial-control-and-systems-equipment
+- type: product_id
+  content: prod_01KJK5KCMYNPMN5N0SCTT7429G
+docidentifier:
+- content: NEMA IA 10013-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 96.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

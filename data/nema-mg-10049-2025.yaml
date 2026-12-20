@@ -1,0 +1,56 @@
+---
+id: NEMAMG100492025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Switchgear, Cabling and Over Current Protection Awareness When Installing
+    NEMA Design BE and CE Motors
+  type: title-main
+- language: en
+  script: Latn
+  content: Switchgear, Cabling and Over Current Protection Awareness When Installing
+    NEMA Design BE and CE Motors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/switchgear-cabling-and-over-current-protection-awareness-when-installing-nema-design-be-and-ce-motors
+- type: product_id
+  content: prod_01KJJQACWCBZ9YBJNHCYZTS9PJ
+docidentifier:
+- content: NEMA MG 10049-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 258 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NTCIP22022001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet (TCP/IP and UDP/IP) Transport Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet (TCP/IP and UDP/IP) Transport Profile
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/internet-tcpip-and-udpip-transport-profile
+- type: product_id
+  content: prod_01KJAKWDVT993QTC969G9TRNZ6
+docidentifier:
+- content: NTCIP 2202:2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '58'
+  - type: fileSize
+    content: 361 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMALSD622020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems Approach for Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems Approach for Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/systems-approach-for-lighting
+- type: product_id
+  content: prod_01KJD5J5YHGAJMK2R02Z7R0JHK
+docidentifier:
+- content: NEMA LSD 62-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 200 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

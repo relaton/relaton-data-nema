@@ -1,0 +1,54 @@
+---
+id: WD11
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wiring Devices Frequently Asked Questions
+  type: title-main
+- language: en
+  script: Latn
+  content: Wiring Devices Frequently Asked Questions
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/wiring-devices-frequently-asked-questions
+- type: product_id
+  content: prod_01KJKEYEKWE6NWDMZ754XBJS6C
+docidentifier:
+- content: WD 11
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-04-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 114 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

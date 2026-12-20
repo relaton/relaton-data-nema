@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC2912026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Methods for Electrical Power Insulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Methods for Electrical Power Insulators
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/test-methods-for-electrical-power-insulators
+- type: product_id
+  content: prod_01KVR6WXKSHGQHV6PTEQ69QDXM
+docidentifier:
+- content: ANSI NEMA C29.1-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '37'
+  - type: fileSize
+    content: 704 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

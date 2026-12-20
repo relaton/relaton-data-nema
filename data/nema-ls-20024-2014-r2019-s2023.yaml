@@ -1,0 +1,56 @@
+---
+id: NEMALS200242014R2019S2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Minimizing the Potential of Base Arcing Between Certain Wattage HID Lamps
+    and Lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimizing the Potential of Base Arcing Between Certain Wattage HID Lamps
+    and Lampholders
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/minimizing-the-potential-of-base-arcing-between-certain-wattage-hid-lamps-and-lampholders
+- type: product_id
+  content: prod_01KJD4ZYQ64FAHVZKPWM5GXTZ7
+docidentifier:
+- content: NEMA LS 20024-2014 (R2019, S2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 27.9 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

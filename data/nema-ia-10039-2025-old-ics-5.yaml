@@ -1,0 +1,54 @@
+---
+id: NEMAIA100392025oldICS5
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control Circuit and Pilot Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Control Circuit and Pilot Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/control-circuit-and-pilot-devices
+- type: product_id
+  content: prod_01KJTFZK5YARBJMBE84N0PCKX5
+docidentifier:
+- content: NEMA IA 10039-2025 (old ICS 5)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '67'
+  - type: fileSize
+    content: 0.99 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

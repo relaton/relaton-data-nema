@@ -1,0 +1,56 @@
+---
+id: NEMAXR222006R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality Control Manual Template for Manufacturers of Displays and Workstations
+    Labeled for Final Interpretation in Full-Field Digital Mammography (FFDM)
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality Control Manual Template for Manufacturers of Displays and Workstations
+    Labeled for Final Interpretation in Full-Field Digital Mammography (FFDM)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/quality-control-manual-template-for-manufacturers-of-displays-and-workstations-labeled-for-final-interpretation-in-full-field-digital-mammography-ffdm
+- type: product_id
+  content: prod_01KJZYBDM2FRX51N5B2625QZTW
+docidentifier:
+- content: NEMA XR 22-2006 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 314 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

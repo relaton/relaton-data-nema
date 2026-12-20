@@ -1,0 +1,54 @@
+---
+id: NTCIP12052001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Object Definitions for Closed-Circuit Television (CCTV) Camera Control
+  type: title-main
+- language: en
+  script: Latn
+  content: Object Definitions for Closed-Circuit Television (CCTV) Camera Control
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/object-definitions-for-closed-circuit-television-cctv-camera-control
+- type: product_id
+  content: prod_01KJAQ4CFM94P6WHE8K4S4JBEE
+docidentifier:
+- content: NTCIP 1205:2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '66'
+  - type: fileSize
+    content: 332 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

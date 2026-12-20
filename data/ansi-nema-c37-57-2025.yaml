@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC37572025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Switchgear Metal-Enclosed Interrupter Switchgear
+    Assemblies -Conformance Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Switchgear Metal-Enclosed Interrupter Switchgear
+    Assemblies -Conformance Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-switchgear-metal-enclosed-interrupter-switchgear-assemblies-conformance-testing
+- type: product_id
+  content: prod_01KJZWAAJ3W50K3E83PKD7Y3XT
+docidentifier:
+- content: ANSI NEMA C37.57-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 428 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

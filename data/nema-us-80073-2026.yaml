@@ -1,0 +1,58 @@
+---
+id: NEMAUS800732026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power Measurements Handbook
+  type: title-intro
+- language: en
+  script: Latn
+  content: Second Edition
+  type: title-main
+- language: en
+  script: Latn
+  content: Power Measurements Handbook - Second Edition
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/power-measurements-handbook-second-edition
+- type: product_id
+  content: prod_01KKECP9TGFY7Q4W5JXKDH94JG
+docidentifier:
+- content: NEMA US 80073-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '84'
+  - type: fileSize
+    content: 21,671 KB
+  - type: format
+    content: Hardcopy
+ext:
+  doctype:
+    content: standard
+  flavor: nema

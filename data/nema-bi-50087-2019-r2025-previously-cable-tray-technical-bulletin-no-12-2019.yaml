@@ -1,0 +1,55 @@
+---
+id: NEMABI500872019R2025PreviouslyCableTrayTechnicalBulletinNo122019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Grounding Inspection of Steel and Aluminum Cable Tray Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Grounding Inspection of Steel and Aluminum Cable Tray Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/grounding-inspection-of-steel-and-aluminum-cable-tray-systems
+- type: product_id
+  content: prod_01KJAYS0YDG82HR3PVGQP0GR0J
+docidentifier:
+- content: NEMA BI 50087-2019(R2025)(Previously Cable Tray Technical Bulletin No.
+    12-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 130 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

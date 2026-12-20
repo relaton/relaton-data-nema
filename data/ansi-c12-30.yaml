@@ -1,0 +1,54 @@
+---
+id: ANSIC1230
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Requirements for Metering Devices Equipped with Service Switches
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Requirements for Metering Devices Equipped with Service Switches
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/test-requirements-for-metering-devices-equipped-with-service-switches
+- type: product_id
+  content: prod_01KK1YD8YB68RF69HWMSGPP9AZ
+docidentifier:
+- content: ANSI C12.30
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 246 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

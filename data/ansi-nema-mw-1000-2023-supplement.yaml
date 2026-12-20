@@ -1,0 +1,56 @@
+---
+id: ANSINEMAMW10002023Supplement
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Supplement to ANSI/NEMA MW 1000 Reference Requirements for Round Film-insulated
+    Magnet Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Supplement to ANSI/NEMA MW 1000 Reference Requirements for Round Film-insulated
+    Magnet Wire
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/supplement-to-ansinema-mw-1000-reference-requirements-for-round-film-insulated-magnet-wire
+- type: product_id
+  content: prod_01KJWSQRCSK77P51B0NACWWVCK
+docidentifier:
+- content: ANSI NEMA MW 1000-2023 Supplement
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 1.08 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

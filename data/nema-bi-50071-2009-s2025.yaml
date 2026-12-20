@@ -1,0 +1,54 @@
+---
+id: NEMABI500712009S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Expansion Epoxy-Based Fittings for RTRC Rigid Nonmetallic Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: Expansion Epoxy-Based Fittings for RTRC Rigid Nonmetallic Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/expansion-epoxy-based-fittings-for-rtrc-rigid-nonmetallic-conduit
+- type: product_id
+  content: prod_01KJE1QPGCNJF25ZX5Z3BCCFTC
+docidentifier:
+- content: NEMA BI 50071-2009 (S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 576 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

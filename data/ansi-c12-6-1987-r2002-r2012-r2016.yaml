@@ -1,0 +1,56 @@
+---
+id: ANSIC1261987R2002R2012R2016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Phase-Shifting Devices Used in Metering,
+    Marking and Arrangement of Terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Phase-Shifting Devices Used in Metering,
+    Marking and Arrangement of Terminals
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-phase-shifting-devices-used-in-metering-marking-and-arrangement-of-terminals
+- type: product_id
+  content: prod_01KJK4BYTXWD2GVZAF47TP9WYN
+docidentifier:
+- content: ANSI C12.6-1987 (R2002, R2012, R2016)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 908 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

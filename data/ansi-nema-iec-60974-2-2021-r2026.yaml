@@ -1,0 +1,54 @@
+---
+id: ANSINEMAIEC6097422021R2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Arc Welding Equipment Part 2: Liquid Cooling Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Arc Welding Equipment Part 2: Liquid Cooling Systems'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/arc-welding-equipment-part-2-liquid-cooling-systems
+- type: product_id
+  content: prod_01KRKJP6K9VY6FMH374NVSEG7K
+docidentifier:
+- content: ANSI NEMA IEC 60974-2-2021 (R2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 679 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

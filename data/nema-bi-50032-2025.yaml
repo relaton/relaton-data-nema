@@ -1,0 +1,56 @@
+---
+id: NEMABI500322025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Membrane Penetrations in Fire-rated Wall Assemblies by Electrical Boxes
+    and Similar Penetrating Items Code Requirements, Application and Inspection Guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Membrane Penetrations in Fire-rated Wall Assemblies by Electrical Boxes
+    and Similar Penetrating Items Code Requirements, Application and Inspection Guidance
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/membrane-penetrations-in-fire-rated-wall-assemblies-by-electrical-boxes-and-similar-penetrating-items-code-requirements-application-and-inspection-guidance
+- type: product_id
+  content: prod_01KJJRWRZ95JN27XCT1WEENQMB
+docidentifier:
+- content: NEMA BI 50032 - 2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 191 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

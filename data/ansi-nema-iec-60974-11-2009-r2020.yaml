@@ -1,0 +1,56 @@
+---
+id: ANSINEMAIEC60974112009R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 11: Electrode
+    Holders'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 11: Electrode
+    Holders'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-arc-welding-equipmentpart-11-electrode-holders
+- type: product_id
+  content: prod_01KK1ZKAENW4RGWNH3DJNJBB6K
+docidentifier:
+- content: ANSI/NEMA/IEC 60974-11-2009 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 332 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

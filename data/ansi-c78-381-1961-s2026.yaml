@@ -1,0 +1,54 @@
+---
+id: ANSIC783811961S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for the Designation of Glow Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the Designation of Glow Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/method-for-the-designation-of-glow-lamps
+- type: product_id
+  content: prod_01KQAKKWTE1M0H871P0PXG1WQ9
+docidentifier:
+- content: ANSI C78.381-1961 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 393 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

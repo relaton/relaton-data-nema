@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC12IEC6205662ED4
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 6-2: COSEM Interface Classes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 6-2: COSEM Interface Classes'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-metering-data-exchange-the-dlms-cosem-suite-part-6-2-cosem-interface-classes
+- type: product_id
+  content: prod_01KJBD96R9VHPYXFYET9538VJA
+docidentifier:
+- content: ANSI NEMA C12-IEC 62056-6-2 ED 4
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '579'
+  - type: fileSize
+    content: 8.87 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

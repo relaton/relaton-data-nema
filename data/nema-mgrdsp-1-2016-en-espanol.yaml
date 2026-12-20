@@ -1,0 +1,54 @@
+---
+id: NEMAMGRDSP12016enEspanol
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Micro-redes de alimentación para el sistema eléctrico del siglo 21
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro-redes de alimentación para el sistema eléctrico del siglo 21
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/micro-redes-de-alimentacin-para-el-sistema-elctrico-del-siglo-21
+- type: product_id
+  content: prod_01KJZ7DS6VN5FZWF6K10K2QM56
+docidentifier:
+- content: NEMA MGRDSP 1-2016 (en Espanol)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '37'
+  - type: fileSize
+    content: 4.20 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

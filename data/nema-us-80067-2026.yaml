@@ -1,0 +1,54 @@
+---
+id: NEMAUS800672026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Landscape Analysis of Solid-State Transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Landscape Analysis of Solid-State Transformers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/landscape-analysis-of-solid-state-transformers
+- type: product_id
+  content: prod_01M52PG1M3HFJ1BATR3KMGK794
+docidentifier:
+- content: NEMA US 80067-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 243 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

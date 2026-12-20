@@ -1,0 +1,56 @@
+---
+id: ANSINEMAWC762018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Controlled Impedance Shielded Twisted Pairs in Internal Electrical
+    Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Controlled Impedance Shielded Twisted Pairs in Internal Electrical
+    Cable
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-controlled-impedance-shielded-twisted-pairs-in-internal-electrical-cable
+- type: product_id
+  content: prod_01KJWRG6Y9VR7FM3VM468CF8CW
+docidentifier:
+- content: ANSI/NEMA WC 76-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '35'
+  - type: fileSize
+    content: 448 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

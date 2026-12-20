@@ -1,0 +1,56 @@
+---
+id: NEMABI50031formerlyFB2202026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Fittings for Use with Flexible
+    Electrical Conduit and Cable (Guide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Fittings for Use with Flexible
+    Electrical Conduit and Cable (Guide)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selection-and-installation-guidelines-for-fittings-for-use-with-flexible-electrical-conduit-and-cable-guide
+- type: product_id
+  content: prod_01KTS2X185RA6R3GQ5AC8QWHP4
+docidentifier:
+- content: NEMA BI 50031 (formerly FB 2.20) - 2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '71'
+  - type: fileSize
+    content: 1.23 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

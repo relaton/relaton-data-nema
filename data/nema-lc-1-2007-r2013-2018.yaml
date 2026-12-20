@@ -1,0 +1,56 @@
+---
+id: NEMALC12007R20132018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Procedure for Compatibility of Hearing Aids and Ultrasonic Lighting
+    Control Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Procedure for Compatibility of Hearing Aids and Ultrasonic Lighting
+    Control Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/test-procedure-for-compatibility-of-hearing-aids-and-ultrasonic-lighting-control-devices
+- type: product_id
+  content: prod_01KJDWFQJ3S28P8EXTF3Y7CQ9P
+docidentifier:
+- content: NEMA LC 1-2007 (R2013, 2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 203 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

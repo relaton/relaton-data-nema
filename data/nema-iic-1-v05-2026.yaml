@@ -1,0 +1,56 @@
+---
+id: NEMAIIC1v052026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Imaging and Communications in Security Information Object Definitions
+    (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Imaging and Communications in Security Information Object Definitions
+    (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/digital-imaging-and-communications-in-security-information-object-definitions-2026
+- type: product_id
+  content: prod_01M25RW1RNC242NXW4J982HY2M
+docidentifier:
+- content: NEMA IIC 1 v05-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '415'
+  - type: fileSize
+    content: 9,224 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMABI500272026PreviouslySPD11
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Part 1—Surge Protective Device Specification Guide for Low Voltage Power
+    Distribution Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1—Surge Protective Device Specification Guide for Low Voltage Power
+    Distribution Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/part-1surge-protective-device-specification-guide-for-low-voltage-power-distribution-systems
+- type: product_id
+  content: prod_01KJWVG5RMX9B0GGQFTAPJRPD1
+docidentifier:
+- content: NEMA BI 50027-2026 (Previously SPD1.1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '35'
+  - type: fileSize
+    content: 837 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

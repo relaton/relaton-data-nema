@@ -1,0 +1,56 @@
+---
+id: NEMAXR282018R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Supplemental Requirements for User Information and System Function Related
+    to Dose in CT
+  type: title-main
+- language: en
+  script: Latn
+  content: Supplemental Requirements for User Information and System Function Related
+    to Dose in CT
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/supplemental-requirements-for-user-information-and-system-function-related-to-dose-in-ct
+- type: product_id
+  content: prod_01KJZWYT6BWFCWYX0SF6W8B08Z
+docidentifier:
+- content: NEMA XR-28-2018 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 253 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

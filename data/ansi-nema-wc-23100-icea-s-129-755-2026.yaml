@@ -1,0 +1,56 @@
+---
+id: ANSINEMAWC23100ICEAS1297552026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for High Temperature Instrumentation and Control Cables for the
+    Transmission and Distribution of Low Voltage Electrical Energy
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for High Temperature Instrumentation and Control Cables for the
+    Transmission and Distribution of Low Voltage Electrical Energy
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-high-temperature-instrumentation-and-control-cables-for-the-transmission-and-distribution-of-low-voltage-electrical-energy
+- type: product_id
+  content: prod_01KXDQZKVBVTPS4BK0TG0YT2XW
+docidentifier:
+- content: ANSI/NEMA WC 23100/ICEA S-129-755-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '30'
+  - type: fileSize
+    content: 671 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

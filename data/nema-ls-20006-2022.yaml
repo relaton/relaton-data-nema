@@ -1,0 +1,56 @@
+---
+id: NEMALS200062022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: White Paper on the Usage of LED Lamps in Emergency Lighting Systems Having
+    Remote Capacity
+  type: title-main
+- language: en
+  script: Latn
+  content: White Paper on the Usage of LED Lamps in Emergency Lighting Systems Having
+    Remote Capacity
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/white-paper-on-the-usage-of-led-lamps-in-emergency-lighting-systems-having-remote-capacity
+- type: product_id
+  content: prod_01KJBG5AWH77P4A9Y0QBRT3YNB
+docidentifier:
+- content: NEMA LS 20006 - 2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 105 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAHB700002021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic Receptacle Control—Manufacturer Best Practice Checklist Technical
+    Bulletin
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Receptacle Control—Manufacturer Best Practice Checklist Technical
+    Bulletin
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/automatic-receptacle-controlmanufacturer-best-practice-checklist-technical-bulletin
+- type: product_id
+  content: prod_01KJAY8BY12ZG1YCA6SJJKZ563
+docidentifier:
+- content: NEMA HB 70000-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 309 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

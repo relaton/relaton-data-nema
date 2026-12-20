@@ -1,0 +1,56 @@
+---
+id: ANSIC78522017R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—LED (Light Emitting Diode)
+    Direct Replacement Lamps—Method of Designation
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—LED (Light Emitting Diode)
+    Direct Replacement Lamps—Method of Designation
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsled-light-emitting-diode-direct-replacement-lampsmethod-of-designation
+- type: product_id
+  content: prod_01KJTG6312ZTA0GZ1HFRE5ZST1
+docidentifier:
+- content: ANSI C78.52-2017 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '67'
+  - type: fileSize
+    content: 1.25 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

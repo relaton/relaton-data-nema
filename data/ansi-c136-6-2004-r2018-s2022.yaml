@@ -1,0 +1,56 @@
+---
+id: ANSIC13662004R2018S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Metal
+    Heads and Reflector Assemblies—Mechanical and Optical Interchangeability
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Metal
+    Heads and Reflector Assemblies—Mechanical and Optical Interchangeability
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentmetal-heads-and-reflector-assembliesmechanical-and-optical-interchangeability
+- type: product_id
+  content: prod_01KJE0SWJCSJQ8C7PCBYQAGTQJ
+docidentifier:
+- content: ANSI C136.6-2004 (R2018,S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 163 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMALS200042017R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Understanding the New Fluorescent Ballast Rule EPCA 10 CFR 430
+  type: title-main
+- language: en
+  script: Latn
+  content: Understanding the New Fluorescent Ballast Rule EPCA 10 CFR 430
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/understanding-the-new-fluorescent-ballast-rule-epca-10-cfr-430
+- type: product_id
+  content: prod_01KJD5PJC8WRPN7ABSTN2H661Q
+docidentifier:
+- content: NEMA LS 20004-2017 (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 277 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

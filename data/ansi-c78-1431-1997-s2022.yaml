@@ -1,0 +1,58 @@
+---
+id: ANSIC7814311997S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Slide Projector Lamps, Condensing,
+    Dichroic, Two-inch (51 mm), Integral Reflector, Rim Reference Tungsten-Halogen
+    Lamps with GY 5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Slide Projector Lamps, Condensing,
+    Dichroic, Two-inch (51 mm), Integral Reflector, Rim Reference Tungsten-Halogen
+    Lamps with GY 5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsslide-projector-lamps-condensing-dichroic-two-inch-51-mm-integral-reflector-rim-reference-tungsten-halogen-lamps-with-gy-53-bases
+- type: product_id
+  content: prod_01KJE06WJ3E0K393BGER7QR04H
+docidentifier:
+- content: ANSI C78.1431-1997 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 337 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

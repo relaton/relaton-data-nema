@@ -1,0 +1,54 @@
+---
+id: ANSINEMAZ53542023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Product Safety Signs and Labels
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Product Safety Signs and Labels
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-product-safety-signs-and-labels
+- type: product_id
+  content: prod_01KJTN81GA46DHNSSJ21JV6KDM
+docidentifier:
+- content: ANSI NEMA Z535.4 -2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-12-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '49'
+  - type: fileSize
+    content: '1.27'
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

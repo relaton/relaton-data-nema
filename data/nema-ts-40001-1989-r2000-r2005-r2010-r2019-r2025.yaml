@@ -1,0 +1,54 @@
+---
+id: NEMATS400011989R2000R2005R2010R2019R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic Control Systems (Not Recommended for New Designs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Traffic Control Systems (Not Recommended for New Designs)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/traffic-control-systems-not-recommended-for-new-designs
+- type: product_id
+  content: prod_01KJR0YY3JP0J5DX0EXT020JG7
+docidentifier:
+- content: NEMA TS 40001-1989 (R2000, R2005, R2010, R2019, R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '92'
+  - type: fileSize
+    content: 2.64 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

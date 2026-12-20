@@ -1,0 +1,56 @@
+---
+id: NEMAMITAJSC515002023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Machine Learning Algorithms: Dataset Management Best Practices in Medical
+    Imaging'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Machine Learning Algorithms: Dataset Management Best Practices in Medical
+    Imaging'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/machine-learning-algorithms-dataset-management-best-practices-in-medical-imaging
+- type: product_id
+  content: prod_01KJKEGE99AMWBQA7MWVCTMCH5
+docidentifier:
+- content: NEMA MITA JSC 51500 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 198 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

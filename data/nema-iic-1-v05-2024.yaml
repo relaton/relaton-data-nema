@@ -1,0 +1,56 @@
+---
+id: NEMAIIC1v052024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Imaging and Communications in Security (DICOS) Information Object
+    Definitions (IODs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Imaging and Communications in Security (DICOS) Information Object
+    Definitions (IODs)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/digital-imaging-and-communications-in-security-dicos-information-object-definitions-iods
+- type: product_id
+  content: prod_01KJBE4GRASF99K2KEASKVNTJA
+docidentifier:
+- content: NEMA IIC 1 v05-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '323'
+  - type: fileSize
+    content: 4.44 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

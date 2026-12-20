@@ -1,0 +1,56 @@
+---
+id: NEMABI500572014R2019S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Solvent-Cementing Joints for PVC Rigid Nonmetallic Conduit,
+    Duct, and Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Solvent-Cementing Joints for PVC Rigid Nonmetallic Conduit,
+    Duct, and Fittings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-solvent-cementing-joints-for-pvc-rigid-nonmetallic-conduit-duct-and-fittings
+- type: product_id
+  content: prod_01KJD7JKDDXDQRNENVTH1DVNG3
+docidentifier:
+- content: NEMA BI 50057-2014 (R2019,S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 306 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

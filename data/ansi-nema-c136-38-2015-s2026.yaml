@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC136382015S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Induction Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Induction Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/induction-lighting
+- type: product_id
+  content: prod_01KQFW8CFPQVXT0V2QM2N3FQFY
+docidentifier:
+- content: ANSI NEMA C136.38-2015 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 415 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

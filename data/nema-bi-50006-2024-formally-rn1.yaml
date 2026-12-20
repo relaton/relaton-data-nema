@@ -1,0 +1,56 @@
+---
+id: NEMABI500062024FormallyRN1
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Externally Coated Galvanized Rigid Steel Conduit
+    and Intermediate Metal Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Externally Coated Galvanized Rigid Steel Conduit
+    and Intermediate Metal Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/polyvinyl-chloride-pvc-externally-coated-galvanized-rigid-steel-conduit-and-intermediate-metal-conduit
+- type: product_id
+  content: prod_01KJK30T2WPPEXWDWZ2FJ028V0
+docidentifier:
+- content: NEMA BI-50006 -2024 (Formally RN1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 1.43 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: ANSIC78212022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—PAR and R Shapes
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—PAR and R Shapes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampspar-and-r-shapes
+- type: product_id
+  content: prod_01KJWNJMMRQGT49XQJMQ4EP3PQ
+docidentifier:
+- content: ANSI C78.21-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '44'
+  - type: fileSize
+    content: 4.03 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

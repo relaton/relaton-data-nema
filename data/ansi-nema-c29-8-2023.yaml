@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC2982023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Apparatus,
+    Cap and Pin Type
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Apparatus,
+    Cap and Pin Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-wet-process-porcelain-insulatorsapparatus-cap-and-pin-type
+- type: product_id
+  content: prod_01KK20SXCKSP0NQAW40MDGTDMY
+docidentifier:
+- content: ANSI/NEMA C29.8-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 248 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

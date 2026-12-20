@@ -1,0 +1,56 @@
+---
+id: ANSINEMAIEC6097412019R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 1: Welding Power
+    Sources'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 1: Welding Power
+    Sources'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-arc-welding-equipmentpart-1-welding-power-sources
+- type: product_id
+  content: prod_01KJQHXFYRXBV4KN9ZVGK0WM4E
+docidentifier:
+- content: ANSI/NEMA/IEC 60974-1-2019 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '153'
+  - type: fileSize
+    content: 2.26 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

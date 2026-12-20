@@ -1,0 +1,56 @@
+---
+id: ANSIC136372019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Solid State Light Sources Used in Roadway
+    and Area Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Solid State Light Sources Used in Roadway
+    and Area Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-solid-state-light-sources-used-in-roadway-and-area-lighting
+- type: product_id
+  content: prod_01KJKFS2XBV3MRSM0CY612KD2P
+docidentifier:
+- content: ANSI C136.37-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 271 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

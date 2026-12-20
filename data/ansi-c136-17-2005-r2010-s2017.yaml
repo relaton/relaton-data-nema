@@ -1,0 +1,58 @@
+---
+id: ANSIC136172005R2010S2017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Side-Mounted Luminaires for Horizontal-Burning High-Intensity Discharge Lamps—Mechanical
+    Interchangeability of Refractors
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Side-Mounted Luminaires for Horizontal-Burning High-Intensity Discharge Lamps—Mechanical
+    Interchangeability of Refractors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentenclosed-side-mounted-luminaires-for-horizontal-burning-high-intensity-discharge-lampsmechanical-interchangeability-of-refractors
+- type: product_id
+  content: prod_01KJDY1WKV1MA72Y24A3K9YSVG
+docidentifier:
+- content: ANSI C136.17-2005 (R2010, S2017)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 290 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

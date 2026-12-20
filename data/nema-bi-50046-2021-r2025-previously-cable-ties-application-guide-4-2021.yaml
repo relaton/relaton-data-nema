@@ -1,0 +1,57 @@
+---
+id: NEMABI500462021R2025PreviouslyCableTiesApplicationGuide42021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 4: Application Environments: Electrical Conductor
+    and Temperature Ratings'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 4: Application Environments: Electrical Conductor
+    and Temperature Ratings'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-4-application-environments-electrical-conductor-and-temperature-ratings
+- type: product_id
+  content: prod_01KJBH1XHAKA7W53JQZNYKQJAJ
+docidentifier:
+- content: NEMA BI 50046-2021(R2025) (Previously Cable Ties Application Guide 4 -
+    2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 125 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

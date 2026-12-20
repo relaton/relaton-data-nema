@@ -1,0 +1,56 @@
+---
+id: ANSIC12IEC6205697ED10
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electricity Metering Data Exchange – THE
+    DLMS/COSEM SUITE- Communication Profile for TCP-UDP/IP Networks
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electricity Metering Data Exchange – THE
+    DLMS/COSEM SUITE- Communication Profile for TCP-UDP/IP Networks
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-metering-data-exchange-the-dlmscosem-suite-communication-profile-for-tcp-udpip-networks
+- type: product_id
+  content: prod_01KJZZJ2B6YA42AJ5N55RMCB4E
+docidentifier:
+- content: ANSI C12-IEC 62056-9-7 ED1.0
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '24'
+  - type: fileSize
+    content: 421 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

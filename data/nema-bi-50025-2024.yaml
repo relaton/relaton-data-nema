@@ -1,0 +1,56 @@
+---
+id: NEMABI500252024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Concrete-Tightness of Enclosures, Outlet Boxes, Junction Boxes, and Conduit
+    Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Concrete-Tightness of Enclosures, Outlet Boxes, Junction Boxes, and Conduit
+    Fittings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/concrete-tightness-of-enclosures-outlet-boxes-junction-boxes-and-conduit-fittings
+- type: product_id
+  content: prod_01KJBHFAJ8CSYQC10DKRBWHAN3
+docidentifier:
+- content: NEMA BI-50025-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 447 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

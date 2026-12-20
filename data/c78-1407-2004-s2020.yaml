@@ -1,0 +1,56 @@
+---
+id: C7814072004S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Condenser-Reflector, Four-Pin
+    Prefocus-Base Projection Lamps—Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Condenser-Reflector, Four-Pin
+    Prefocus-Base Projection Lamps—Dimensions
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampscondenser-reflector-four-pin-prefocus-base-projection-lampsdimensions
+- type: product_id
+  content: prod_01KJDZZ3M3FEWXTT8WYDCNP021
+docidentifier:
+- content: C78.1407-2004 (S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 304 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

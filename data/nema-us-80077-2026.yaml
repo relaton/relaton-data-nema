@@ -1,0 +1,54 @@
+---
+id: NEMAUS800772026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BAP for Distributed Energy Resources Supporting IEEE 1547
+  type: title-main
+- language: en
+  script: Latn
+  content: BAP for Distributed Energy Resources Supporting IEEE 1547
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/bap-for-distributed-energy-resources-supporting-ieee-1547
+- type: product_id
+  content: prod_01KVBCS2FPGKMB3HHSYNT1T2D5
+docidentifier:
+- content: NEMA US 80077-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '48'
+  - type: fileSize
+    content: 697 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

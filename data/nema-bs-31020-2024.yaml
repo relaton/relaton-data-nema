@@ -1,0 +1,54 @@
+---
+id: NEMABS310202024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ClimateTalk_2.1 CT-485_API Reference R00
+  type: title-main
+- language: en
+  script: Latn
+  content: ClimateTalk_2.1 CT-485_API Reference R00
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/climatetalk21-ct-485api-reference-r00
+- type: product_id
+  content: prod_01KJWPBSW9XFFB3KZ9VC2RNSDC
+docidentifier:
+- content: NEMA BS 31020-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '41'
+  - type: fileSize
+    content: 435 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

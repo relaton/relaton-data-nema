@@ -1,0 +1,54 @@
+---
+id: NEMABE501042026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data Center Cooling Technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Data Center Cooling Technologies
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/data-center-cooling-technologies
+- type: product_id
+  content: prod_01M4TN662EJWDQTJG009S5JJWS
+docidentifier:
+- content: NEMA BE 50104-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 598 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

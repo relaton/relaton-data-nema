@@ -1,0 +1,54 @@
+---
+id: NEMAUVP22018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Environments Exposure to Ultraviolet Light
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Environments Exposure to Ultraviolet Light
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-environments-exposure-to-ultraviolet-light
+- type: product_id
+  content: prod_01KJAY3AXSK1EASJ89YJ6NZDMQ
+docidentifier:
+- content: NEMA UV P2-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 228 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC13642023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Series
+    Sockets and Series-Socket Receptacles
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Series
+    Sockets and Series-Socket Receptacles
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentseries-sockets-and-series-socket-receptacles
+- type: product_id
+  content: prod_01KJJR8C3BPZ1PGH8MME6DQHWA
+docidentifier:
+- content: ANSI NEMA C136.4-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 325 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

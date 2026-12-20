@@ -1,0 +1,54 @@
+---
+id: ANSINEMAIM60001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Relative Temperature Indices of Industrial Thermosetting Laminates
+  type: title-main
+- language: en
+  script: Latn
+  content: Relative Temperature Indices of Industrial Thermosetting Laminates
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/relative-temperature-indices-of-industrial-thermosetting-laminates
+- type: product_id
+  content: prod_01KJAS9X4TXVX02XQD8BEN8TS7
+docidentifier:
+- content: ANSI/NEMA IM 60001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '74'
+  - type: fileSize
+    content: 7.66 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

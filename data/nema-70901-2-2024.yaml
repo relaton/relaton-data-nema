@@ -1,0 +1,56 @@
+---
+id: NEMA7090122024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 2 Wire & Cable'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 2 Wire & Cable'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-2-wire-cable
+- type: product_id
+  content: prod_01KJK4SRV2V1MVA2TMBA7BH8JT
+docidentifier:
+- content: NEMA 70901-2-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 121 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

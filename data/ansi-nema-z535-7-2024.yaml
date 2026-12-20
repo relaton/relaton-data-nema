@@ -1,0 +1,54 @@
+---
+id: ANSINEMAZ53572024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Product Safety Information in Electronic Media
+  type: title-main
+- language: en
+  script: Latn
+  content: Product Safety Information in Electronic Media
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/product-safety-information-in-electronic-media
+- type: product_id
+  content: prod_01KJWSWRJDW4GY7WS6AJJWK7TZ
+docidentifier:
+- content: ANSI NEMA Z535.7 2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 2.20 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

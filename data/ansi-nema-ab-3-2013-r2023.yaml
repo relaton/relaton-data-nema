@@ -1,0 +1,54 @@
+---
+id: ANSINEMAAB32013R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Molded-Case Circuit Breakers and Their Application
+  type: title-main
+- language: en
+  script: Latn
+  content: Molded-Case Circuit Breakers and Their Application
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/molded-case-circuit-breakers-and-their-application
+- type: product_id
+  content: prod_01KJTHBH0AZ5GBX4W8T7HPQ7M2
+docidentifier:
+- content: ANSI NEMA AB 3 2013 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '59'
+  - type: fileSize
+    content: 2.77 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

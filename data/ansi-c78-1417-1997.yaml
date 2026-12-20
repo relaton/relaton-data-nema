@@ -1,0 +1,58 @@
+---
+id: ANSIC7814171997
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for 1.65 in. (42 mm) Integral Reflector, Rim
+    Reference Projection Lamps with GX5.3 or GY5.3 Bases—Dimensions and Centering
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for 1.65 in. (42 mm) Integral Reflector, Rim
+    Reference Projection Lamps with GX5.3 or GY5.3 Bases—Dimensions and Centering
+    Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-165-in-42-mm-integral-reflector-rim-reference-projection-lamps-with-gx53-or-gy53-basesdimensions-and-centering-systems
+- type: product_id
+  content: prod_01KJ5EEHGHQJ8V2GGR1HV5WQN7
+docidentifier:
+- content: ANSI C78.1417-1997
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '1997-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 322 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

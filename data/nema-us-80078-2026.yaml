@@ -1,0 +1,56 @@
+---
+id: NEMAUS800782026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard on Tolerances for Fasteners and Hardware Used in Photovoltaic
+    Panel Mounting Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard on Tolerances for Fasteners and Hardware Used in Photovoltaic
+    Panel Mounting Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-on-tolerances-for-fasteners-and-hardware-used-in-photovoltaic-panel-mounting-systems
+- type: product_id
+  content: prod_01M91AM5PVT553X1QG7Y9K045N
+docidentifier:
+- content: NEMA US 80078-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 285 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,59 @@
+---
+id: NEMA6232112013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and overview'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products - Part
+    1: Introduction and overview'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-certain-substances-in-electrotechnical-products-part-1-introduction-and-overview
+- type: product_id
+  content: prod_01KK1VW1K61FCW19ECYVVXQ1BK
+docidentifier:
+- content: NEMA 62321-1:2013
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 210 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

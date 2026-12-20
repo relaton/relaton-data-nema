@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC12112024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Instrument Transformers for Revenue Metering
+    10 kV BIL through 350 kV BIL (0.6 kV NSV through 69 kV NSV)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Instrument Transformers for Revenue Metering
+    10 kV BIL through 350 kV BIL (0.6 kV NSV through 69 kV NSV)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-instrument-transformers-for-revenue-metering-10-kv-bil-through-350-kv-bil-06-kv-nsv-through-69-kv-nsv
+- type: product_id
+  content: prod_01KJTK85YK4VCSK4FZ6P9XEA81
+docidentifier:
+- content: ANSI NEMA C12.11-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '51'
+  - type: fileSize
+    content: 2.51 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

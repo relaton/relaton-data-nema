@@ -1,0 +1,54 @@
+---
+id: NEMAIA232005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 3: Programming Languages'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 3: Programming Languages'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/programmable-controllers-plc-part-3-programming-languages
+- type: product_id
+  content: prod_01KJQF41WSE31BJAPQSPRM84AN
+docidentifier:
+- content: NEMA IA 2.3-2005
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2004-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '236'
+  - type: fileSize
+    content: 1.51 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAPB112023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Instructions for Proper Installation, Operation and Maintenance
+    of Panelboards Rated 1000V or Less
+  type: title-main
+- language: en
+  script: Latn
+  content: General Instructions for Proper Installation, Operation and Maintenance
+    of Panelboards Rated 1000V or Less
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/general-instructions-for-proper-installation-operation-and-maintenance-of-panelboards-rated-1000v-or-less
+- type: product_id
+  content: prod_01KJZXH1423T7JJWM1RQJHEWHS
+docidentifier:
+- content: ANSI/NEMA PB 1.1-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 255 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

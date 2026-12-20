@@ -1,0 +1,54 @@
+---
+id: NEMAVSPP32020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Power Quality Monitors: From a Transient Perspective'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power Quality Monitors: From a Transient Perspective'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/power-quality-monitors-from-a-transient-perspective
+- type: product_id
+  content: prod_01KJKCNZCTXTSDWAY006Y88GKM
+docidentifier:
+- content: NEMA VSP P3-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 589 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

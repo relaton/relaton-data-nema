@@ -1,0 +1,54 @@
+---
+id: NEMAICSP1022023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: White Paper Guide on Qualification Testing of Transfer Switches
+  type: title-main
+- language: en
+  script: Latn
+  content: White Paper Guide on Qualification Testing of Transfer Switches
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/white-paper-guide-on-qualification-testing-of-transfer-switches
+- type: product_id
+  content: prod_01KJAY0AZ1JJDTMR7EMYZMS9TQ
+docidentifier:
+- content: NEMA ICS P10.2-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 76.7 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

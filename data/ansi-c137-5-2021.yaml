@@ -1,0 +1,56 @@
+---
+id: ANSIC13752021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems—Energy Reporting Requirements
+    for Lighting Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems—Energy Reporting Requirements
+    for Lighting Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-systemsenergy-reporting-requirements-for-lighting-devices
+- type: product_id
+  content: prod_01KJKFCBTZ2ZFHWYREY8PXPEJN
+docidentifier:
+- content: ANSI C137.5-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 576 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

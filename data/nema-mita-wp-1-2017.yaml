@@ -1,0 +1,56 @@
+---
+id: NEMAMITAWP12017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Computed Tomography Image Quality (CTIQ): Low-Contrast Detectability (LCD)
+    Assessment When Using Dose Reduction Technology'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Computed Tomography Image Quality (CTIQ): Low-Contrast Detectability (LCD)
+    Assessment When Using Dose Reduction Technology'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/computed-tomography-image-quality-ctiq-low-contrast-detectability-lcd-assessment-when-using-dose-reduction-technology
+- type: product_id
+  content: prod_01KK221F3RJ6B8PD2CFFWR7T6F
+docidentifier:
+- content: NEMA/MITA WP 1-2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 701 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

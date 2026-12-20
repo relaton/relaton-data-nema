@@ -1,0 +1,54 @@
+---
+id: NEMAGFCIP12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: GFCI Replacement Recommendation
+  type: title-main
+- language: en
+  script: Latn
+  content: GFCI Replacement Recommendation
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/gfci-replacement-recommendation
+- type: product_id
+  content: prod_01KJD7DHK649T4RS0BC7CWYAKQ
+docidentifier:
+- content: NEMA GFCI P1-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 252 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC136342020R2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Vandal
+    Shields for Roadway and Area Lighting Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Vandal
+    Shields for Roadway and Area Lighting Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentvandal-shields-for-roadway-and-area-lighting-luminaires
+- type: product_id
+  content: prod_01KJJPBHXS55K4HPQEQX8KRHW6
+docidentifier:
+- content: ANSI C136.34-2020 (R2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 126 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

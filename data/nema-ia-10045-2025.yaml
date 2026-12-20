@@ -1,0 +1,56 @@
+---
+id: NEMAIA100452025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: New UL Variable-Frequency Drive Standard and Its Effects on Unit Short
+    Circuit Rating
+  type: title-main
+- language: en
+  script: Latn
+  content: New UL Variable-Frequency Drive Standard and Its Effects on Unit Short
+    Circuit Rating
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/new-ul-variable-frequency-drive-standard-and-its-effects-on-unit-short-circuit-rating
+- type: product_id
+  content: prod_01KJAZB92N6DRGE4MRFASA62TZ
+docidentifier:
+- content: NEMA IA 10045-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 216 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

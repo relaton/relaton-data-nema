@@ -1,0 +1,54 @@
+---
+id: NEMABI500862019R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment Grounding Conductors for Cable Tray Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment Grounding Conductors for Cable Tray Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/equipment-grounding-conductors-for-cable-tray-systems
+- type: product_id
+  content: prod_01KJE1KZNXQFR7ECSPEWTZJ97K
+docidentifier:
+- content: NEMA BI 50086-2019 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 486 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

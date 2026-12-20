@@ -1,0 +1,54 @@
+---
+id: NEMABS310292025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residential Controls—Hot Water Immersion Controls
+  type: title-main
+- language: en
+  script: Latn
+  content: Residential Controls—Hot Water Immersion Controls
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/residential-controlshot-water-immersion-controls
+- type: product_id
+  content: prod_01KJJQ3SRSTBW2N9WSQ0GK2ZGK
+docidentifier:
+- content: NEMA BS 31029-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 239 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

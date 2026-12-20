@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136252025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Ingress
+    Protection (Resistance to Dust, Solid Objects and Moisture) for Luminaire Enclosures
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Ingress
+    Protection (Resistance to Dust, Solid Objects and Moisture) for Luminaire Enclosures
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentingress-protection-resistance-to-dust-solid-objects-and-moisture-for-luminaire-enclosures
+- type: product_id
+  content: prod_01KJK6QSNCTX52MY5WF6NAKBC3
+docidentifier:
+- content: ANSI NEMA C136.25-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 499 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMALSDT832020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Solid-State Lighting Annex: Visual Perception under Energy-Efficient Light
+    Sources—Detection of the Stroboscopic Effect under Low Levels of SVM'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Solid-State Lighting Annex: Visual Perception under Energy-Efficient Light
+    Sources—Detection of the Stroboscopic Effect under Low Levels of SVM'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/solid-state-lighting-annex-visual-perception-under-energy-efficient-light-sourcesdetection-of-the-stroboscopic-effect-under-low-levels-of-svm
+- type: product_id
+  content: prod_01KJD5A7NAPCH6EKKA4MEZ6FQG
+docidentifier:
+- content: NEMA LSD T 83-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 293 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

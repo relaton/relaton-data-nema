@@ -1,0 +1,54 @@
+---
+id: NEMAXR292013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Attributes on CT Equipment Related to Dose Optimization and Management
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Attributes on CT Equipment Related to Dose Optimization and Management
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-attributes-on-ct-equipment-related-to-dose-optimization-and-management
+- type: product_id
+  content: prod_01KJATK2D9G9SRPZSCN8PFXPX8
+docidentifier:
+- content: NEMA XR 29-2013
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2013-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 155 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

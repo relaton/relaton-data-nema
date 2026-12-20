@@ -1,0 +1,56 @@
+---
+id: ANSIC7814501983S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Projection Lamps, Incandescent—Method for
+    Life Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Projection Lamps, Incandescent—Method for
+    Life Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-projection-lamps-incandescentmethod-for-life-testing
+- type: product_id
+  content: prod_01KJ8ZG3S1M1PR2CE9MVNMJE2Y
+docidentifier:
+- content: ANSI C78.1450-1983 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 136 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

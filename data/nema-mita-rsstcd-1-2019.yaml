@@ -1,0 +1,58 @@
+---
+id: NEMAMITARSSTCD12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation Safety Specification and Testing Comparison Document for Medical
+    X-Ray Imaging Devices General Radiography and Fluoroscopy, and Interventional
+    Fluoroscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation Safety Specification and Testing Comparison Document for Medical
+    X-Ray Imaging Devices General Radiography and Fluoroscopy, and Interventional
+    Fluoroscopy
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/radiation-safety-specification-and-testing-comparison-document-for-medical-x-ray-imaging-devices-general-radiography-and-fluoroscopy-and-interventional-fluoroscopy
+- type: product_id
+  content: prod_01KK1RRCDCVC6MZAVDW5X3PAVC
+docidentifier:
+- content: NEMA/MITA RSSTCD 1-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 400 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

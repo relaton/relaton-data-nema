@@ -1,0 +1,54 @@
+---
+id: NEMAUS800282023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gauging and Measuring in ANSI/NEMA C29 Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Gauging and Measuring in ANSI/NEMA C29 Standards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/gauging-and-measuring-in-ansinema-c29-standards
+- type: product_id
+  content: prod_01KK1SNB9VX8AHGTJ9SQ4HYN4H
+docidentifier:
+- content: NEMA US 80028 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 1.36 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

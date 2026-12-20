@@ -1,0 +1,54 @@
+---
+id: ANSINEMAEN102502026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enclosures for Electrical Equipment (1,000 Volts Maximum) (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Enclosures for Electrical Equipment (1,000 Volts Maximum) (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/enclosures-for-electrical-equipment-1000-volts-maximum-2026
+- type: product_id
+  content: prod_01M3A91R7SCAF3D0NVMHGH63ED
+docidentifier:
+- content: ANSI/NEMA EN 10250-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '62'
+  - type: fileSize
+    content: 1 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

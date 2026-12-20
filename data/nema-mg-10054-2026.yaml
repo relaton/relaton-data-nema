@@ -1,0 +1,54 @@
+---
+id: NEMAMG100542026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Summary of US DOE Energy Conservation Regulations for Electric Motors
+  type: title-main
+- language: en
+  script: Latn
+  content: Summary of US DOE Energy Conservation Regulations for Electric Motors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/summary-of-us-doe-energy-conservation-regulations-for-electric-motors
+- type: product_id
+  content: prod_01KK2JVJRBXDNH0JN3NMNYDKMA
+docidentifier:
+- content: NEMA MG 10054-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 537 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

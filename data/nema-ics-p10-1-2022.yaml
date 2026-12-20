@@ -1,0 +1,54 @@
+---
+id: NEMAICSP1012022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clarification of Access Requirements for Service-Rated Transfer Switches
+  type: title-main
+- language: en
+  script: Latn
+  content: Clarification of Access Requirements for Service-Rated Transfer Switches
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/clarification-of-access-requirements-for-service-rated-transfer-switches
+- type: product_id
+  content: prod_01KJ90ZFX638ECE6SKS3DXJ2V7
+docidentifier:
+- content: NEMA ICS P10.1-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-01-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '2'
+  - type: fileSize
+    content: 47.2 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

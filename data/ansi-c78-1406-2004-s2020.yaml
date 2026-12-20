@@ -1,0 +1,56 @@
+---
+id: ANSIC7814062004S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—P28 Single-Contact Medium
+    Prefocus-Based Projection Lamps for Base-Down Operation—Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—P28 Single-Contact Medium
+    Prefocus-Based Projection Lamps for Base-Down Operation—Dimensions
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsp28-single-contact-medium-prefocus-based-projection-lamps-for-base-down-operationdimensions
+- type: product_id
+  content: prod_01KJDXZ2JRWX5RCAET3WVS5GBE
+docidentifier:
+- content: ANSI C78.1406-2004(S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 413 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

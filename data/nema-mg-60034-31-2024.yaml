@@ -1,0 +1,56 @@
+---
+id: NEMAMG60034312024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for the Selection of Motors Including Constant and Variable
+    Speed Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the Selection of Motors Including Constant and Variable
+    Speed Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-the-selection-of-motors-including-constant-and-variable-speed-applications
+- type: product_id
+  content: prod_01KJ690F4JFYMPBPT17BMPE9BT
+docidentifier:
+- content: NEMA MG 60034-31-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '72'
+  - type: fileSize
+    content: 2.12 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

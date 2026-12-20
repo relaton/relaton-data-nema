@@ -1,0 +1,56 @@
+---
+id: NEMA7090152025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 5 Variable Frequency Drives'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 5 Variable Frequency Drives'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-5-variable-frequency-drives
+- type: product_id
+  content: prod_01KK21S9SES7Q5GW8Y2MFP596P
+docidentifier:
+- content: NEMA 70901-5-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 416 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

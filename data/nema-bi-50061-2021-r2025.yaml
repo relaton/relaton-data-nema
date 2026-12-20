@@ -1,0 +1,54 @@
+---
+id: NEMABI500612021R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Installation Guidelines for Surface Nonmetallic Raceway
+  type: title-main
+- language: en
+  script: Latn
+  content: Installation Guidelines for Surface Nonmetallic Raceway
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/installation-guidelines-for-surface-nonmetallic-raceway
+- type: product_id
+  content: prod_01KJZZZC667A0S6CPV6XR8CVCB
+docidentifier:
+- content: NEMA BI 50061-2021(R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 520 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

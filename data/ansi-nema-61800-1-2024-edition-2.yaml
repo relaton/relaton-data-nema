@@ -1,0 +1,56 @@
+---
+id: ANSINEMA6180012024Edition2
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems, Part 1: General Requirements—Rating
+    Specifications for Low Voltage Adjustable-Speed DC Power Drive Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems, Part 1: General Requirements—Rating
+    Specifications for Low Voltage Adjustable-Speed DC Power Drive Systems'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/adjustable-speed-electrical-power-drive-systems-part-1-general-requirementsrating-specifications-for-low-voltage-adjustable-speed-dc-power-drive-systems
+- type: product_id
+  content: prod_01KJQJBDA13C0D325C1CNGFJRE
+docidentifier:
+- content: ANSI NEMA 61800-1-2024 Edition 2
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '148'
+  - type: fileSize
+    content: 5.55 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAIA1004232024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Safety Bulletin: NEMA Safety Considerations for Residential Transfer Equipment
+    and Residential Transfer Switches'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety Bulletin: NEMA Safety Considerations for Residential Transfer Equipment
+    and Residential Transfer Switches'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safety-bulletin-nema-safety-considerations-for-residential-transfer-equipment-and-residential-transfer-switches
+- type: product_id
+  content: prod_01KJBFY85QM8XY49SJMKW4A4XV
+docidentifier:
+- content: NEMA IA 10042-3-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 32 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

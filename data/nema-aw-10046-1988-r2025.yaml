@@ -1,0 +1,54 @@
+---
+id: NEMAAW100461988R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Arc-Welding Power Sources
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Arc-Welding Power Sources
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-arc-welding-power-sources
+- type: product_id
+  content: prod_01KJTGP9V8QPCCQK0PF47E15DH
+docidentifier:
+- content: NEMA AW 10046-1988 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '61'
+  - type: fileSize
+    content: 718 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

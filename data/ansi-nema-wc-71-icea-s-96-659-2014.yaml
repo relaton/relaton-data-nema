@@ -1,0 +1,56 @@
+---
+id: ANSINEMAWC71ICEAS966592014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Nonshielded Cables Rated 2001-5000 V for Use in the Distribution
+    of Electric Energy
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Nonshielded Cables Rated 2001-5000 V for Use in the Distribution
+    of Electric Energy
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-nonshielded-cables-rated-2001-5000-v-for-use-in-the-distribution-of-electric-energy
+- type: product_id
+  content: prod_01KJTEDQ5BYJFV541BNNXQGMNZ
+docidentifier:
+- content: ANSI/NEMA WC 71/ICEA S-96-659-2014
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-08-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '81'
+  - type: fileSize
+    content: 845 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

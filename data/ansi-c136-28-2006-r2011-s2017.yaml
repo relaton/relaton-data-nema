@@ -1,0 +1,56 @@
+---
+id: ANSIC136282006R2011S2017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Glass
+    Lenses Used in Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Glass
+    Lenses Used in Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentglass-lenses-used-in-luminaires
+- type: product_id
+  content: prod_01KJJR64C29PVBH0VGJ58H94JM
+docidentifier:
+- content: ANSI C136.28-2006 (R2011, S2017)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 81.3 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

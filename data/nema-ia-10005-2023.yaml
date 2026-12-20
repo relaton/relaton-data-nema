@@ -1,0 +1,56 @@
+---
+id: NEMAIA100052023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide on the Selection of Isolating Switches and Breakers for Fire Pump
+    Control Circuits for Different Classifications of Motor Efficiencies
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide on the Selection of Isolating Switches and Breakers for Fire Pump
+    Control Circuits for Different Classifications of Motor Efficiencies
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-on-the-selection-of-isolating-switches-and-breakers-for-fire-pump-control-circuits-for-different-classifications-of-motor-efficiencies
+- type: product_id
+  content: prod_01KK1Z33J4V7QHMGHEJNQQ869P
+docidentifier:
+- content: NEMA IA 10005-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 541 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMASG800912026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CMP-9 Considerations for Medium-Voltage Equipment Listing Requirements
+    and Voltage Transformer Primary Fuse Protection in 2029 NEC
+  type: title-main
+- language: en
+  script: Latn
+  content: CMP-9 Considerations for Medium-Voltage Equipment Listing Requirements
+    and Voltage Transformer Primary Fuse Protection in 2029 NEC
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cmp-9-considerations-for-medium-voltage-equipment-listing-requirements-and-voltage-transformer-primary-fuse-protection-in-2029-nec
+- type: product_id
+  content: prod_01M5JMQ73ZJ0398JARJ8Z49RK0
+docidentifier:
+- content: NEMA SG 80091-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 197 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

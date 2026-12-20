@@ -1,0 +1,56 @@
+---
+id: ANSIC12202015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electricity Meters—0.2 and 0.5 Accuracy
+    Classes
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electricity Meters—0.2 and 0.5 Accuracy
+    Classes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-meters02-and-05-accuracy-classes
+- type: product_id
+  content: prod_01KJTMBXCZB3HYA1HRZD8T4GXA
+docidentifier:
+- content: ANSI C12.20-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-04-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '49'
+  - type: fileSize
+    content: 655 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

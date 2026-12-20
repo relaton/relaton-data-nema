@@ -1,0 +1,56 @@
+---
+id: NEMA6180022023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems, Part 2: General Requirements—Rating
+    Specifications for Low Voltage Adjustable Frequency AC Power Drive Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems, Part 2: General Requirements—Rating
+    Specifications for Low Voltage Adjustable Frequency AC Power Drive Systems'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/adjustable-speed-electrical-power-drive-systems-part-2-general-requirementsrating-specifications-for-low-voltage-adjustable-frequency-ac-power-drive-systems
+- type: product_id
+  content: prod_01KJQQNJ8FRP8J1YJ3727ZWA0Y
+docidentifier:
+- content: NEMA 61800-2-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '129'
+  - type: fileSize
+    content: 3.71 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

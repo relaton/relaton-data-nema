@@ -1,0 +1,58 @@
+---
+id: NEMAFB2102021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Fittings for Use with Non-Flexible
+    Electrical Metal Conduit or Tubing (Rigid Metal Conduit, Intermediate Metal Conduit
+    and Electrical Metallic Tubing)
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Fittings for Use with Non-Flexible
+    Electrical Metal Conduit or Tubing (Rigid Metal Conduit, Intermediate Metal Conduit
+    and Electrical Metallic Tubing)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selection-and-installation-guidelines-for-fittings-for-use-with-non-flexible-electrical-metal-conduit-or-tubing-rigid-metal-conduit-intermediate-metal-conduit-and-electrical-metallic-tubing
+- type: product_id
+  content: prod_01KJWST77CK8Q2GE7HZ65CDBMG
+docidentifier:
+- content: NEMA FB 2.10-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: '1.36'
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

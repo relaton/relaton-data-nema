@@ -1,0 +1,54 @@
+---
+id: ANSINEMAMG000012024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Motors and Generators
+  type: title-main
+- language: en
+  script: Latn
+  content: Motors and Generators
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/motors-and-generators
+- type: product_id
+  content: prod_01KJBCEGYJ86JCB8Z51ZCP0WBB
+docidentifier:
+- content: ANSI NEMA MG 00001-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '662'
+  - type: fileSize
+    content: 23.5 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

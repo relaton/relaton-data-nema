@@ -1,0 +1,56 @@
+---
+id: NEMAEES12018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Potential Impacts of Rebound Effects on Energy Efficiency Measures
+    Forecasted for Power Drive Systems and High Efficiency Electric Motors
+  type: title-main
+- language: en
+  script: Latn
+  content: The Potential Impacts of Rebound Effects on Energy Efficiency Measures
+    Forecasted for Power Drive Systems and High Efficiency Electric Motors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/the-potential-impacts-of-rebound-effects-on-energy-efficiency-measures-forecasted-for-power-drive-systems-and-high-efficiency-electric-motors
+- type: product_id
+  content: prod_01KJDSWSQMBGW5Q01XQVRY4H8Y
+docidentifier:
+- content: NEMA EE S1-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 338 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

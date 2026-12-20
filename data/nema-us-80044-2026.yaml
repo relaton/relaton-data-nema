@@ -1,0 +1,56 @@
+---
+id: NEMAUS800442026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Suspension and Post Type Insulators for Electric Power Overhead Lines General
+    Use Information (Guide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Suspension and Post Type Insulators for Electric Power Overhead Lines General
+    Use Information (Guide)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/suspension-and-post-type-insulators-for-electric-power-overhead-lines-general-use-information-guide
+- type: product_id
+  content: prod_01KTQ24XEN9TD3V39X16K7NCYX
+docidentifier:
+- content: NEMA US 80044-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 344 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

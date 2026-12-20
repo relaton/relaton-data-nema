@@ -1,0 +1,54 @@
+---
+id: NEMACPSP52023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: End User Risk Assessment Template
+  type: title-main
+- language: en
+  script: Latn
+  content: End User Risk Assessment Template
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/end-user-risk-assessment-template
+- type: product_id
+  content: prod_01KJDYTSXSMZJR3J3APFPFV3VB
+docidentifier:
+- content: NEMA CPSP 5-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 132 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

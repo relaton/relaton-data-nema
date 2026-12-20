@@ -1,0 +1,54 @@
+---
+id: ANSIIEC624302010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmentally Conscious Design for Electrical and Electronic Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmentally Conscious Design for Electrical and Electronic Products
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/environmentally-conscious-design-for-electrical-and-electronic-products
+- type: product_id
+  content: prod_01KJWVQBFB45J2GEGTDKTRG8ZR
+docidentifier:
+- content: ANSI/IEC 62430-2010
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 518 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

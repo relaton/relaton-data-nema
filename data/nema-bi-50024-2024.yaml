@@ -1,0 +1,56 @@
+---
+id: NEMABI500242024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection of Receptacle Outlets in Wet Locations According to the National
+    Electrical Code® (NEC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection of Receptacle Outlets in Wet Locations According to the National
+    Electrical Code® (NEC)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/protection-of-receptacle-outlets-in-wet-locations-according-to-the-national-electrical-code-nec
+- type: product_id
+  content: prod_01KJK5NPAP1ABM8A6RKB86SDHH
+docidentifier:
+- content: NEMA BI 50024-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 718 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

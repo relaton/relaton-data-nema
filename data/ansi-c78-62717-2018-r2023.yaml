@@ -1,0 +1,56 @@
+---
+id: ANSIC78627172018R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps— LED Modules for General
+    Lighting—Performance Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps— LED Modules for General
+    Lighting—Performance Requirements
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lamps-led-modules-for-general-lightingperformance-requirements
+- type: product_id
+  content: prod_01KJDXWSG96DZNXWA51RB0N5TZ
+docidentifier:
+- content: ANSI C78.62717-2018 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 85.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

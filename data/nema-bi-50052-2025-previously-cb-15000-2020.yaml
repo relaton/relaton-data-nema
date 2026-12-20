@@ -1,0 +1,54 @@
+---
+id: NEMABI500522025PreviouslyCB150002020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metal Cable Bus Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal Cable Bus Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/metal-cable-bus-systems
+- type: product_id
+  content: prod_01KJK5DK62M0N677FTN08EMABM
+docidentifier:
+- content: NEMA BI 50052-2025 (Previously CB 15000-2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 287 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

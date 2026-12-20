@@ -1,0 +1,54 @@
+---
+id: NEMALS200202023PreviouslyLE42012R2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recessed Luminaires, Ceiling Compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Recessed Luminaires, Ceiling Compatibility
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/recessed-luminaires-ceiling-compatibility
+- type: product_id
+  content: prod_01KJZX4027PF090FBZFRCEM8TT
+docidentifier:
+- content: NEMA LS 20020-2023 (Previously LE-4-2012 (R2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 414 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC12102024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Physical Aspects of Watthour Meters—Safety
+    Standard
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Physical Aspects of Watthour Meters—Safety
+    Standard
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-physical-aspects-of-watthour-meterssafety-standard
+- type: product_id
+  content: prod_01KJTF379A8GCGAFHCEWZHKQ45
+docidentifier:
+- content: ANSI NEMA C12.10-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '72'
+  - type: fileSize
+    content: 4.56 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMA7090192026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt.9 Low Voltage General Purpose Transformers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt.9 Low Voltage General Purpose Transformers'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt9-low-voltage-general-purpose-transformers
+- type: product_id
+  content: prod_01KM0VRFPBYYXWQWWB0BE9XJ4E
+docidentifier:
+- content: NEMA 70901-9-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 243 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

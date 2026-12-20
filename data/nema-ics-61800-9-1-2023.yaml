@@ -1,0 +1,65 @@
+---
+id: NEMAICS61800912023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable Speed Electrical Power Drives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 9-1 Ecodesign for power drive systems, motor starters, power electronics
+    and their driven applications
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for setting energy standards for power driven equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: Adjustable Speed Electrical Power Drives - Part 9-1 Ecodesign for power
+    drive systems, motor starters, power electronics and their driven applications
+    - General requirements for setting energy standards for power driven equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/adjustable-speed-electrical-power-drives-part-9-1-ecodesign-for-power-drive-systems-motor-starters-power-electronics-and-their-driven-applications-general-requirements-for-setting-energy-standards-for-power-driven-equipment
+- type: product_id
+  content: prod_01KJWSH3MCC4732123WED13A48
+docidentifier:
+- content: NEMA ICS 61800-9-1-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '33'
+  - type: fileSize
+    content: 1.04 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

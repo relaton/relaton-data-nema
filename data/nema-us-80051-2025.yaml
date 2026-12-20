@@ -1,0 +1,54 @@
+---
+id: NEMAUS800512025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A NEMA Guide for Plan Review and Inspections of BESS Installations
+  type: title-main
+- language: en
+  script: Latn
+  content: A NEMA Guide for Plan Review and Inspections of BESS Installations
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/a-nema-guide-for-plan-review-and-inspections-of-bess-installations
+- type: product_id
+  content: prod_01KJJQQAPB6AVXTX7XJN58AGH4
+docidentifier:
+- content: NEMA US 80051-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 500 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

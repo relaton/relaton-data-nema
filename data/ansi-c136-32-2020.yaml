@@ -1,0 +1,58 @@
+---
+id: ANSIC136322020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Setback Luminaires and Directional Floodlights for High-Intensity Discharge (HID)
+    Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Setback Luminaires and Directional Floodlights for High-Intensity Discharge (HID)
+    Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentenclosed-setback-luminaires-and-directional-floodlights-for-high-intensity-discharge-hid-lamps
+- type: product_id
+  content: prod_01KJJR3R5S4Z22YR8DXPR47KZ2
+docidentifier:
+- content: ANSI C136.32-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 248 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

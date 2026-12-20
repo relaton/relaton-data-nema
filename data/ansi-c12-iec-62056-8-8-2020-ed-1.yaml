@@ -1,0 +1,63 @@
+---
+id: ANSIC12IEC62056882020ED1
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-8: Communication profile for ISO/IEC 14908 series networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-8:
+    Communication profile for ISO/IEC 14908 series networks'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electricity-metering-data-exchange-the-dlmscosem-suite-part-8-8-communication-profile-for-isoiec-14908-series-networks
+- type: product_id
+  content: prod_01KJQZ43633XZNJWRGD51QPEZ6
+docidentifier:
+- content: ANSI C12 IEC 62056-8-8 2020 ED 1
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '113'
+  - type: fileSize
+    content: 1.57 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

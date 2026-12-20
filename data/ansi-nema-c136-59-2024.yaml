@@ -1,0 +1,59 @@
+---
+id: ANSINEMAC136592024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Co-Location Multiuse Poles
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment - Co-Location
+    Multiuse Poles
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipment-co-location-multiuse-poles
+- type: product_id
+  content: prod_01KJK4G7ZFBYHNJ8RD77JQQ60M
+docidentifier:
+- content: ANSI NEMA C136.59-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 310 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

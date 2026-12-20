@@ -1,0 +1,56 @@
+---
+id: ANSIC136182023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard For Roadway and Area Lighting Equipment—High-Mast
+    Side-Mounted Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard For Roadway and Area Lighting Equipment—High-Mast
+    Side-Mounted Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmenthigh-mast-side-mounted-luminaires
+- type: product_id
+  content: prod_01KJJP380NSQD11W4DWT9734KX
+docidentifier:
+- content: ANSI C136.18-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 113 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

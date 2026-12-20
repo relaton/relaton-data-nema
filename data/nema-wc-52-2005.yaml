@@ -1,0 +1,54 @@
+---
+id: NEMAWC522005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-Temperature and Electronic Insulated Wire, Impulse Dielectric Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: High-Temperature and Electronic Insulated Wire, Impulse Dielectric Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/high-temperature-and-electronic-insulated-wire-impulse-dielectric-testing
+- type: product_id
+  content: prod_01KJAKB80CAW3E9JPJCXPN8Y05
+docidentifier:
+- content: NEMA WC 52-2005
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2005-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 193 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,61 @@
+---
+id: NEMA6232152013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Cadmium, lead and chromium in polymers and electronics and cadmium
+    and lead in metals by AAS, AFS, ICP-OES and ICP-MS'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products - Part
+    5: Cadmium, lead and chromium in polymers and electronics and cadmium and lead
+    in metals by AAS, AFS, ICP-OES and ICP-MS'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-certain-substances-in-electrotechnical-products-part-5-cadmium-lead-and-chromium-in-polymers-and-electronics-and-cadmium-and-lead-in-metals-by-aas-afs-icp-oes-and-icp-ms
+- type: product_id
+  content: prod_01KJWWFMFHZ16HPD3HNFF6QDCZ
+docidentifier:
+- content: NEMA 62321-5:2013
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '80'
+  - type: fileSize
+    content: 754 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

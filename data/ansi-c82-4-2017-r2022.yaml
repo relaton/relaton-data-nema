@@ -1,0 +1,56 @@
+---
+id: ANSIC8242017R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—Ballasts for High-Intensity
+    Discharge and Low-Pressure Sodium (LPS) Lamps (Multiple-Supply Type)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—Ballasts for High-Intensity
+    Discharge and Low-Pressure Sodium (LPS) Lamps (Multiple-Supply Type)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lamp-ballastsballasts-for-high-intensity-discharge-and-low-pressure-sodium-lps-lamps-multiple-supply-type
+- type: product_id
+  content: prod_01KJKDGEGVR5A3RT5F9DJQXK1G
+docidentifier:
+- content: ANSI C82.4-2017 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 298 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

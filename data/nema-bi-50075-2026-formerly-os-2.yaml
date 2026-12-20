@@ -1,0 +1,54 @@
+---
+id: NEMABI500752026FormerlyOS2
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nonmetallic Outlet Boxes, Device Boxes, Covers and Box Supports
+  type: title-main
+- language: en
+  script: Latn
+  content: Nonmetallic Outlet Boxes, Device Boxes, Covers and Box Supports
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nonmetallic-outlet-boxes-device-boxes-covers-and-box-supports
+- type: product_id
+  content: prod_01KJWMX05TAWXZQG50AFV05SE9
+docidentifier:
+- content: NEMA BI-50075 - 2026 (Formerly OS 2)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '46'
+  - type: fileSize
+    content: 1.63 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAWC230611992S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transfer Impedance Testing (stabilized maintenance of ANSI/NEMA WC 61-1992
+    (R2020))
+  type: title-main
+- language: en
+  script: Latn
+  content: Transfer Impedance Testing (stabilized maintenance of ANSI/NEMA WC 61-1992
+    (R2020))
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/transfer-impedance-testing-stabilized-maintenance-of-ansinema-wc-61-1992-r2020
+- type: product_id
+  content: prod_01KV91QZ5WDE9NDCGV4FKF1MPJ
+docidentifier:
+- content: ANSI NEMA WC 23061-1992 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 504 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

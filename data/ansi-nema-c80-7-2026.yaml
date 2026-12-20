@@ -1,0 +1,58 @@
+---
+id: ANSINEMAC8072026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: For Electrical Metallic Tubing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aluminum and Stainless Steel
+  type: title-main
+- language: en
+  script: Latn
+  content: For Electrical Metallic Tubing - Aluminum and Stainless Steel
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/for-electrical-metallic-tubing-aluminum-and-stainless-steel
+- type: product_id
+  content: prod_01KP6J77TNR4E7TTT7H8K5GEK5
+docidentifier:
+- content: ANSI NEMA C80.7-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 329 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMALSD22012R2016S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wiring Requirements for T8 Lamps with Instant-Start Ballasts
+  type: title-main
+- language: en
+  script: Latn
+  content: Wiring Requirements for T8 Lamps with Instant-Start Ballasts
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/wiring-requirements-for-t8-lamps-with-instant-start-ballasts
+- type: product_id
+  content: prod_01KJD5VANERPY0Z7PC20C5PGZV
+docidentifier:
+- content: NEMA LSD 2-2012 (R2016, S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 1.09 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

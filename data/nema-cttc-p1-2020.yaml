@@ -1,0 +1,56 @@
+---
+id: NEMACTTCP12020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Ties and Fixing Devices for Electrical Installations—Type Classification
+    Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Ties and Fixing Devices for Electrical Installations—Type Classification
+    Guide
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-and-fixing-devices-for-electrical-installationstype-classification-guide
+- type: product_id
+  content: prod_01KJK76G8SXHAGZN8EVJ3ANRHA
+docidentifier:
+- content: NEMA CTTC P1-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 486 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

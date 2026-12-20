@@ -1,0 +1,58 @@
+---
+id: ANSIC786043212007S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electric Lamps—Incandescent Lamps—Safety
+    Specifications, Part 1: Tungsten Filament Lamps for Domestic and Similar General
+    Lighting Purposes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electric Lamps—Incandescent Lamps—Safety
+    Specifications, Part 1: Tungsten Filament Lamps for Domestic and Similar General
+    Lighting Purposes'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsincandescent-lampssafety-specifications-part-1-tungsten-filament-lamps-for-domestic-and-similar-general-lighting-purposes
+- type: product_id
+  content: prod_01KJDTH67D41TNRFP7DBYVVPHS
+docidentifier:
+- content: ANSI C78.60432:1-2007 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-09-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 130 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

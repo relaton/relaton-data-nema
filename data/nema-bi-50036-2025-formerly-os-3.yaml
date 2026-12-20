@@ -1,0 +1,54 @@
+---
+id: NEMABI500362025FormerlyOS3
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Electrical Outlet Boxes
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines for Electrical Outlet Boxes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selection-and-installation-guidelines-for-electrical-outlet-boxes
+- type: product_id
+  content: prod_01KJTP8G26X9A67XQKAH27B44G
+docidentifier:
+- content: NEMA BI 50036-2025 (Formerly OS 3)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '46'
+  - type: fileSize
+    content: 1.12 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

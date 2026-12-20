@@ -1,0 +1,54 @@
+---
+id: NEMABS310322025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residential Controls–Electrical Wall-Mounted Room Thermostats
+  type: title-main
+- language: en
+  script: Latn
+  content: Residential Controls–Electrical Wall-Mounted Room Thermostats
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/residential-controlselectrical-wall-mounted-room-thermostats
+- type: product_id
+  content: prod_01KJZVFVX2GTGES95ZW13EZP4F
+docidentifier:
+- content: NEMA BS 31032-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 437 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

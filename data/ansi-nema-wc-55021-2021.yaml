@@ -1,0 +1,54 @@
+---
+id: ANSINEMAWC550212021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Military Internal Electrical Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Military Internal Electrical Cable
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-military-internal-electrical-cable
+- type: product_id
+  content: prod_01KJZV23N96AN0HB124626HCWZ
+docidentifier:
+- content: ANSI/NEMA WC 55021-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '29'
+  - type: fileSize
+    content: 383 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,58 @@
+---
+id: ANSIC7814202001S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Microfilm Projection Lamps—2 in. (51 mm)
+    Dichroic Coated Integral Reflector, Rim Reference Tungsten Halogen Lamps with
+    GX5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Microfilm Projection Lamps—2 in. (51 mm)
+    Dichroic Coated Integral Reflector, Rim Reference Tungsten Halogen Lamps with
+    GX5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-microfilm-projection-lamps2-in-51-mm-dichroic-coated-integral-reflector-rim-reference-tungsten-halogen-lamps-with-gx53-bases
+- type: product_id
+  content: prod_01KJKDK3XF5T8EVEZ2S0B3KP4A
+docidentifier:
+- content: ANSI C78.1420-2001 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 161 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

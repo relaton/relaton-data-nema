@@ -1,0 +1,58 @@
+---
+id: ANSINEMASM310009
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Submeters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Commissioning and Field Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Submeters - Commissioning and Field Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-submeters-commissioning-and-field-testing
+- type: product_id
+  content: prod_01KQZE3P0V7S69X0S00BCBQDSJ
+docidentifier:
+- content: ANSI/NEMA SM 31000-9
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 958 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

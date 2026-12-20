@@ -1,0 +1,56 @@
+---
+id: ANSIC78LL32003S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedures for High Intensity
+    Discharge Lamp Sample Preparation and the Toxicity Characteristic Leaching Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedures for High Intensity
+    Discharge Lamp Sample Preparation and the Toxicity Characteristic Leaching Procedure
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsprocedures-for-high-intensity-discharge-lamp-sample-preparation-and-the-toxicity-characteristic-leaching-procedure
+- type: product_id
+  content: prod_01KJJNKFYB7CF6462BP4DG7NFV
+docidentifier:
+- content: ANSI C78.LL 3-2003 (S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 211 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

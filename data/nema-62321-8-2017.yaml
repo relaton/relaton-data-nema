@@ -1,0 +1,63 @@
+---
+id: NEMA6232182017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Phthalates in polymers by gas chromatography-mass spectrometry
+    (GC-MS), gas chromatography-mass spectrometry using a pyrolyzer/thermal desorption
+    accessory (Py-TD-GC-MS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products - Part
+    8: Phthalates in polymers by gas chromatography-mass spectrometry (GC-MS), gas
+    chromatography-mass spectrometry using a pyrolyzer/thermal desorption accessory
+    (Py-TD-GC-MS)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-certain-substances-in-electrotechnical-products-part-8-phthalates-in-polymers-by-gas-chromatography-mass-spectrometry-gc-ms-gas-chromatography-mass-spectrometry-using-a-pyrolyzerthermal-desorption-accessory-py-td-gc-ms
+- type: product_id
+  content: prod_01KJTNTDB89EXMDGSQK1KYPZVB
+docidentifier:
+- content: NEMA 62321-8:2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '152'
+  - type: fileSize
+    content: 5.46 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

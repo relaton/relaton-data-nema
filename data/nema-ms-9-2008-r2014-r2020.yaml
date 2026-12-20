@@ -1,0 +1,56 @@
+---
+id: NEMAMS92008R2014R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Characterization of Phased Array Coils for Diagnostic Magnetic Resonance
+    Images
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterization of Phased Array Coils for Diagnostic Magnetic Resonance
+    Images
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/characterization-of-phased-array-coils-for-diagnostic-magnetic-resonance-images
+- type: product_id
+  content: prod_01KJZZCYT6Y1SXZBPAGJDNQVPX
+docidentifier:
+- content: NEMA MS 9-2008 (R2014, R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 147 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

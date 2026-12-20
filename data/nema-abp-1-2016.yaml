@@ -1,0 +1,54 @@
+---
+id: NEMAABP12016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selective Coordination of Low-Voltage Circuit Breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: Selective Coordination of Low-Voltage Circuit Breakers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selective-coordination-of-low-voltage-circuit-breakers
+- type: product_id
+  content: prod_01KJTJMQCE2YM5V5CHMJ4VR4GS
+docidentifier:
+- content: NEMA ABP 1-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '52'
+  - type: fileSize
+    content: 1.64 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

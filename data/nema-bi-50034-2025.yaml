@@ -1,0 +1,58 @@
+---
+id: NEMABI500342025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging of Master Bundles for Electrical Rigid Metal Conduit (ERMC)—Steel,
+    Electrical Intermediate Metal Conduit (EIMC)—Steel, and Electrical Metallic Tubing
+    (EMT)—Steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging of Master Bundles for Electrical Rigid Metal Conduit (ERMC)—Steel,
+    Electrical Intermediate Metal Conduit (EIMC)—Steel, and Electrical Metallic Tubing
+    (EMT)—Steel
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/packaging-of-master-bundles-for-electrical-rigid-metal-conduit-ermcsteel-electrical-intermediate-metal-conduit-eimcsteel-and-electrical-metallic-tubing-emtsteel
+- type: product_id
+  content: prod_01KJE1YF2ZWAQXSBWW5YF499XZ
+docidentifier:
+- content: NEMA BI 50034-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 404 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

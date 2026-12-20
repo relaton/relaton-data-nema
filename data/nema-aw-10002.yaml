@@ -1,0 +1,54 @@
+---
+id: NEMAAW10002
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Precautionary Labeling for Arc-Welding and Cutting Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Precautionary Labeling for Arc-Welding and Cutting Products
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-precautionary-labeling-for-arc-welding-and-cutting-products
+- type: product_id
+  content: prod_01KJZXBCSQSRF6FG0HAPF7WC4J
+docidentifier:
+- content: NEMA AW 10002
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 1.17 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC136472010R2015S2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Steel
+    Roadway and Area Lighting Poles
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Steel
+    Roadway and Area Lighting Poles
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentsteel-roadway-and-area-lighting-poles
+- type: product_id
+  content: prod_01KJE0W7QG97W3ZYFKBV6PKMW4
+docidentifier:
+- content: ANSI C136.47-2010 (R2015, S2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 190 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

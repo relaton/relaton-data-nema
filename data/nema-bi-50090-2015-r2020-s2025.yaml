@@ -1,0 +1,54 @@
+---
+id: NEMABI500902015R2020S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aboveground Reinforced Thermosetting Resin Conduit and Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Aboveground Reinforced Thermosetting Resin Conduit and Fittings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/aboveground-reinforced-thermosetting-resin-conduit-and-fittings
+- type: product_id
+  content: prod_01KJD5Y3B3X9WF58C7K7ZKWK82
+docidentifier:
+- content: NEMA BI 50090-2015 (R2020,S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 240 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAIOTP22019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A NEMA White Paper on Emerging Technologies and the Industrial Internet
+    of Things and Their Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: A NEMA White Paper on Emerging Technologies and the Industrial Internet
+    of Things and Their Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/a-nema-white-paper-on-emerging-technologies-and-the-industrial-internet-of-things-and-their-applications
+- type: product_id
+  content: prod_01KJJNDS1QNZ6DVYYQ9QT4ZZH1
+docidentifier:
+- content: NEMA IOT P2-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 245 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

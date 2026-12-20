@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC137122026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Germicidal UV and Visible Wavelength Devices: Nomenclature and Reporting
+    Requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Germicidal UV and Visible Wavelength Devices: Nomenclature and Reporting
+    Requirements'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/germicidal-uv-and-visible-wavelength-devices-nomenclature-and-reporting-requirements
+- type: product_id
+  content: prod_01M0GAGKK53KMH80ZAQSNJ7DZ3
+docidentifier:
+- content: ANSI NEMA C137.12-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '32'
+  - type: fileSize
+    content: 498 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

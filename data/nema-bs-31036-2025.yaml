@@ -1,0 +1,54 @@
+---
+id: NEMABS310362025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Panelboards
+  type: title-main
+- language: en
+  script: Latn
+  content: Panelboards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/panelboards
+- type: product_id
+  content: prod_01KJWQEVFD6KSP6NYY4511M224
+docidentifier:
+- content: NEMA BS 31036-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 400 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

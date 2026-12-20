@@ -1,0 +1,54 @@
+---
+id: NTCIP23022001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Trivial File Transfer Protocol Application Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Trivial File Transfer Protocol Application Profile
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/trivial-file-transfer-protocol-application-profile
+- type: product_id
+  content: prod_01KJAV2M1MX9HG0FHBZCAS24TN
+docidentifier:
+- content: NTCIP 2302:2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '43'
+  - type: fileSize
+    content: 0.99 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

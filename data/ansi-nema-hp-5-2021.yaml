@@ -1,0 +1,56 @@
+---
+id: ANSINEMAHP52021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic Crosslinked, Modified Polyethylene (XLPE) Insulated
+    125°C Hook-Up Wire, Types L (600 V), LL (1,000 V) and LX (3,000 V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic Crosslinked, Modified Polyethylene (XLPE) Insulated
+    125°C Hook-Up Wire, Types L (600 V), LL (1,000 V) and LX (3,000 V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-crosslinked-modified-polyethylene-xlpe-insulated-125c-hook-up-wire-types-l-600-v-ll-1000-v-and-lx-3000-v
+- type: product_id
+  content: prod_01KK1QYJKZXQQ6AJDDS6X5VWYP
+docidentifier:
+- content: ANSI/NEMA HP 5-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 359 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

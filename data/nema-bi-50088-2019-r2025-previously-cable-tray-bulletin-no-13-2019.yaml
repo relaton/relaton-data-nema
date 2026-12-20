@@ -1,0 +1,54 @@
+---
+id: NEMABI500882019R2025PreviouslyCableTrayBulletinNo132019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hot-Dip Galvanized vs. Aluminum
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot-Dip Galvanized vs. Aluminum
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/hot-dip-galvanized-vs-aluminum
+- type: product_id
+  content: prod_01KJAYY7N619N9CW5PAYNFSA8W
+docidentifier:
+- content: NEMA BI 50088-2019 (R2025) (Previously Cable Tray Bulletin No. 13-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 126 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAWC621992R1999R2004R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Repeated Spark/Impulse Dielectric Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Repeated Spark/Impulse Dielectric Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/repeated-sparkimpulse-dielectric-testing
+- type: product_id
+  content: prod_01KJASFPCDYAPQ29TTT7A63Q94
+docidentifier:
+- content: NEMA WC 62-1992 (R1999, R2004, R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 303 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

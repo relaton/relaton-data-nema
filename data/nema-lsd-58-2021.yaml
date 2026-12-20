@@ -1,0 +1,54 @@
+---
+id: NEMALSD582021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air Infiltration Ratings for Recessed Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: Air Infiltration Ratings for Recessed Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/air-infiltration-ratings-for-recessed-luminaires
+- type: product_id
+  content: prod_01KJAWRB3833PR52894H09MF21
+docidentifier:
+- content: NEMA LSD 58-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '3'
+  - type: fileSize
+    content: 66.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

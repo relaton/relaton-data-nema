@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC81622025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lampholders
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampholders
+- type: product_id
+  content: prod_01KJTDZTCRVR9YJCZ0NCEB4X9R
+docidentifier:
+- content: ANSI NEMA C81.62-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '83'
+  - type: fileSize
+    content: 1.95 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAWD72011R2016R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Occupancy Motion Sensors Standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupancy Motion Sensors Standard
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/occupancy-motion-sensors-standard
+- type: product_id
+  content: prod_01KK1YTMGZB51VD0TR7TEG177F
+docidentifier:
+- content: NEMA WD 7-2011 (R2016, R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 624 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

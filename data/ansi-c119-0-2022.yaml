@@ -1,0 +1,54 @@
+---
+id: ANSIC11902022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Testing Methods and Equipment Common to the ANSI C119 Family of Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing Methods and Equipment Common to the ANSI C119 Family of Standards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/testing-methods-and-equipment-common-to-the-ansi-c119-family-of-standards
+- type: product_id
+  content: prod_01KJTKBEVG2JQ73HNSWXSCTWMQ
+docidentifier:
+- content: ANSI C119.0-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '50'
+  - type: fileSize
+    content: 1.17 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAGFPP22021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A NEMA Ground Fault Personnel Protection Section White Paper—Ground-Fault
+    Circuit Interrupter (GFCI) Fact Sheet
+  type: title-main
+- language: en
+  script: Latn
+  content: A NEMA Ground Fault Personnel Protection Section White Paper—Ground-Fault
+    Circuit Interrupter (GFCI) Fact Sheet
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/a-nema-ground-fault-personnel-protection-section-white-paperground-fault-circuit-interrupter-gfci-fact-sheet
+- type: product_id
+  content: prod_01KJJNB2ZS6JK8YJPTFB7STD8F
+docidentifier:
+- content: NEMA GFP P2-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 259 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

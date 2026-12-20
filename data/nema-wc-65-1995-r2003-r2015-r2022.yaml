@@ -1,0 +1,56 @@
+---
+id: NEMAWC651995R2003R2015R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A Reasoned Approach to Solving Solderability Problems with Tin-Coated and
+    Nickel-Coated Stranded Conductors in High-Performance Wire and Cable Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: A Reasoned Approach to Solving Solderability Problems with Tin-Coated and
+    Nickel-Coated Stranded Conductors in High-Performance Wire and Cable Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/a-reasoned-approach-to-solving-solderability-problems-with-tin-coated-and-nickel-coated-stranded-conductors-in-high-performance-wire-and-cable-applications
+- type: product_id
+  content: prod_01KJKD6PYFVZECM3WD20SRRP9H
+docidentifier:
+- content: NEMA WC 65-1995 (R2003, R2015, R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 212 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

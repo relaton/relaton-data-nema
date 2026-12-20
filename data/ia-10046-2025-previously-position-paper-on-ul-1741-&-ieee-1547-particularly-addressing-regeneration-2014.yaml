@@ -1,0 +1,55 @@
+---
+id: IA100462025PreviouslyPositionPaperonUL1741IEEE1547ParticularlyAddressingRegeneration2014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Position Paper on UL 1741 & IEEE 1547, Particularly Addressing Regeneration
+  type: title-main
+- language: en
+  script: Latn
+  content: Position Paper on UL 1741 & IEEE 1547, Particularly Addressing Regeneration
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/position-paper-on-ul-1741-ieee-1547-particularly-addressing-regeneration
+- type: product_id
+  content: prod_01KK2K3REREXXQMNQFRNJ3FYQG
+docidentifier:
+- content: IA 10046-2025 (Previously Position Paper on UL 1741 & IEEE 1547, Particularly
+    Addressing Regeneration-2014)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 172 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

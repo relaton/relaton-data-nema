@@ -1,0 +1,56 @@
+---
+id: NEMABI500472021R2025PreviouslyCableTiesApplicationGuide52022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 5: Application Environments: Flammability
+    and Fire Effects'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 5: Application Environments: Flammability
+    and Fire Effects'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-5-application-environments-flammability-and-fire-effects
+- type: product_id
+  content: prod_01KJAYBX1777C5SYTW14ZFCCGZ
+docidentifier:
+- content: NEMA BI 50047-2021(R2025) (Previously Cable Ties Application Guide 5-2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 134 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

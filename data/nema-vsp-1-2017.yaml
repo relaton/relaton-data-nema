@@ -1,0 +1,54 @@
+---
+id: NEMAVSP12017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Susceptibility of Electrical and Electronic Components to Surge Damage
+  type: title-main
+- language: en
+  script: Latn
+  content: Susceptibility of Electrical and Electronic Components to Surge Damage
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/susceptibility-of-electrical-and-electronic-components-to-surge-damage
+- type: product_id
+  content: prod_01KJDZEE2SN7R28EKQJJ813PGP
+docidentifier:
+- content: NEMA VSP 1-2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 100 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

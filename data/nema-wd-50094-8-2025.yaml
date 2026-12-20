@@ -1,0 +1,54 @@
+---
+id: NEMAWD5009482025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Electrical Wiring Device Replacement
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Electrical Wiring Device Replacement
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-electrical-wiring-device-replacement
+- type: product_id
+  content: prod_01KJD7G5EZ50MS5P3SY8T7JYAN
+docidentifier:
+- content: NEMA WD 50094 (8) -2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 190 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,58 @@
+---
+id: ANSINEMAHP62021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic Silicone and Silicone-Braided Insulated Hook-Up
+    Wire Types S (600 V), ZHS (600 V), SS (1,000 V), ZHSS (1,000 V) and SSB Braided
+    (1,000 V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic Silicone and Silicone-Braided Insulated Hook-Up
+    Wire Types S (600 V), ZHS (600 V), SS (1,000 V), ZHSS (1,000 V) and SSB Braided
+    (1,000 V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-silicone-and-silicone-braided-insulated-hook-up-wire-types-s-600-v-zhs-600-v-ss-1000-v-zhss-1000-v-and-ssb-braided-1000-v
+- type: product_id
+  content: prod_01KJ91J5315ZAQG67ZQ5GYKE7B
+docidentifier:
+- content: ANSI/NEMA HP 6-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 324 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

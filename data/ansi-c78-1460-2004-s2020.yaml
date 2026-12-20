@@ -1,0 +1,56 @@
+---
+id: ANSIC7814602004S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Single-Ended Tungsten-Halogen
+    Lamps GZ9.5 Base, T6 Bulb, 36.5mm LCL, 76.2mm MOL with Proximity Reflector
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Single-Ended Tungsten-Halogen
+    Lamps GZ9.5 Base, T6 Bulb, 36.5mm LCL, 76.2mm MOL with Proximity Reflector
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampssingle-ended-tungsten-halogen-lamps-gz95-base-t6-bulb-365mm-lcl-762mm-mol-with-proximity-reflector
+- type: product_id
+  content: prod_01KJJQSY0XB798M5V87K1V2TRH
+docidentifier:
+- content: ANSI C78.1460-2004 (S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 218 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

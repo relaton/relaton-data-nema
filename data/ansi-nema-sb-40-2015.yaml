@@ -1,0 +1,54 @@
+---
+id: ANSINEMASB402015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communications Systems for Life Safety in Schools
+  type: title-main
+- language: en
+  script: Latn
+  content: Communications Systems for Life Safety in Schools
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/communications-systems-for-life-safety-in-schools
+- type: product_id
+  content: prod_01KJWXG2N8VWTPR8V3C27F1FQD
+docidentifier:
+- content: ANSI/NEMA SB 40-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '30'
+  - type: fileSize
+    content: 386 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAMS52018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of Slice Thickness in Diagnostic Magnetic Resonance Imaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of Slice Thickness in Diagnostic Magnetic Resonance Imaging
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-slice-thickness-in-diagnostic-magnetic-resonance-imaging
+- type: product_id
+  content: prod_01KK2084GBA9WHSGHS1FR06QQS
+docidentifier:
+- content: NEMA MS 5-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 274 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

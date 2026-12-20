@@ -1,0 +1,54 @@
+---
+id: ANSINEMAWC57ICEAS735322021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Control, Thermocouple Extension, and Instrumentation Cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Control, Thermocouple Extension, and Instrumentation Cables
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-control-thermocouple-extension-and-instrumentation-cables
+- type: product_id
+  content: prod_01KJR29FPTS8KZ8BZEJZCZHGGP
+docidentifier:
+- content: ANSI/NEMA WC 57/ICEA S-73-532-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '91'
+  - type: fileSize
+    content: 917 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

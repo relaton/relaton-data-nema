@@ -1,0 +1,56 @@
+---
+id: NEMABI500352025FormerlyEESCTG1
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Seismic Guideline 1—General Requirements for Seismic Qualification
+    of Electrical Equipment for Commercial Building Codes
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Seismic Guideline 1—General Requirements for Seismic Qualification
+    of Electrical Equipment for Commercial Building Codes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-seismic-guideline-1general-requirements-for-seismic-qualification-of-electrical-equipment-for-commercial-building-codes
+- type: product_id
+  content: prod_01KJWX7EAN62DE46XA6T4B8XQR
+docidentifier:
+- content: NEMA BI 50035-2025 (Formerly EESCTG 1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '30'
+  - type: fileSize
+    content: 1.60 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

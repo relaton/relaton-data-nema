@@ -1,0 +1,61 @@
+---
+id: NEMA62321102020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Polycyclic aromatic hydrocarbons (PAHs) in polymers and electronics
+    by gas chromatography-mass spectrometry (GC-MS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products - Part
+    10: Polycyclic aromatic hydrocarbons (PAHs) in polymers and electronics by gas
+    chromatography-mass spectrometry (GC-MS)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-certain-substances-in-electrotechnical-products-part-10-polycyclic-aromatic-hydrocarbons-pahs-in-polymers-and-electronics-by-gas-chromatography-mass-spectrometry-gc-ms
+- type: product_id
+  content: prod_01KJWR7J2A3PW2K86168MMSH93
+docidentifier:
+- content: NEMA 62321-10:2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '36'
+  - type: fileSize
+    content: 672 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

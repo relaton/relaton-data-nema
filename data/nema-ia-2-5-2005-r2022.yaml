@@ -1,0 +1,54 @@
+---
+id: NEMAIA252005R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 5: Communications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 5: Communications'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/programmable-controllers-plc-part-5-communications
+- type: product_id
+  content: prod_01KJQZD8DZEF2MPR013HAWGVW6
+docidentifier:
+- content: NEMA IA 2.5-2005 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '136'
+  - type: fileSize
+    content: 2.12 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

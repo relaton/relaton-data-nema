@@ -1,0 +1,54 @@
+---
+id: NEMALS200002021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Physical Interface of Luminaire-Integrated Control Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Physical Interface of Luminaire-Integrated Control Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/physical-interface-of-luminaire-integrated-control-devices
+- type: product_id
+  content: prod_01KK1RTSA01CXMZ9DRS7FQAP6C
+docidentifier:
+- content: NEMA LS 20000-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 549 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

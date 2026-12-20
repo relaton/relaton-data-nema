@@ -1,0 +1,54 @@
+---
+id: NEMABS310162024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1 CT-485 Networking Specification R00
+  type: title-main
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1 CT-485 Networking Specification R00
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/climatetalk-21-ct-485-networking-specification-r00
+- type: product_id
+  content: prod_01KJTJSKG78MEQ2PMQG9XZ62XG
+docidentifier:
+- content: NEMA BS 31016-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '52'
+  - type: fileSize
+    content: 1.21 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC13622023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Dielectric
+    Withstand and Electrical Transient Immunity Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Dielectric
+    Withstand and Electrical Transient Immunity Requirements
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentdielectric-withstand-and-electrical-transient-immunity-requirements
+- type: product_id
+  content: prod_01KJJQYDVCDP780BA7HEHZGB19
+docidentifier:
+- content: ANSI NEMA C136.2-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 115 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAIA100652026formerlyICS11
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Guidelines for the Application, Installation and Maintenance of
+    Solid-State Control (Guide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Guidelines for the Application, Installation and Maintenance of
+    Solid-State Control (Guide)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safety-guidelines-for-the-application-installation-and-maintenance-of-solid-state-control-guide
+- type: product_id
+  content: prod_01KTS3NJESNHGP70Q1PVP28W0D
+docidentifier:
+- content: NEMA IA 10065-2026 (formerly ICS 1.1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 274 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

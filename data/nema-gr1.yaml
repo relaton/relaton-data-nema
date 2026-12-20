@@ -1,0 +1,54 @@
+---
+id: NEMAGR1
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Grounding Rod Electrodes and Grounding Rod Electrode Couplings
+  type: title-main
+- language: en
+  script: Latn
+  content: Grounding Rod Electrodes and Grounding Rod Electrode Couplings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/grounding-rod-electrodes-and-grounding-rod-electrode-couplings
+- type: product_id
+  content: prod_01KJWSZH9B55RB523HHJ837V7S
+docidentifier:
+- content: NEMA GR1
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 255 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

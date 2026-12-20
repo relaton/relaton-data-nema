@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC2912018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electrical Power Insulators—Test Methods
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electrical Power Insulators—Test Methods
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electrical-power-insulatorstest-methods
+- type: product_id
+  content: prod_01KK1Q6C5RMBYGMZPMBN3YDMH2
+docidentifier:
+- content: ANSI/NEMA C29.1-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 1.23 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

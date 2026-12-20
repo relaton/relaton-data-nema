@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC78552020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—LED Lamp Specification Sheets
+    for HID Replacement and Retrofit Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—LED Lamp Specification Sheets
+    for HID Replacement and Retrofit Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsled-lamp-specification-sheets-for-hid-replacement-and-retrofit-applications
+- type: product_id
+  content: prod_01KJKF43GCVKWP4GQ3G2JPR91M
+docidentifier:
+- content: ANSI NEMA C78.55-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 351 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAHV800862026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Composite Insulators Guy (Strain) Insulator Type (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Composite Insulators Guy (Strain) Insulator Type (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/composite-insulators-guy-strain-insulator-type-2026
+- type: product_id
+  content: prod_01M5J8ZZQT3JKQR3E3A5N8JS54
+docidentifier:
+- content: NEMA HV 80086-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 706 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

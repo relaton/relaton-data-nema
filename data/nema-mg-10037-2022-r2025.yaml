@@ -1,0 +1,54 @@
+---
+id: NEMAMG100372022R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliable Short-Term Operation and Safety Must Take Precedence over Efficiency
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliable Short-Term Operation and Safety Must Take Precedence over Efficiency
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/reliable-short-term-operation-and-safety-must-take-precedence-over-efficiency
+- type: product_id
+  content: prod_01KJD803WQE6SCZX5NGAJ2T3F5
+docidentifier:
+- content: NEMA MG 10037-2022 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 222 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

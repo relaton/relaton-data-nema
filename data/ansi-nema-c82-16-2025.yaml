@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC82162025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Light-Emitting Diode Drivers—Methods of
+    Measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Light-Emitting Diode Drivers—Methods of
+    Measurement
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-light-emitting-diode-driversmethods-of-measurement
+- type: product_id
+  content: prod_01KJTKV5FDWJ6V2700FAXY1KER
+docidentifier:
+- content: ANSI NEMA C82.16-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '78'
+  - type: fileSize
+    content: 4.42 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

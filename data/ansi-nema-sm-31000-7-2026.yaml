@@ -1,0 +1,54 @@
+---
+id: ANSINEMASM3100072026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Submeter – Current Sensor Accuracy
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Submeter – Current Sensor Accuracy
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-submeter-current-sensor-accuracy
+- type: product_id
+  content: prod_01KPVBPW0R4G90H1WZJN4Y02E9
+docidentifier:
+- content: ANSI NEMA SM 31000-7-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 428 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

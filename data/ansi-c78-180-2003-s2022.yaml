@@ -1,0 +1,56 @@
+---
+id: ANSIC781802003S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Fluorescent
+    Lamp Starters
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Fluorescent
+    Lamp Starters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsspecifications-for-fluorescent-lamp-starters
+- type: product_id
+  content: prod_01KK1XS97MQAWXCRAWA44SYZ3Y
+docidentifier:
+- content: ANSI C78.180-2003 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 458 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

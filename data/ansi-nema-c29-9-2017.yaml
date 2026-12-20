@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC2992017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Apparatus,
+    Post Type
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Apparatus,
+    Post Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-wet-process-porcelain-insulatorsapparatus-post-type
+- type: product_id
+  content: prod_01KK1R70GX59RHERKX7B23G5D8
+docidentifier:
+- content: ANSI/NEMA C29.9-2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 255 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

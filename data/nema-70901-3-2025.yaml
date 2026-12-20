@@ -1,0 +1,56 @@
+---
+id: NEMA7090132025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 3 High-and Medium- Voltage Distribution Equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 3 High-and Medium- Voltage Distribution Equipment'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-3-high-and-medium-voltage-distribution-equipment
+- type: product_id
+  content: prod_01KK1YWJN70EN84B7BMQ3HSX0S
+docidentifier:
+- content: NEMA 70901-3-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 273 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

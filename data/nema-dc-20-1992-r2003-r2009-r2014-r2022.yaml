@@ -1,0 +1,54 @@
+---
+id: NEMADC201992R2003R2009R2014R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residential Controls—Class 2 Transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Residential Controls—Class 2 Transformers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/residential-controlsclass-2-transformers
+- type: product_id
+  content: prod_01KK2322F6DRAFMGHVF5GWJEAK
+docidentifier:
+- content: NEMA DC 20-1992 (R2003, R2009, R2014, R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 2.82 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

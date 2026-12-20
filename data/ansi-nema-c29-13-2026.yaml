@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC29132026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Composite Insulators Distribution Deadend Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Composite Insulators Distribution Deadend Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/composite-insulators-distribution-deadend-type
+- type: product_id
+  content: prod_01KZ957WEHWQ0R9KJQFHNP2T46
+docidentifier:
+- content: ANSI NEMA C29.13-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 554 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

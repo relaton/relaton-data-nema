@@ -1,0 +1,56 @@
+---
+id: ANSIC62611993
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Gas Tube Surge Arresters on Wire Line Telephone
+    Circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Gas Tube Surge Arresters on Wire Line Telephone
+    Circuits
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-gas-tube-surge-arresters-on-wire-line-telephone-circuits
+- type: product_id
+  content: prod_01KJ8Z0Q5V0H349768EFA2HTSR
+docidentifier:
+- content: ANSI C62.61-1993
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '1993-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '24'
+  - type: fileSize
+    content: 908 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

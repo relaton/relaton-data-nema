@@ -1,0 +1,54 @@
+---
+id: NEMACS700072019R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Evaluating Earthquake Damaged Electrical Equipment Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluating Earthquake Damaged Electrical Equipment Guide
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/evaluating-earthquake-damaged-electrical-equipment-guide
+- type: product_id
+  content: prod_01KJJPN8P2943C3KM79NN3VK8T
+docidentifier:
+- content: NEMA CS 70007-2019 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 266 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

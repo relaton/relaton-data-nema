@@ -1,0 +1,56 @@
+---
+id: ANSIC786043222007S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electric Lamps—Safety Specifications, Part
+    2: Tungsten Halogen (TH) Lamps for Domestic and Similar General Lighting Purposes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electric Lamps—Safety Specifications, Part
+    2: Tungsten Halogen (TH) Lamps for Domestic and Similar General Lighting Purposes'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampssafety-specifications-part-2-tungsten-halogen-th-lamps-for-domestic-and-similar-general-lighting-purposes
+- type: product_id
+  content: prod_01KJAZQTKF8G7YT7MS57N4Q9T1
+docidentifier:
+- content: ANSI C78.60432.2-2007 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 880 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

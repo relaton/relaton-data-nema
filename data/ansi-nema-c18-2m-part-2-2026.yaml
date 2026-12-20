@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC182MPart22026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Portable Rechargeable Cells and Batteries—Safety
+    Standard (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Portable Rechargeable Cells and Batteries—Safety
+    Standard (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-portable-rechargeable-cells-and-batteriessafety-standard-2026
+- type: product_id
+  content: prod_01KK2B1TG9QGJZNDS82XBK9A6Z
+docidentifier:
+- content: ANSI NEMA C18.2M Part 2-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '32'
+  - type: fileSize
+    content: 508 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

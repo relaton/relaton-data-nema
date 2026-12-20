@@ -1,0 +1,54 @@
+---
+id: NEMABI500742026FormerlyOS1
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sheet-Steel Outlet Boxes, Device Boxes, Covers and Box Supports
+  type: title-main
+- language: en
+  script: Latn
+  content: Sheet-Steel Outlet Boxes, Device Boxes, Covers and Box Supports
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/sheet-steel-outlet-boxes-device-boxes-covers-and-box-supports
+- type: product_id
+  content: prod_01KJQZ0BXZ1CBSTETCPZBXBWM8
+docidentifier:
+- content: NEMA BI-50074 - 2026 (Formerly OS 1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '116'
+  - type: fileSize
+    content: 6.41 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

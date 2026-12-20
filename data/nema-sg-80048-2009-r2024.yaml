@@ -1,0 +1,54 @@
+---
+id: NEMASG800482009R2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements for Smart Meter Upgradeability
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for Smart Meter Upgradeability
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/requirements-for-smart-meter-upgradeability
+- type: product_id
+  content: prod_01KJK5W1W2Y35KS57E3TYZSKE4
+docidentifier:
+- content: NEMA SG 80048-2009 (R2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 96.6 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

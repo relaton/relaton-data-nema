@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC29112020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Composite Insulators—Test Methods
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Composite Insulators—Test Methods
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-composite-insulatorstest-methods
+- type: product_id
+  content: prod_01KJWP38KAKTTAVX8P04XNSAQD
+docidentifier:
+- content: ANSI/NEMA C29.11-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2012-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '42'
+  - type: fileSize
+    content: 722 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

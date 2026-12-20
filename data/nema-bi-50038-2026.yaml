@@ -1,0 +1,54 @@
+---
+id: NEMABI500382026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Vehicle Supply Equipment Ground Fault Protection Guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Vehicle Supply Equipment Ground Fault Protection Guidance
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-vehicle-supply-equipment-ground-fault-protection-guidance
+- type: product_id
+  content: prod_01KTW4S2RJWNH1E6PBHE9C7M57
+docidentifier:
+- content: NEMA BI 50038 - 2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 440 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

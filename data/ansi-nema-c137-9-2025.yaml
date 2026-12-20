@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC13792025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Network Lighting Control Systems Configuration Report
+  type: title-main
+- language: en
+  script: Latn
+  content: Network Lighting Control Systems Configuration Report
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/network-lighting-control-systems-configuration-report
+- type: product_id
+  content: prod_01KK1ZX1137CF7ZYRNZNDAER5X
+docidentifier:
+- content: ANSI NEMA C137.9-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 568 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

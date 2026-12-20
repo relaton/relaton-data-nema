@@ -1,0 +1,54 @@
+---
+id: NEMATM400032024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traction Motors Standards Landscape and Definitions Document
+  type: title-main
+- language: en
+  script: Latn
+  content: Traction Motors Standards Landscape and Definitions Document
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/traction-motors-standards-landscape-and-definitions-document
+- type: product_id
+  content: prod_01KJDXGMNB2K1CBS5S1WF10767
+docidentifier:
+- content: NEMA TM 40003-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 177 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

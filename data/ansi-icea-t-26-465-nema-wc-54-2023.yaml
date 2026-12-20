@@ -1,0 +1,56 @@
+---
+id: ANSIICEAT26465NEMAWC542023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Frequency of Sampling Extruded Dielectric Power, Control, Instrumentation
+    and Portable Cables for Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Frequency of Sampling Extruded Dielectric Power, Control, Instrumentation
+    and Portable Cables for Test
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-frequency-of-sampling-extruded-dielectric-power-control-instrumentation-and-portable-cables-for-test
+- type: product_id
+  content: prod_01KJJRQCYFZGQMF6Y9XEH9NZF2
+docidentifier:
+- content: ANSI ICEA T-26-465/NEMA WC 54-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 174 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

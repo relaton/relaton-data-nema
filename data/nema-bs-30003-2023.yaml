@@ -1,0 +1,54 @@
+---
+id: NEMABS300032023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Applications Guide for Carbon Monoxide Alarms and Detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Applications Guide for Carbon Monoxide Alarms and Detectors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/applications-guide-for-carbon-monoxide-alarms-and-detectors
+- type: product_id
+  content: prod_01KJZW7ZHR0E79WQF14W8WS01D
+docidentifier:
+- content: NEMA BS 30003 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 803 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

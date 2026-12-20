@@ -1,0 +1,56 @@
+---
+id: NEMAMG102017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy Management Guide for Selection and Use of Fixed Frequency Medium
+    AC Squirrel-Cage Polyphase Induction Motors
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy Management Guide for Selection and Use of Fixed Frequency Medium
+    AC Squirrel-Cage Polyphase Induction Motors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/energy-management-guide-for-selection-and-use-of-fixed-frequency-medium-ac-squirrel-cage-polyphase-induction-motors
+- type: product_id
+  content: prod_01KJZVJWBHPMF2ZN58XKXFB3S1
+docidentifier:
+- content: NEMA MG 10-2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 295 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

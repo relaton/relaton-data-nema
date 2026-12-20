@@ -1,0 +1,54 @@
+---
+id: NEMALS200212023PreviouslyLSD292019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Incompatibility of T8 Ballasts (RS, PS, Dimming) and Shunted Bi-Pin Lampholders
+  type: title-main
+- language: en
+  script: Latn
+  content: Incompatibility of T8 Ballasts (RS, PS, Dimming) and Shunted Bi-Pin Lampholders
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/incompatibility-of-t8-ballasts-rs-ps-dimming-and-shunted-bi-pin-lampholders
+- type: product_id
+  content: prod_01KJAWZF9Y2VP4Q24XRABG75HN
+docidentifier:
+- content: NEMA LS 20021-2023 (Previously LSD 29-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '3'
+  - type: fileSize
+    content: 46.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

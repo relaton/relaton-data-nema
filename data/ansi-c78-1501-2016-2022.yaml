@@ -1,0 +1,56 @@
+---
+id: ANSIC78150120162022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps— Tungsten-Halogen Lamps with
+    G22 Bases and 63.5 mm LCL
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps— Tungsten-Halogen Lamps with
+    G22 Bases and 63.5 mm LCL
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lamps-tungsten-halogen-lamps-with-g22-bases-and-635-mm-lcl
+- type: product_id
+  content: prod_01KJK3HF7JEZ7EY8MMWE94V7PR
+docidentifier:
+- content: ANSI C78.1501-2016 (2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 221 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

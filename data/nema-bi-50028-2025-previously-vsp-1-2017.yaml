@@ -1,0 +1,56 @@
+---
+id: NEMABI500282025PreviouslyVSP12017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Susceptibility of Electrical and Electronic Components to Transient Overvoltage
+    Damage
+  type: title-main
+- language: en
+  script: Latn
+  content: Susceptibility of Electrical and Electronic Components to Transient Overvoltage
+    Damage
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/susceptibility-of-electrical-and-electronic-components-to-transient-overvoltage-damage
+- type: product_id
+  content: prod_01KN7QGRVPS4HVV15QQBH29710
+docidentifier:
+- content: NEMA BI 50028-2025 (Previously VSP 1-2017)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 403 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

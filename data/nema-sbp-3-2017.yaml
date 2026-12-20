@@ -1,0 +1,54 @@
+---
+id: NEMASBP32017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Changing Communications within Fire Alarm System Reporting
+  type: title-main
+- language: en
+  script: Latn
+  content: The Changing Communications within Fire Alarm System Reporting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/the-changing-communications-within-fire-alarm-system-reporting
+- type: product_id
+  content: prod_01KJJQDKSSCD3MF0Q10KMV6SA8
+docidentifier:
+- content: NEMA SBP 3-2017
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 273 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

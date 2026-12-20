@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136122014R2019S2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Mercury
+    Lamps—Guide for Selection
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Mercury
+    Lamps—Guide for Selection
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentmercury-lampsguide-for-selection
+- type: product_id
+  content: prod_01KJDTVT0HC36ESRS7SVKWPCNJ
+docidentifier:
+- content: ANSI NEMA C136.12-2014 (R2019, S2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 143 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

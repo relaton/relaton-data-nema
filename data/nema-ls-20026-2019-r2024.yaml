@@ -1,0 +1,54 @@
+---
+id: NEMALS200262019R2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Labeling and Transportation of Lamps Containing Radioactive Substances
+  type: title-main
+- language: en
+  script: Latn
+  content: Labeling and Transportation of Lamps Containing Radioactive Substances
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/labeling-and-transportation-of-lamps-containing-radioactive-substances
+- type: product_id
+  content: prod_01KJAZ38WN4KQ3PQBZQQM5BT5V
+docidentifier:
+- content: NEMA LS 20026-2019 (R2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 219 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

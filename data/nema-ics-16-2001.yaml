@@ -1,0 +1,54 @@
+---
+id: NEMAICS162001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Motion/Position Control Motors, Controls and Feedback Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Motion/Position Control Motors, Controls and Feedback Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/motionposition-control-motors-controls-and-feedback-devices
+- type: product_id
+  content: prod_01KJQH6Y00QP4V3SRDP0W750ER
+docidentifier:
+- content: NEMA ICS 16-2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2002-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '197'
+  - type: fileSize
+    content: 1.76 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

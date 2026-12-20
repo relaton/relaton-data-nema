@@ -1,0 +1,54 @@
+---
+id: NEMAABP102015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Arc Flash Analysis—Utility System Parameters Critical for Accurate PPE
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc Flash Analysis—Utility System Parameters Critical for Accurate PPE
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/arc-flash-analysisutility-system-parameters-critical-for-accurate-ppe
+- type: product_id
+  content: prod_01KJB2ARZMMHB2Q3SJNGV7XB8W
+docidentifier:
+- content: NEMA ABP 10-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 204 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

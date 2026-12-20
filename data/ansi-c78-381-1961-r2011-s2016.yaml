@@ -1,0 +1,56 @@
+---
+id: ANSIC783811961R2011S2016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Method for the Designation
+    of Glow Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Method for the Designation
+    of Glow Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsmethod-for-the-designation-of-glow-lamps
+- type: product_id
+  content: prod_01KJKDB93WGHMT29FJ603K2HA7
+docidentifier:
+- content: ANSI C78.381-1961 (R2011, S2016)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 177 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

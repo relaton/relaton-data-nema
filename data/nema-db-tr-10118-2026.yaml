@@ -1,0 +1,56 @@
+---
+id: NEMADBTR101182026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hazard Mitigation for Portable Products Using Lithium-Ion Cells and Batteries
+    --Technical Report
+  type: title-main
+- language: en
+  script: Latn
+  content: Hazard Mitigation for Portable Products Using Lithium-Ion Cells and Batteries
+    --Technical Report
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/hazard-mitigation-for-portable-products-using-lithium-ion-cells-and-batteries-technical-report
+- type: product_id
+  content: prod_01KK2JRKC9FPD1Y71NS1W4DB8A
+docidentifier:
+- content: NEMA DB TR 10118-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 379 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

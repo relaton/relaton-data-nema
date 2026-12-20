@@ -1,0 +1,54 @@
+---
+id: NEMAMITA12015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Good Refurbishment Practices for Medical Imaging Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Good Refurbishment Practices for Medical Imaging Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/good-refurbishment-practices-for-medical-imaging-equipment
+- type: product_id
+  content: prod_01KK21VJJN77AZV60Z2V6VEJ2D
+docidentifier:
+- content: NEMA/MITA 1-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-02-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 114 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

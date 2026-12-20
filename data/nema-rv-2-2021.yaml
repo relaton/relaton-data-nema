@@ -1,0 +1,56 @@
+---
+id: NEMARV22021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application and Installation Guidelines for Nonmetallic-Sheathed (NM-B)
+    Cable and Underground Feeder and Branch Circuit (UF-B) Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Application and Installation Guidelines for Nonmetallic-Sheathed (NM-B)
+    Cable and Underground Feeder and Branch Circuit (UF-B) Cable
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-and-installation-guidelines-for-nonmetallic-sheathed-nm-b-cable-and-underground-feeder-and-branch-circuit-uf-b-cable
+- type: product_id
+  content: prod_01KJZYS4WHA500W2B7WZGYEAWG
+docidentifier:
+- content: NEMA RV 2-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 490 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

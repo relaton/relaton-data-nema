@@ -1,0 +1,54 @@
+---
+id: NEMABS310582025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multi-Criteria Detectors (MCD) White Paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Multi-Criteria Detectors (MCD) White Paper
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/multi-criteria-detectors-mcd-white-paper
+- type: product_id
+  content: prod_01KJD7VSMRJ7W22PYN4Y5WS6QB
+docidentifier:
+- content: NEMA BS 31058-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 215 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

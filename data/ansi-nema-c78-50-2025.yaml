@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC78502025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps–Assigned LED Lamp Codes
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps–Assigned LED Lamp Codes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsassigned-led-lamp-codes
+- type: product_id
+  content: prod_01KK1TS41QS3TPSBPCK4GPC2R3
+docidentifier:
+- content: ANSI NEMA C78.50-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 598 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

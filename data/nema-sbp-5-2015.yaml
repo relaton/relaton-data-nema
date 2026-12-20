@@ -1,0 +1,54 @@
+---
+id: NEMASBP52015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Considerations in Planning Code Call Implementation in Health Care Facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Considerations in Planning Code Call Implementation in Health Care Facilities
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/considerations-in-planning-code-call-implementation-in-health-care-facilities
+- type: product_id
+  content: prod_01KJD6WV73J3CDR5EH3T4H1ZXG
+docidentifier:
+- content: NEMA SBP 5-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 166 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

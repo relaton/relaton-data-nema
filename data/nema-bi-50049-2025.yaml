@@ -1,0 +1,56 @@
+---
+id: NEMABI500492025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 7: Applications Environments: Exposure to
+    Moisture'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 7: Applications Environments: Exposure to
+    Moisture'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-7-applications-environments-exposure-to-moisture
+- type: product_id
+  content: prod_01KJAYEHNXEKJ4258W5HDEXKW6
+docidentifier:
+- content: NEMA BI 50049-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 128 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

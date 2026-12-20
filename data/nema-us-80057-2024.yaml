@@ -1,0 +1,56 @@
+---
+id: NEMAUS800572024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Uniformly Measuring and Expressing the Performance of Electrical
+    Energy Storage Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Uniformly Measuring and Expressing the Performance of Electrical
+    Energy Storage Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-uniformly-measuring-and-expressing-the-performance-of-electrical-energy-storage-systems
+- type: product_id
+  content: prod_01KJTF6NKDNTCQH34BBM7QBMTC
+docidentifier:
+- content: NEMA US 80057-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '70'
+  - type: fileSize
+    content: 3.68 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

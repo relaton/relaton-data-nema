@@ -1,0 +1,54 @@
+---
+id: NEMALSD602012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Effects of Dimming on Color and Efficacy of LED Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: The Effects of Dimming on Color and Efficacy of LED Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/the-effects-of-dimming-on-color-and-efficacy-of-led-lamps
+- type: product_id
+  content: prod_01KJATVZPKC4SX8S7M4BR2F793
+docidentifier:
+- content: NEMA LSD 60-2012
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2012-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 750 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

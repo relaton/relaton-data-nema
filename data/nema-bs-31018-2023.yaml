@@ -1,0 +1,54 @@
+---
+id: NEMABS310182023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1_CT-485 AutoNet AppNote R00
+  type: title-main
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1_CT-485 AutoNet AppNote R00
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/climatetalk-21ct-485-autonet-appnote-r00
+- type: product_id
+  content: prod_01KJKDZPCYBTVMQP0VT6Z6C290
+docidentifier:
+- content: NEMA BS 31018-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 96.6 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

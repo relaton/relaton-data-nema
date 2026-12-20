@@ -1,0 +1,56 @@
+---
+id: ANSIC783892004S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Intensity Discharge
+    (HID)—Methods of Measuring Characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Intensity Discharge
+    (HID)—Methods of Measuring Characteristics
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampshigh-intensity-discharge-hidmethods-of-measuring-characteristics
+- type: product_id
+  content: prod_01KJWP0YDSX9NNDH0E4B4YG67W
+docidentifier:
+- content: ANSI C78.389-2004 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '43'
+  - type: fileSize
+    content: 792 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

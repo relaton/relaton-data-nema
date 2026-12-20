@@ -1,0 +1,54 @@
+---
+id: AC100002023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An analysis of high voltage components within an Automobiles Supply Chain
+  type: title-main
+- language: en
+  script: Latn
+  content: An analysis of high voltage components within an Automobiles Supply Chain
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/an-analysis-of-high-voltage-components-within-an-automobiles-supply-chain
+- type: product_id
+  content: prod_01KJDYFKCS0A7EMV982WDAYDCM
+docidentifier:
+- content: AC 10000-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 214 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

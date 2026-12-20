@@ -1,0 +1,56 @@
+---
+id: ANSIC81642005R2014S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard—Guidelines and General Information for Electrical
+    Lamp Bases, Lampholders and Gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard—Guidelines and General Information for Electrical
+    Lamp Bases, Lampholders and Gauges
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standardguidelines-and-general-information-for-electrical-lamp-bases-lampholders-and-gauges
+- type: product_id
+  content: prod_01KJZZFE11ZJQDN7DNN22FTAMN
+docidentifier:
+- content: ANSI C81.64-2005 (R2014, S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '24'
+  - type: fileSize
+    content: 329 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

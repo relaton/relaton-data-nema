@@ -1,0 +1,56 @@
+---
+id: NEMALS200032021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standby Power Measurements for LED Drivers—Recommended Allowances for Feature
+    Sets Other Than Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Standby Power Measurements for LED Drivers—Recommended Allowances for Feature
+    Sets Other Than Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standby-power-measurements-for-led-driversrecommended-allowances-for-feature-sets-other-than-lighting
+- type: product_id
+  content: prod_01KJJN8M54YPQ53XXSZS6PYA13
+docidentifier:
+- content: NEMA LS 20003-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 526 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

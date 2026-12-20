@@ -1,0 +1,56 @@
+---
+id: ANSIC7814332001S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for 2 in. (51 mm) Dichroic Coated Integral Reflector,
+    Rim Reference Tungsten Halogen (TH) Large-Screen Projection Lamps with GX5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for 2 in. (51 mm) Dichroic Coated Integral Reflector,
+    Rim Reference Tungsten Halogen (TH) Large-Screen Projection Lamps with GX5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-2-in-51-mm-dichroic-coated-integral-reflector-rim-reference-tungsten-halogen-th-large-screen-projection-lamps-with-gx53-bases
+- type: product_id
+  content: prod_01KK1Y1R0BR6MGT98M991TRSYR
+docidentifier:
+- content: ANSI C78.1433-2001 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 127 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAUS800272023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safe Handling of Hazardous Voltage Battery Storage Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safe Handling of Hazardous Voltage Battery Storage Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safe-handling-of-hazardous-voltage-battery-storage-systems
+- type: product_id
+  content: prod_01KJK5YT38Z0KCGHCFD2QDM05C
+docidentifier:
+- content: NEMA US 80027 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 215 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

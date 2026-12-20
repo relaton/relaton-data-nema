@@ -1,0 +1,56 @@
+---
+id: ANSIC78402016R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Mercury
+    Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Mercury
+    Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsspecifications-for-mercury-lamps
+- type: product_id
+  content: prod_01KJWMP8JEN9HC86B60NX100XM
+docidentifier:
+- content: ANSI C78.40-2016 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '44'
+  - type: fileSize
+    content: 392 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

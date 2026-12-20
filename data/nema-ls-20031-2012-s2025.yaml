@@ -1,0 +1,56 @@
+---
+id: NEMALS200312012S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommended Practices for T8 Rapid-Start Fluorescent Lamp Dimming (17 W,
+    25 W, 32 W and 40 W Lamps)
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended Practices for T8 Rapid-Start Fluorescent Lamp Dimming (17 W,
+    25 W, 32 W and 40 W Lamps)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/recommended-practices-for-t8-rapid-start-fluorescent-lamp-dimming-17-w-25-w-32-w-and-40-w-lamps
+- type: product_id
+  content: prod_01KJJQ14W1P538Z6QHZFV6KS77
+docidentifier:
+- content: NEMA LS 20031-2012 (S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 224 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema
