@@ -1,0 +1,56 @@
+---
+id: NEMAICS1512021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instructions for the Handling, Installation, Operation, and Maintenance
+    of Medium Voltage Electric Fire Pump Controllers Rated Not More Than 7200V
+  type: title-main
+- language: en
+  script: Latn
+  content: Instructions for the Handling, Installation, Operation, and Maintenance
+    of Medium Voltage Electric Fire Pump Controllers Rated Not More Than 7200V
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/instructions-for-the-handling-installation-operation-and-maintenance-of-medium-voltage-electric-fire-pump-controllers-rated-not-more-than-7200v
+- type: product_id
+  content: prod_01KJZZWWKD3HYRE6BF87ZY8MXG
+docidentifier:
+- content: NEMA ICS 15.1-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 394 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

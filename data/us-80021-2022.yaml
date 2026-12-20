@@ -1,0 +1,54 @@
+---
+id: US800212022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design Considerations for MV Switching Equipment in Underground Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Considerations for MV Switching Equipment in Underground Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/design-considerations-for-mv-switching-equipment-in-underground-applications
+- type: product_id
+  content: prod_01KJDVJ6C24BAER1512200J55N
+docidentifier:
+- content: US 80021-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 438 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

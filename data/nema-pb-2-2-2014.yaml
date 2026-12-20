@@ -1,0 +1,54 @@
+---
+id: NEMAPB222014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Guide for Ground-Fault Protective Devices for Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Guide for Ground-Fault Protective Devices for Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-guide-for-ground-fault-protective-devices-for-equipment
+- type: product_id
+  content: prod_01KJWN6VFWAEWR6X3G9XB6B40R
+docidentifier:
+- content: NEMA PB 2.2-2014
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2014-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '43'
+  - type: fileSize
+    content: 900 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

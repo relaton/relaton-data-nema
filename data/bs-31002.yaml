@@ -1,0 +1,54 @@
+---
+id: BS31002
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Benefits of Electrical Submeters
+  type: title-main
+- language: en
+  script: Latn
+  content: Benefits of Electrical Submeters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/benefits-of-electrical-submeters
+- type: product_id
+  content: prod_01KJKDX7MKFMRXWAGAEZVYNA50
+docidentifier:
+- content: BS 31002
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 427 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

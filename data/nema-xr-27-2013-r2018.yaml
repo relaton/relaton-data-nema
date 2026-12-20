@@ -1,0 +1,54 @@
+---
+id: NEMAXR272013R2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: X-ray Equipment for Interventional Procedures User Quality Control Mode
+  type: title-main
+- language: en
+  script: Latn
+  content: X-ray Equipment for Interventional Procedures User Quality Control Mode
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/x-ray-equipment-for-interventional-procedures-user-quality-control-mode
+- type: product_id
+  content: prod_01KK1QF30J7G6NG3G9E8Q32FE4
+docidentifier:
+- content: NEMA XR 27-2013 (R2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 305 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAFB12014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fittings, Cast Metal Boxes and Conduit Bodies for Conduit, Electrical Metallic
+    Tubing (EMT) and Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Fittings, Cast Metal Boxes and Conduit Bodies for Conduit, Electrical Metallic
+    Tubing (EMT) and Cable
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/fittings-cast-metal-boxes-and-conduit-bodies-for-conduit-electrical-metallic-tubing-emt-and-cable
+- type: product_id
+  content: prod_01KJTKM0M8KY8B5MYXS8SK9FPC
+docidentifier:
+- content: ANSI/NEMA FB 1-2014
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2014-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '50'
+  - type: fileSize
+    content: 1.15 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

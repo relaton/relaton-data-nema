@@ -1,0 +1,56 @@
+---
+id: ANSIC78412016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Guidelines for Low-Pressure
+    Sodium (LPS) Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Guidelines for Low-Pressure
+    Sodium (LPS) Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsguidelines-for-low-pressure-sodium-lps-lamps
+- type: product_id
+  content: prod_01KJZY3TGGXC5SJC552PM8XZ36
+docidentifier:
+- content: ANSI C78.41-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 168 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

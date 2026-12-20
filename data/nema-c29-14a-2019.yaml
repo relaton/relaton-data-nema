@@ -1,0 +1,54 @@
+---
+id: NEMAC2914a2019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Composite Insulators Guy (Strain) Insulator Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Composite Insulators Guy (Strain) Insulator Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/composite-insulators-guy-strain-insulator-type
+- type: product_id
+  content: prod_01KJK78Y9EF5YCXB1E7T5X2M46
+docidentifier:
+- content: NEMA C29.14a-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 587 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

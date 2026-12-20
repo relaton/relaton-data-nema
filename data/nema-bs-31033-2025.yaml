@@ -1,0 +1,54 @@
+---
+id: NEMABS310332025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residential Controls—Surface-Type Controls for Electric Storage Water Heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Residential Controls—Surface-Type Controls for Electric Storage Water Heaters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/residential-controlssurface-type-controls-for-electric-storage-water-heaters
+- type: product_id
+  content: prod_01KJJN645SES1P8WF0MF0S5B8W
+docidentifier:
+- content: NEMA BS 31033-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 454 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

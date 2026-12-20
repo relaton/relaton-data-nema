@@ -1,0 +1,56 @@
+---
+id: ANSINEMAHP32021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic Polytetrafluoroethylene (PTFE) Insulated High-Temperature
+    Hook-Up Wire, Types ET (250 V), E (600 V) and EE (1,000 V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic Polytetrafluoroethylene (PTFE) Insulated High-Temperature
+    Hook-Up Wire, Types ET (250 V), E (600 V) and EE (1,000 V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-polytetrafluoroethylene-ptfe-insulated-high-temperature-hook-up-wire-types-et-250-v-e-600-v-and-ee-1000-v
+- type: product_id
+  content: prod_01KJZYMC3QDZ7EH9V64QZ738XF
+docidentifier:
+- content: ANSI/NEMA HP 3-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 434 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC8277102024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment–Harmonic Emission Limits–Related
+    Power Quality Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment–Harmonic Emission Limits–Related
+    Power Quality Requirements
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmentharmonic-emission-limitsrelated-power-quality-requirements
+- type: product_id
+  content: prod_01KJTP2QEZW3MNB19G8Z4XFY09
+docidentifier:
+- content: ANSI NEMA C82.77-10-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '47'
+  - type: fileSize
+    content: 3.2 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

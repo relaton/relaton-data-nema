@@ -1,0 +1,56 @@
+---
+id: NEMABI500912015R2020S2025PreviouslyTC14XW2015R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extra Heavy Wall Aboveground Reinforced Thermosetting Resin Conduit and
+    Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Extra Heavy Wall Aboveground Reinforced Thermosetting Resin Conduit and
+    Fittings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/extra-heavy-wall-aboveground-reinforced-thermosetting-resin-conduit-and-fittings
+- type: product_id
+  content: prod_01KJDVP3M4MPVK5ABHWS6B1W7Z
+docidentifier:
+- content: NEMA BI 50091-2015 (R2020, S2025) (Previously TC 14.XW-2015 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 195 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

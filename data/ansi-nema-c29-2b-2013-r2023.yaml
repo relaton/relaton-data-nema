@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC292B2013R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Insulators-Wet Process Porcelain and Toughened
+    Glass—Transmission Suspension Type
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Insulators-Wet Process Porcelain and Toughened
+    Glass—Transmission Suspension Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-insulators-wet-process-porcelain-and-toughened-glasstransmission-suspension-type
+- type: product_id
+  content: prod_01KJWXMQ0BADX7SB89XT2C02QX
+docidentifier:
+- content: ANSI NEMA C29.2B 2013 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '30'
+  - type: fileSize
+    content: 1.91 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMANU22024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Measurements of Positron Emission Tomographs (PETS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Measurements of Positron Emission Tomographs (PETS)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/performance-measurements-of-positron-emission-tomographs-pets
+- type: product_id
+  content: prod_01KJTKH2RAT1T48AFN65EQM8W5
+docidentifier:
+- content: NEMA NU 2-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '50'
+  - type: fileSize
+    content: 712 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

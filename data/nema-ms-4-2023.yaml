@@ -1,0 +1,56 @@
+---
+id: NEMAMS42023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustic Noise Measurement Procedure for Diagnostic Magnetic Resonance
+    Imaging (MRI) Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustic Noise Measurement Procedure for Diagnostic Magnetic Resonance
+    Imaging (MRI) Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/acoustic-noise-measurement-procedure-for-diagnostic-magnetic-resonance-imaging-mri-devices
+- type: product_id
+  content: prod_01KJWQV3R6KV3P3T0933Y6X9J7
+docidentifier:
+- content: NEMA MS 4-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '37'
+  - type: fileSize
+    content: 560 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

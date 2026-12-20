@@ -1,0 +1,54 @@
+---
+id: NEMALS200362026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: White Paper on 0-10V Analog Dimming Relative Power
+  type: title-main
+- language: en
+  script: Latn
+  content: White Paper on 0-10V Analog Dimming Relative Power
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/white-paper-on-0-10v-analog-dimming-relative-power
+- type: product_id
+  content: prod_01KZEYVXN0CA9N6PT8TJ3JMME1
+docidentifier:
+- content: NEMA LS 20036-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 1.08 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

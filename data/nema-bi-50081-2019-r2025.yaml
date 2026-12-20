@@ -1,0 +1,54 @@
+---
+id: NEMABI500812019R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit Integrity of Cable Tray Wiring Systems During Natural Disasters
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit Integrity of Cable Tray Wiring Systems During Natural Disasters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/circuit-integrity-of-cable-tray-wiring-systems-during-natural-disasters
+- type: product_id
+  content: prod_01KJBHCJFYNPZTQYA6GC25CX9M
+docidentifier:
+- content: NEMA BI 50081-2019 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 212 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

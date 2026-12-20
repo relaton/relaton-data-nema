@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC12222026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protocol Specification for Interfacing to Data Communication Networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Protocol Specification for Interfacing to Data Communication Networks
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/protocol-specification-for-interfacing-to-data-communication-networks
+- type: product_id
+  content: prod_01KTCHNKR8KHC2GEMC0ZW4QN16
+docidentifier:
+- content: ANSI NEMA C12.22-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '223'
+  - type: fileSize
+    content: 2.13 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

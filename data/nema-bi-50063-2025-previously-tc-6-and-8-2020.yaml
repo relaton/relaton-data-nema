@@ -1,0 +1,54 @@
+---
+id: NEMABI500632025PreviouslyTC6and82020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Plastic Utilities Duct for Underground Installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Plastic Utilities Duct for Underground Installations
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/polyvinyl-chloride-pvc-plastic-utilities-duct-for-underground-installations
+- type: product_id
+  content: prod_01KJZX91QBQVK4N62TS6F53M09
+docidentifier:
+- content: NEMA BI 50063-2025 (Previously TC 6 and 8 - 2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 374 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

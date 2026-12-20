@@ -1,0 +1,54 @@
+---
+id: NEMABI500162024VE2
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Tray Installation Guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Tray Installation Guidelines
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-tray-installation-guidelines
+- type: product_id
+  content: prod_01KJTH4YF7DZ2HYFDXQN9HD9KP
+docidentifier:
+- content: NEMA BI 50016-2024 (VE2)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '60'
+  - type: fileSize
+    content: 1.57 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,59 @@
+---
+id: NEMA6232122013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Disassembly, disjunction and mechanical sample preparation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products - Part
+    2: Disassembly, disjunction and mechanical sample preparation'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/determination-of-certain-substances-in-electrotechnical-products-part-2-disassembly-disjunction-and-mechanical-sample-preparation
+- type: product_id
+  content: prod_01KJTM8T4SHC12W93F5KJKEN39
+docidentifier:
+- content: NEMA 62321-2:2013
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '58'
+  - type: fileSize
+    content: 2.65 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

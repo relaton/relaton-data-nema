@@ -1,0 +1,54 @@
+---
+id: NEMAEVSE400062026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cyber and Physical Vulnerabilities of EVSE
+  type: title-main
+- language: en
+  script: Latn
+  content: Cyber and Physical Vulnerabilities of EVSE
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cyber-and-physical-vulnerabilities-of-evse
+- type: product_id
+  content: prod_01KTW10FH02TV4PZ08VHGAMXSJ
+docidentifier:
+- content: NEMA EVSE 40006-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 412 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC12IEC6205653ED4
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 5-3: DLMS/COSEM Application Layer'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 5-3: DLMS/COSEM Application Layer'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-metering-data-exchange-the-dlms-cosem-suite-part-5-3-dlmscosem-application-layer
+- type: product_id
+  content: prod_01KJBDT1NVZ4VF37A3ZSZE78P7
+docidentifier:
+- content: ANSI C12 IEC 62056-5-3 ED 4
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '408'
+  - type: fileSize
+    content: 10.2 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

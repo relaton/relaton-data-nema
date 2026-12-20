@@ -1,0 +1,56 @@
+---
+id: ANSIC78422009S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Pressure Sodium (HPS)
+    Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Pressure Sodium (HPS)
+    Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampshigh-pressure-sodium-hps-lamps
+- type: product_id
+  content: prod_01KJR0TFGTAMBJDA8KGJTM1B3C
+docidentifier:
+- content: ANSI C78.42-2009 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '79'
+  - type: fileSize
+    content: 1.54 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC182MPart12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Portable Rechargeable Cells and Batteries—General
+    and Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Portable Rechargeable Cells and Batteries—General
+    and Specifications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-portable-rechargeable-cells-and-batteriesgeneral-and-specifications
+- type: product_id
+  content: prod_01KJTK4GKAH637TVEJXT6D5X7X
+docidentifier:
+- content: ANSI NEMA C18.2M, Part 1-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '51'
+  - type: fileSize
+    content: 596 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

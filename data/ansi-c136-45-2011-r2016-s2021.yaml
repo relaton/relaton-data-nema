@@ -1,0 +1,56 @@
+---
+id: ANSIC136452011R2016S2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Aluminum
+    Lighting Poles
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Aluminum
+    Lighting Poles
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentaluminum-lighting-poles
+- type: product_id
+  content: prod_01KJE0E8CKMM48A476G0AAW3R9
+docidentifier:
+- content: ANSI C136.45-2011 (R2016, S2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 294 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

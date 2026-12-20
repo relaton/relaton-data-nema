@@ -1,0 +1,54 @@
+---
+id: NEMABMSP22020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifying Building Management Systems and Data-Integrated Building Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifying Building Management Systems and Data-Integrated Building Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/specifying-building-management-systems-and-data-integrated-building-systems
+- type: product_id
+  content: prod_01KJD5CW0P3GD6WE0G4Q25QXAV
+docidentifier:
+- content: NEMA BMS P2-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 287 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

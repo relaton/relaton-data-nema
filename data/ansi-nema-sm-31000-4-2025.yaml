@@ -1,0 +1,54 @@
+---
+id: ANSINEMASM3100042025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Submeter – Additional Measurements Accuracy
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Submeter – Additional Measurements Accuracy
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-submeter-additional-measurements-accuracy
+- type: product_id
+  content: prod_01KK1R0ZZP9TFXQGMA6YHDT9XV
+docidentifier:
+- content: ANSI NEMA SM 31000-4-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: '488'
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

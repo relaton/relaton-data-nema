@@ -1,0 +1,53 @@
+---
+id: NEMAXW010002021R2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extruded Insulated Magnet Wire (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Extruded Insulated Magnet Wire (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/extruded-insulated-magnet-wire-2026
+- type: product_id
+  content: prod_01KZEP5X9B863MME4WZZ4HN4RK
+docidentifier:
+- content: NEMA XW 01000-2021 (R2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '32'
+  - type: fileSize
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

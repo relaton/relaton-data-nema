@@ -1,0 +1,58 @@
+---
+id: ANSINEMAC827772025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Testing and Measurement
+    Techniques—Voltage Dips, Short Interruptions, and Voltage Variations Immunity
+    Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Testing and Measurement
+    Techniques—Voltage Dips, Short Interruptions, and Voltage Variations Immunity
+    Tests
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmenttesting-and-measurement-techniquesvoltage-dips-short-interruptions-and-voltage-variations-immunity-tests
+- type: product_id
+  content: prod_01KJD6AG1DM7GHF62ZBF2NW0D9
+docidentifier:
+- content: ANSI NEMA C82.77-7-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 244 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMATP800492025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Labels for Pad-Mounted Switchgear and Transformers Sited in Public
+    Areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Labels for Pad-Mounted Switchgear and Transformers Sited in Public
+    Areas
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safety-labels-for-pad-mounted-switchgear-and-transformers-sited-in-public-areas
+- type: product_id
+  content: prod_01KJK61Z9W7RA8318CS5KT8KT5
+docidentifier:
+- content: NEMA TP 80049-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 1.56 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

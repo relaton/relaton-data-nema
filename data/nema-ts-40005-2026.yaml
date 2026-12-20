@@ -1,0 +1,54 @@
+---
+id: NEMATS400052026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Portable Traffic Signal Systems (PTSS) Standard 2026
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable Traffic Signal Systems (PTSS) Standard 2026
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/portable-traffic-signal-systems-ptss-standard-2026
+- type: product_id
+  content: prod_01KQ7WY8PG7SXWFRJ7K5DYJWNJ
+docidentifier:
+- content: NEMA TS 40005-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '73'
+  - type: fileSize
+    content: 1.24 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAIA272005R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 7: Fuzzy Control Programming'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 7: Fuzzy Control Programming'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/programmable-controllers-plc-part-7-fuzzy-control-programming
+- type: product_id
+  content: prod_01KJQJMWCKMJZWQCKZM7KF3SQT
+docidentifier:
+- content: NEMA IA 2.7-2005  (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '136'
+  - type: fileSize
+    content: 2.07 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

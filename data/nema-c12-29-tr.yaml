@@ -1,0 +1,54 @@
+---
+id: NEMAC1229TR
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Testing of Electricity Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Field Testing of Electricity Meters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/field-testing-of-electricity-meters
+- type: product_id
+  content: prod_01KJKE2WPSRP958S660RV9XK1B
+docidentifier:
+- content: NEMA C12.29 TR
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 112 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

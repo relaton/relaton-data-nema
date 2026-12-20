@@ -1,0 +1,54 @@
+---
+id: NEMABI500762025PreviouslyCableTrayTechnicalBulletinNo12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Parallel Phase Conductors in Cable Trays Provide Copper Savings
+  type: title-main
+- language: en
+  script: Latn
+  content: Parallel Phase Conductors in Cable Trays Provide Copper Savings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/parallel-phase-conductors-in-cable-trays-provide-copper-savings
+- type: product_id
+  content: prod_01KJBFRT5PF4QM82P4MNEVB0C4
+docidentifier:
+- content: NEMA BI 50076-2025 (Previously Cable Tray Technical Bulletin No.1 - 2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 215 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAABP112016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compatibility between Smoke Alarms and Arc-Fault Circuit Interrupters
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatibility between Smoke Alarms and Arc-Fault Circuit Interrupters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/compatibility-between-smoke-alarms-and-arc-fault-circuit-interrupters
+- type: product_id
+  content: prod_01KJDV6D87AFQ7X2Q9Q4S43CZB
+docidentifier:
+- content: NEMA ABP 11-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 153 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

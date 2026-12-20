@@ -1,0 +1,54 @@
+---
+id: NEMABI500452021R2025PreviouslyCableTiesApplicationGuide32021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 3: Application Environments: Corrosive Atmospheres'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 3: Application Environments: Corrosive Atmospheres'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-3-application-environments-corrosive-atmospheres
+- type: product_id
+  content: prod_01KJBGZAHSCMCXJMMZN13T8M5A
+docidentifier:
+- content: NEMA BI 50045-2021(R2025) (Previously Cable Ties Application Guide 3-2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 678 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

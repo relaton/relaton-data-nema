@@ -1,0 +1,56 @@
+---
+id: NEMAXR151991R1996R2001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Standard for the Determination of the Visible Entrance Field Size
+    of an X-Ray Image Intensifier (XRII) System
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Standard for the Determination of the Visible Entrance Field Size
+    of an X-Ray Image Intensifier (XRII) System
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/test-standard-for-the-determination-of-the-visible-entrance-field-size-of-an-x-ray-image-intensifier-xrii-system
+- type: product_id
+  content: prod_01KJATS7ACYWZ10RH7R8AAWF08
+docidentifier:
+- content: NEMA XR 15-1991 (R1996, R2001)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 382 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

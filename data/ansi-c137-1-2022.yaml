@@ -1,0 +1,56 @@
+---
+id: ANSIC13712022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems—0-10V Dimming Interface
+    for LED Drivers, Fluorescent Ballasts, and Controls
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems—0-10V Dimming Interface
+    for LED Drivers, Fluorescent Ballasts, and Controls
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-systems0-10v-dimming-interface-for-led-drivers-fluorescent-ballasts-and-controls
+- type: product_id
+  content: prod_01KK21CMJVD5KYECM065EXW0C0
+docidentifier:
+- content: ANSI C137.1-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 363 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

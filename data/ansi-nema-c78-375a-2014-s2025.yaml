@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC78375A2014S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Fluorescent Lamps—Guide for
+    Electrical Measures
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Fluorescent Lamps—Guide for
+    Electrical Measures
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsfluorescent-lampsguide-for-electrical-measures
+- type: product_id
+  content: prod_01KK22HGYDXSMFJ9EHCK9J9KMK
+docidentifier:
+- content: ANSI NEMA C78.375A-2014 (S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 391 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

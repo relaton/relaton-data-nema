@@ -1,0 +1,54 @@
+---
+id: NEMAIA1004242025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to Application of Low-voltage Automatic Transfer Switch Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to Application of Low-voltage Automatic Transfer Switch Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-to-application-of-low-voltage-automatic-transfer-switch-equipment
+- type: product_id
+  content: prod_01KJK589F301XMCDJ5D3MZ7VYD
+docidentifier:
+- content: NEMA IA 10042-4-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 254 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

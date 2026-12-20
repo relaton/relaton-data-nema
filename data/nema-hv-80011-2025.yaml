@@ -1,0 +1,56 @@
+---
+id: NEMAHV800112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Wet Process Porcelain and Toughened Glass Insulators for HVDC
+    Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Wet Process Porcelain and Toughened Glass Insulators for HVDC
+    Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-wet-process-porcelain-and-toughened-glass-insulators-for-hvdc-applications
+- type: product_id
+  content: prod_01KK2JNSSSHMTXZ8S8KMQM4TKP
+docidentifier:
+- content: NEMA HV 80011 2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 446 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAC1224TR2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Technical Report Definitions for Calculations of VA, VAh, VAR, and
+    VARh for Poly-Phase Electricity Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Technical Report Definitions for Calculations of VA, VAh, VAR, and
+    VARh for Poly-Phase Electricity Meters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-technical-report-definitions-for-calculations-of-va-vah-var-and-varh-for-poly-phase-electricity-meters
+- type: product_id
+  content: prod_01KJTG2WV5P09QBVPP64MJ4R98
+docidentifier:
+- content: NEMA C12.24 TR-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '65'
+  - type: fileSize
+    content: 1.76 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

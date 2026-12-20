@@ -1,0 +1,54 @@
+---
+id: ANSINEMAHN12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manufacturer Disclosure Statement for Medical Device Security
+  type: title-main
+- language: en
+  script: Latn
+  content: Manufacturer Disclosure Statement for Medical Device Security
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/manufacturer-disclosure-statement-for-medical-device-security
+- type: product_id
+  content: prod_01KJWQX9WQJ8JHR1Q18PF88805
+docidentifier:
+- content: ANSI/NEMA HN 1-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '36'
+  - type: fileSize
+    content: 343 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMABS310302025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residential Controls—Line Voltage Integrally Mounted Thermostats for Electric
+    Heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Residential Controls—Line Voltage Integrally Mounted Thermostats for Electric
+    Heaters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/residential-controlsline-voltage-integrally-mounted-thermostats-for-electric-heaters
+- type: product_id
+  content: prod_01KJKCTS8V9R0DKNKTDCPXTER5
+docidentifier:
+- content: NEMA BS 31030-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 277 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

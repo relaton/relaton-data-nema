@@ -1,0 +1,56 @@
+---
+id: NEMAUS800802026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Best Practices for the Decommissioning, Reuse, and Recycling of Photovoltaic
+    (PV) Modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Best Practices for the Decommissioning, Reuse, and Recycling of Photovoltaic
+    (PV) Modules
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/best-practices-for-the-decommissioning-reuse-and-recycling-of-photovoltaic-pv-modules
+- type: product_id
+  content: prod_01KZF0MK30FXGXYRJDJT898P8Z
+docidentifier:
+- content: NEMA US 80080-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 266 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

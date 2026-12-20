@@ -1,0 +1,54 @@
+---
+id: NEMABS310312013R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Annex A Energy-Efficiency Requirements for Programmable Thermostats
+  type: title-main
+- language: en
+  script: Latn
+  content: Annex A Energy-Efficiency Requirements for Programmable Thermostats
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/annex-a-energy-efficiency-requirements-for-programmable-thermostats
+- type: product_id
+  content: prod_01KJDYJGNPS502HA3JGVME9DYQ
+docidentifier:
+- content: NEMA BS 31031-2013 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 565 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC82112023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—High Frequency Fluorescent
+    Lamp Ballasts
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—High Frequency Fluorescent
+    Lamp Ballasts
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lamp-ballastshigh-frequency-fluorescent-lamp-ballasts
+- type: product_id
+  content: prod_01KJTDVKEYFCQPH654GT8CWTRA
+docidentifier:
+- content: ANSI C82.11-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '73'
+  - type: fileSize
+    content: 863 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

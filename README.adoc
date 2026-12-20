@@ -1,0 +1,59 @@
+= relaton-data-nema
+
+Bibliographic data of National Electrical Manufacturers Association (NEMA)
+publications in Relaton YAML format, for the `Relaton::Nema` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+NEMA publishes and sells its standards through the NEMA Standards Store
+(https://www.makeitelectric.store/us). The storefront reads its catalogue
+from `https://commerce.makeitelectric.store/store/products` with the
+storefront's publishable API key: the store lists 927 products — the NEMA
+series (`NEMA MG 10070-2026`, `NEMA ICS 2-2002, Part 9 (R2007, R2013)`, …),
+the store's space form `ANSI NEMA MW 01000-2025`, joint `ANSI/NEMA …`
+designations and the co-published `ANSI/ASHRAE/NEMA Standard 201-2016
+(RA2020)`.
+
+Only factual bibliographic metadata is copied: designation (the store's
+product subtitle), title, publication date, status, the PDF variant's page
+count and file size, the store product URL and the product id. No abstract is
+stored, and no fetch date is written into the records.
+
+A designation `Pubid::Nema` cannot read is written to `data/` but left out
+of the index: the document is unindexed, never lost. The crawl reports each
+such designation.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document for each NEMA store product
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Nema::Identifier`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-nema/. `Relaton::Nema::Bibliography`
+searches it and reads documents from
+`https://raw.githubusercontent.com/relaton/relaton-data-nema/main/data/`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec ruby crawler.rb     # crawl the NEMA Standards Store
+bundle exec ruby check_data.rb  # round-trip check of data/*.yaml
+----
+
+`crawler.rb` deletes the old `index-v*` files first and runs the fetcher in
+prune mode. Prune mode deletes the files of withdrawn products, but only
+when the crawl wrote at least 90% of the existing corpus. A crawl that stops
+early keeps `data/` as it was.
+
+The daily `Crawler` workflow runs `crawler.rb`, records `provenance.json`,
+and commits the result. `Deploy` then publishes the Pages index.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas). Do not edit them
+here: change the templates in `support/cimas-config/gh-actions/`.

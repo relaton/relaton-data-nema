@@ -1,0 +1,56 @@
+---
+id: ANSIC78442016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Double-Ended Metal Halide
+    Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Double-Ended Metal Halide
+    Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsdouble-ended-metal-halide-lamps
+- type: product_id
+  content: prod_01KJTNBBXM42S8V95JANYKD5R5
+docidentifier:
+- content: ANSI C78.44-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '48'
+  - type: fileSize
+    content: 583 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

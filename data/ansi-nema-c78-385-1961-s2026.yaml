@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC783851961S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of Measurement of Glow Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of Measurement of Glow Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/methods-of-measurement-of-glow-lamps
+- type: product_id
+  content: prod_01KRBQ58XFQWM6D4VK0QJ0W7EF
+docidentifier:
+- content: ANSI NEMA C78.385-1961 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 343 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMATC32021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Fittings for Use with Rigid PVC Conduit and Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl Chloride (PVC) Fittings for Use with Rigid PVC Conduit and Tubing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/polyvinyl-chloride-pvc-fittings-for-use-with-rigid-pvc-conduit-and-tubing
+- type: product_id
+  content: prod_01KJZZTDVEQM2RT8ZSYAN57A2T
+docidentifier:
+- content: NEMA TC 3-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 487 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

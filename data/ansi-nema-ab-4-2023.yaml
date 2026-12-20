@@ -1,0 +1,56 @@
+---
+id: ANSINEMAAB42023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Inspection and Preventive Maintenance of Molded-Case Circuit
+    Breakers Used in Commercial and Industrial Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Inspection and Preventive Maintenance of Molded-Case Circuit
+    Breakers Used in Commercial and Industrial Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-inspection-and-preventive-maintenance-of-molded-case-circuit-breakers-used-in-commercial-and-industrial-applications
+- type: product_id
+  content: prod_01KJWP5XBFHWYS1WEWKMKSCDEC
+docidentifier:
+- content: ANSI/NEMA AB 4-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '47'
+  - type: fileSize
+    content: 1.74 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

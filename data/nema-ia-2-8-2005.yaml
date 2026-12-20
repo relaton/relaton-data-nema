@@ -1,0 +1,56 @@
+---
+id: NEMAIA282005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 8: Guidelines for the Application
+    and Implementation of Programming Languages'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable Controllers (PLC), Part 8: Guidelines for the Application
+    and Implementation of Programming Languages'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/programmable-controllers-plc-part-8-guidelines-for-the-application-and-implementation-of-programming-languages
+- type: product_id
+  content: prod_01KJQQSX0HHYER3VGWS8AP7DXH
+docidentifier:
+- content: NEMA IA 2.8-2005
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2005-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '120'
+  - type: fileSize
+    content: 948 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

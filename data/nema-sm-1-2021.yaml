@@ -1,0 +1,54 @@
+---
+id: NEMASM12021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to General-Purpose Synchronous Motors without Excited Rotor Windings
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to General-Purpose Synchronous Motors without Excited Rotor Windings
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-to-general-purpose-synchronous-motors-without-excited-rotor-windings
+- type: product_id
+  content: prod_01KJQGXY8RWX4MDQ5BN6YNC4SP
+docidentifier:
+- content: NEMA SM 1-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '197'
+  - type: fileSize
+    content: 3.37 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

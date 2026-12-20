@@ -1,0 +1,54 @@
+---
+id: NEMALS200162018R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Predicted Energy Savings from Lighting Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Predicted Energy Savings from Lighting Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/predicted-energy-savings-from-lighting-systems
+- type: product_id
+  content: prod_01KJK33MEC30V1QW5E1FHQ03Q6
+docidentifier:
+- content: NEMA LS 20016-2018 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 680 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

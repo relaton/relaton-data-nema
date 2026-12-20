@@ -1,0 +1,54 @@
+---
+id: ANSIZ53512022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Safety Colors
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Safety Colors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-safety-colors
+- type: product_id
+  content: prod_01KJWNDPZ5EYPTXRF3REVB2P93
+docidentifier:
+- content: ANSI Z535.1-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '40'
+  - type: fileSize
+    content: 5.11 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

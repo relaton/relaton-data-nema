@@ -1,0 +1,56 @@
+---
+id: ANSIC78242001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Two-inch (51 mm) Integral-Reflector
+    Lamps with Front Covers and GU5.3 or GX5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Two-inch (51 mm) Integral-Reflector
+    Lamps with Front Covers and GU5.3 or GX5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampstwo-inch-51-mm-integral-reflector-lamps-with-front-covers-and-gu53-or-gx53-bases
+- type: product_id
+  content: prod_01KJ8WZZKGR5235ZG3SJ40ZCKW
+docidentifier:
+- content: ANSI C78.24-2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 46.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

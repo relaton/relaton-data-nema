@@ -1,0 +1,56 @@
+---
+id: ANSINEMAHP42021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic Fluorinated Ethylene Propylene (FEP) Insulated
+    High-Temperature Hook-Up Wire, Types KT (250 V), K (600 V) and KK (1,000 V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic Fluorinated Ethylene Propylene (FEP) Insulated
+    High-Temperature Hook-Up Wire, Types KT (250 V), K (600 V) and KK (1,000 V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-fluorinated-ethylene-propylene-fep-insulated-high-temperature-hook-up-wire-types-kt-250-v-k-600-v-and-kk-1000-v
+- type: product_id
+  content: prod_01KJK7KJQC3FMC9TB5D49P3309
+docidentifier:
+- content: ANSI/NEMA HP 4-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 324 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

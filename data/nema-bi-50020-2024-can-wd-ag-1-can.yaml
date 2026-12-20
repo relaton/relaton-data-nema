@@ -1,0 +1,54 @@
+---
+id: NEMABI500202024CANWDAG1CAN
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Guide for Isolated Ground Wiring Devices—Canadian Version
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Guide for Isolated Ground Wiring Devices—Canadian Version
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-guide-for-isolated-ground-wiring-devicescanadian-version
+- type: product_id
+  content: prod_01KK20QQEZ2WZ42GF6JBGBBP54
+docidentifier:
+- content: NEMA BI-50020-2024-CAN (WD-AG 1 CAN)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 705 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

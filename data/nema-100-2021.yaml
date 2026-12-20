@@ -1,0 +1,54 @@
+---
+id: NEMA1002021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire Insulation Colors for Lighting Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire Insulation Colors for Lighting Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/wire-insulation-colors-for-lighting-systems
+- type: product_id
+  content: prod_01KJK3BWK7VDEJCHAW4GNF8KKZ
+docidentifier:
+- content: NEMA 100-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-04-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 925 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

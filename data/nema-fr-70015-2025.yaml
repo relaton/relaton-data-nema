@@ -1,0 +1,56 @@
+---
+id: NEMAFR700152025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Importance of Licensing, Permitting, and Inspection to NEMA Member
+    Companies
+  type: title-main
+- language: en
+  script: Latn
+  content: The Importance of Licensing, Permitting, and Inspection to NEMA Member
+    Companies
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/the-importance-of-licensing-permitting-and-inspection-to-nema-member-companies
+- type: product_id
+  content: prod_01KJDWK55664R4ZVDE4ZFCR5JF
+docidentifier:
+- content: NEMA FR 70015-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 169 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

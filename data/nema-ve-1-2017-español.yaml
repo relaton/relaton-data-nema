@@ -1,0 +1,54 @@
+---
+id: NEMAVE12017ESPAOL
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sistemas de charolas metálicas
+  type: title-main
+- language: en
+  script: Latn
+  content: Sistemas de charolas metálicas
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/sistemas-de-charolas-metlicas
+- type: product_id
+  content: prod_01KK28Y90KQEZS7SQPDX9PG7KF
+docidentifier:
+- content: NEMA VE 1 2017-ESPAÑOL
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2017-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 442 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

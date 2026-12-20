@@ -1,0 +1,56 @@
+---
+id: NEMABI500102024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Seismic Certification Criteria for Nonstructural Electrical Components
+    for Commercial Building Code Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Seismic Certification Criteria for Nonstructural Electrical Components
+    for Commercial Building Code Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/seismic-certification-criteria-for-nonstructural-electrical-components-for-commercial-building-code-applications
+- type: product_id
+  content: prod_01KJR07Q1GVCKQT39BWQDHWYSB
+docidentifier:
+- content: NEMA BI 50010-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '98'
+  - type: fileSize
+    content: 3.51 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

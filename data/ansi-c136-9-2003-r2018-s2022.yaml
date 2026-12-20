@@ -1,0 +1,56 @@
+---
+id: ANSIC13692003R2018S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Socket
+    Support Assemblies for Metal Heads—Mechanical Interchangeability
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Socket
+    Support Assemblies for Metal Heads—Mechanical Interchangeability
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentsocket-support-assemblies-for-metal-headsmechanical-interchangeability
+- type: product_id
+  content: prod_01KJDY86TVSXEF1E0A353NWCTH
+docidentifier:
+- content: ANSI C136.9-2003 ( R2018, S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 75.4 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

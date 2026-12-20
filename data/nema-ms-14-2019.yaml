@@ -1,0 +1,56 @@
+---
+id: NEMAMS142019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Characterization of Radiofrequency (RF) Coil Heating in Magnetic Resonance
+    Imaging Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterization of Radiofrequency (RF) Coil Heating in Magnetic Resonance
+    Imaging Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/characterization-of-radiofrequency-rf-coil-heating-in-magnetic-resonance-imaging-systems
+- type: product_id
+  content: prod_01KJWVTS4XSVSSPR7D32DYEQBA
+docidentifier:
+- content: NEMA MS 14-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '33'
+  - type: fileSize
+    content: 488 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

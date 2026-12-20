@@ -1,0 +1,54 @@
+---
+id: NEMALSD222001R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Demand Reduction and Energy Savings Using Occupancy Sensors
+  type: title-main
+- language: en
+  script: Latn
+  content: Demand Reduction and Energy Savings Using Occupancy Sensors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/demand-reduction-and-energy-savings-using-occupancy-sensors
+- type: product_id
+  content: prod_01KJ91EJ4G0DQY5MXKXEMA3DTT
+docidentifier:
+- content: NEMA LSD 22-2001 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 475 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

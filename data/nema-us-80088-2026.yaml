@@ -1,0 +1,56 @@
+---
+id: NEMAUS800882026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Meter Socket Adapters as Customer-Owned Equipment: Electric Utility Best
+    Practices for Review and Implementation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Meter Socket Adapters as Customer-Owned Equipment: Electric Utility Best
+    Practices for Review and Implementation'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/meter-socket-adapters-as-customer-owned-equipment-electric-utility-best-practices-for-review-and-implementation
+- type: product_id
+  content: prod_01M787SS2ZCR0AXF8HYDQ0PHT9
+docidentifier:
+- content: NEMA US 80088-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 404 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

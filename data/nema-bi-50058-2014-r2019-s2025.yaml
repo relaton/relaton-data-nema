@@ -1,0 +1,54 @@
+---
+id: NEMABI500582014R2019S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Nonmetallic Tubing (ENT)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Nonmetallic Tubing (ENT)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-nonmetallic-tubing-ent
+- type: product_id
+  content: prod_01KJK561NJ532PTFTZDYT2Y50E
+docidentifier:
+- content: NEMA BI 50058-2014 (R2019,S2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 240 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

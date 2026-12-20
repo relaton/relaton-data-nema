@@ -1,0 +1,56 @@
+---
+id: ANSIC827712020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Electromagnetic Compatibility
+    (EMC) General Requirements and Criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Electromagnetic Compatibility
+    (EMC) General Requirements and Criteria
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmentelectromagnetic-compatibility-emc-general-requirements-and-criteria
+- type: product_id
+  content: prod_01KJK3V90KZFAY90DSV5XQ4AFC
+docidentifier:
+- content: ANSI C82.77-1-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 375 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

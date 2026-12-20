@@ -1,0 +1,54 @@
+---
+id: NEMALS200302020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power Quality Implications of Self-ballasted Lamps in Residences
+  type: title-main
+- language: en
+  script: Latn
+  content: Power Quality Implications of Self-ballasted Lamps in Residences
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/power-quality-implications-of-self-ballasted-lamps-in-residences
+- type: product_id
+  content: prod_01KK23659VTRNG5KM0WZ2QJR80
+docidentifier:
+- content: NEMA LS 20030-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 624 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

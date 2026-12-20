@@ -1,0 +1,54 @@
+---
+id: NEMABI500672017R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nonmetallic Riser U-Type Guards
+  type: title-main
+- language: en
+  script: Latn
+  content: Nonmetallic Riser U-Type Guards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nonmetallic-riser-u-type-guards
+- type: product_id
+  content: prod_01KK2383JM0XK7T664EBW6MXXC
+docidentifier:
+- content: NEMA BI 50067-2017(R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 290 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

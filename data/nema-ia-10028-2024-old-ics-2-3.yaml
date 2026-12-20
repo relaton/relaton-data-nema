@@ -1,0 +1,56 @@
+---
+id: NEMAIA100282024oldICS23
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instructions for the Handling, Installation, Operation and Maintenance
+    of Motor Control Centers Rated Not More Than 600 V
+  type: title-main
+- language: en
+  script: Latn
+  content: Instructions for the Handling, Installation, Operation and Maintenance
+    of Motor Control Centers Rated Not More Than 600 V
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/instructions-for-the-handling-installation-operation-and-maintenance-of-motor-control-centers-rated-not-more-than-600-v
+- type: product_id
+  content: prod_01KJZVYCBAJDWK3M20G5WDKCXT
+docidentifier:
+- content: NEMA IA 10028-2024 (old ICS 2.3)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 562 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

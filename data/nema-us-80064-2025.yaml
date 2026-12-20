@@ -1,0 +1,56 @@
+---
+id: NEMAUS800642025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Basic Application Profile for Distributed Energy Resources (DER) Transfer
+    Trip
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic Application Profile for Distributed Energy Resources (DER) Transfer
+    Trip
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/basic-application-profile-for-distributed-energy-resources-der-transfer-trip
+- type: product_id
+  content: prod_01KJWT2KJZMBTVT1P6BD5CRAV7
+docidentifier:
+- content: NEMA US 80064-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '32'
+  - type: fileSize
+    content: 445 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

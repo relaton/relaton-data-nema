@@ -1,0 +1,56 @@
+---
+id: NEMABS310502010R2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Instructions for Handling, Installation, Operation and Maintenance
+    of Busway Rated 600 V or Less
+  type: title-main
+- language: en
+  script: Latn
+  content: General Instructions for Handling, Installation, Operation and Maintenance
+    of Busway Rated 600 V or Less
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/general-instructions-for-handling-installation-operation-and-maintenance-of-busway-rated-600-v-or-less
+- type: product_id
+  content: prod_01KK1S34677BVNKSN6HZ1S3P1V
+docidentifier:
+- content: NEMA BS 31050 - 2010 (R2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 512 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

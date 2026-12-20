@@ -1,0 +1,56 @@
+---
+id: ANSIC12IEC6205661ED4
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 6-1: Object Identification System (OBIS)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 6-1: Object Identification System (OBIS)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-metering-data-exchange-the-dlms-cosem-suite-part-6-1-object-identification-system-obis
+- type: product_id
+  content: prod_01KJTJE77BE81VD9SBJPCNYQS9
+docidentifier:
+- content: ANSI C12 IEC 62056-6-1 ED 4
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '51'
+  - type: fileSize
+    content: 830 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAUS800552024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Best-in-class Roadmap for Distribution Communication Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Best-in-class Roadmap for Distribution Communication Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/best-in-class-roadmap-for-distribution-communication-systems
+- type: product_id
+  content: prod_01KJK74CSP7NPXMKZVA22CYM8C
+docidentifier:
+- content: NEMA US 80055-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 1.08 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

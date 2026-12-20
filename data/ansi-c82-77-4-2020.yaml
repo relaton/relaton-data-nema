@@ -1,0 +1,56 @@
+---
+id: ANSIC827742020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Power Line Frequency
+    Magnetic Field Immunity Test
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Power Line Frequency
+    Magnetic Field Immunity Test
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmentpower-line-frequency-magnetic-field-immunity-test
+- type: product_id
+  content: prod_01KJDTPSVWTDF1ZSM7BXA62EW2
+docidentifier:
+- content: ANSI C82.77-4-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 231 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

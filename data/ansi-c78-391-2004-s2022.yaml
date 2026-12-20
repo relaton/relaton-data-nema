@@ -1,0 +1,56 @@
+---
+id: ANSIC783912004S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Characteristics of Subminiature
+    Lamps of T1 and T1-3/4 Shapes
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Characteristics of Subminiature
+    Lamps of T1 and T1-3/4 Shapes
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampscharacteristics-of-subminiature-lamps-of-t1-and-t1-34-shapes
+- type: product_id
+  content: prod_01KK22KZ7RC3MGEWNK49SQPH2H
+docidentifier:
+- content: ANSI C78.391-2004 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 261 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

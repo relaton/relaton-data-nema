@@ -1,0 +1,56 @@
+---
+id: ANSIC7814031997S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Tungsten Halogen (TH) Lamps
+    with G6.35, GX6.35 and GY6.35 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Tungsten Halogen (TH) Lamps
+    with G6.35, GX6.35 and GY6.35 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampstungsten-halogen-th-lamps-with-g635-gx635-and-gy635-bases
+- type: product_id
+  content: prod_01KJJQW7CXWHG17WCX0XC14V9R
+docidentifier:
+- content: ANSI C78.1403-1997 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 272 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

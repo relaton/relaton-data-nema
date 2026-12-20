@@ -1,0 +1,56 @@
+---
+id: ANSIC13732017R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems— Minimum Requirements for
+    installation of Energy Efficient Power over Ethernet (PoE) Lighting Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Systems— Minimum Requirements for
+    installation of Energy Efficient Power over Ethernet (PoE) Lighting Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-systems-minimum-requirements-for-installation-of-energy-efficient-power-over-ethernet-poe-lighting-systems
+- type: product_id
+  content: prod_01KJK41GPMWM230S0JY645FZG5
+docidentifier:
+- content: ANSI C137.3-2017 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 194 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

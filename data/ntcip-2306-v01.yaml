@@ -1,0 +1,56 @@
+---
+id: NTCIP2306v01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Profile for XML Message Encoding and Transport in ITS Center-to-Center
+    Communications
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Profile for XML Message Encoding and Transport in ITS Center-to-Center
+    Communications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-profile-for-xml-message-encoding-and-transport-in-its-center-to-center-communications
+- type: product_id
+  content: prod_01KJTFV903TW87PXNQSETRPM66
+docidentifier:
+- content: NTCIP 2306 v01
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-02-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '70'
+  - type: fileSize
+    content: 825 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

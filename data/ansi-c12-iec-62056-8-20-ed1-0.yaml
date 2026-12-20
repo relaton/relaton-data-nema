@@ -1,0 +1,56 @@
+---
+id: ANSIC12IEC62056820ED10
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 8-20: Mesh Communication Profile for Neighbourhood Networks'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Electricity Metering Data Exchange – The
+    DLMS/ COSEM Suite Part 8-20: Mesh Communication Profile for Neighbourhood Networks'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electricity-metering-data-exchange-the-dlms-cosem-suite-part-8-20-mesh-communication-profile-for-neighbourhood-networks
+- type: product_id
+  content: prod_01KJWTR0KTH1CH5ZV200BPDVKW
+docidentifier:
+- content: ANSI C12/IEC 62056-8-20 ED1.0
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '33'
+  - type: fileSize
+    content: '1.22'
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

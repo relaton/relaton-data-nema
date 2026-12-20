@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136492021R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Plasma
+    Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Plasma
+    Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentplasma-lighting
+- type: product_id
+  content: prod_01KJKFMCVR6CFFZ3HHF5QVAFWS
+docidentifier:
+- content: ANSI NEMA C136.49-2021(R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 403 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

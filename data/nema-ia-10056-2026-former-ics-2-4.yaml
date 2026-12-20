@@ -1,0 +1,59 @@
+---
+id: NEMAIA100562026formerICS24
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA and IEC Devices for Motor Service
+  type: title-intro
+- language: en
+  script: Latn
+  content: A Guide for Understanding the Differences
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA and IEC Devices for Motor Service - A Guide for Understanding the
+    Differences
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-and-iec-devices-for-motor-service-a-guide-for-understanding-the-differences
+- type: product_id
+  content: prod_01KTVYW7SSMCE3MA7J8ND7ZRVV
+docidentifier:
+- content: NEMA IA 10056-2026 (former ICS 2.4)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 448 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

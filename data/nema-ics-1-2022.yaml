@@ -1,0 +1,54 @@
+---
+id: NEMAICS12022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Industrial Control and Systems: General Requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial Control and Systems: General Requirements'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/industrial-control-and-systems-general-requirements
+- type: product_id
+  content: prod_01KJTJ6WSJM5Z1B007YVCT5NWT
+docidentifier:
+- content: NEMA ICS 1-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '54'
+  - type: fileSize
+    content: 999 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAWC230721999S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Continuity of Coating Testing for Electrical Conductors NEMA Standards
+    Publication
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuity of Coating Testing for Electrical Conductors NEMA Standards
+    Publication
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/continuity-of-coating-testing-for-electrical-conductors-nema-standards-publication
+- type: product_id
+  content: prod_01M7JKY3T1X96BJAD18HF3Q2R3
+docidentifier:
+- content: NEMA WC 23072-1999 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 207 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAUS800742025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data Center Design Considerations for Energy Storage Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Data Center Design Considerations for Energy Storage Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/data-center-design-considerations-for-energy-storage-systems
+- type: product_id
+  content: prod_01KJBF45TGP96C1SMS0JM5D9TY
+docidentifier:
+- content: NEMA US 80074- 2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 186 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

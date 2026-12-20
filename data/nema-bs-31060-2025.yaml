@@ -1,0 +1,54 @@
+---
+id: NEMABS310602025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design Considerations for Fire and Life Safety Equipment in Data Centers
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Considerations for Fire and Life Safety Equipment in Data Centers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/design-considerations-for-fire-and-life-safety-equipment-in-data-centers
+- type: product_id
+  content: prod_01KJZXN9631Z4WF64QTB9Q94MD
+docidentifier:
+- content: NEMA BS 31060-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 462 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

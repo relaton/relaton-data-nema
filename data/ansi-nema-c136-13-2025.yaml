@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136132025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Metal
+    Brackets for Wood Poles
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Metal
+    Brackets for Wood Poles
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentmetal-brackets-for-wood-poles
+- type: product_id
+  content: prod_01KJK6WHPKNQD2AYWWM3M0K3BJ
+docidentifier:
+- content: ANSI NEMA C136.13-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 486 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

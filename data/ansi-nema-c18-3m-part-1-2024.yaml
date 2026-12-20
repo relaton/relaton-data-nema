@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC183MPart12024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Portable Lithium Primary Cells and Batteries—General
+    and Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Portable Lithium Primary Cells and Batteries—General
+    and Specifications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-portable-lithium-primary-cells-and-batteriesgeneral-and-specifications
+- type: product_id
+  content: prod_01KJWPR1G4RDERGR39BQ348A30
+docidentifier:
+- content: ANSI NEMA C18.3M Part 1-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '40'
+  - type: fileSize
+    content: 400 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

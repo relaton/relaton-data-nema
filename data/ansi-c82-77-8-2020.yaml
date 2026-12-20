@@ -1,0 +1,54 @@
+---
+id: ANSIC827782020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Fast Transients
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Fast Transients
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmentfast-transients
+- type: product_id
+  content: prod_01KJD680N47Z77RMVCMAC3T3GY
+docidentifier:
+- content: ANSI C82.77-8-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 176 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

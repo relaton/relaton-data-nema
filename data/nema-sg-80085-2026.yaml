@@ -1,0 +1,58 @@
+---
+id: NEMASG800852026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Listing Requirements Clarification and Field Evaluation as Alternative
+    for Switchgear and Industrial Control Assemblies Rated at Not Over and Over 15,000
+    Volts ac or dc, Nominal
+  type: title-main
+- language: en
+  script: Latn
+  content: Listing Requirements Clarification and Field Evaluation as Alternative
+    for Switchgear and Industrial Control Assemblies Rated at Not Over and Over 15,000
+    Volts ac or dc, Nominal
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/listing-requirements-clarification-and-field-evaluation-as-alternative-for-switchgear-and-industrial-control-assemblies-rated-at-not-over-and-over-15000-volts-ac-or-dc-nominal
+- type: product_id
+  content: prod_01M5JKX6HE3AV2SCRH0QBEP892
+docidentifier:
+- content: NEMA SG 80085-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 157 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

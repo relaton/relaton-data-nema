@@ -1,0 +1,54 @@
+---
+id: NEMAUTES12018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Comments on the University of Twente Electronic Meter Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Comments on the University of Twente Electronic Meter Tests
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-comments-on-the-university-of-twente-electronic-meter-tests
+- type: product_id
+  content: prod_01KJBFKNE6NWHPNSWS4EQVCTTH
+docidentifier:
+- content: NEMA UTE S1-2018
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-10-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 435 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

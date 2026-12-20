@@ -1,0 +1,56 @@
+---
+id: ANSIC78LL12562003S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedures for Fluorescent
+    Lamp Sample Preparation and the Toxicity Characteristic Leaching Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Procedures for Fluorescent
+    Lamp Sample Preparation and the Toxicity Characteristic Leaching Procedure
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsprocedures-for-fluorescent-lamp-sample-preparation-and-the-toxicity-characteristic-leaching-procedure
+- type: product_id
+  content: prod_01KK1TPXGYHQ33SV4NHP9M7EFG
+docidentifier:
+- content: ANSI C78.LL 1256-2003 (S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 250 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMABI5007320212025PreviouslyApplicationGuideVibration2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide: Application Environments: Vibration'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide: Application Environments: Vibration'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-application-environments-vibration
+- type: product_id
+  content: prod_01KJAWWNRGH7BCE11BVQBN5K8X
+docidentifier:
+- content: NEMA BI 50073- 2021 (2025) (Previously Application Guide Vibration-2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '3'
+  - type: fileSize
+    content: 117 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

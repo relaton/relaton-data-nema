@@ -1,0 +1,54 @@
+---
+id: NEMABI501012026PreviouslyCB150012022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metal Cable Bus Installation Guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal Cable Bus Installation Guidelines
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/metal-cable-bus-installation-guidelines
+- type: product_id
+  content: prod_01KZF2KH02FCNYMN0VW7FC9D33
+docidentifier:
+- content: NEMA BI 50101-2026 (Previously CB 15001-2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '37'
+  - type: fileSize
+    content: 5.20 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

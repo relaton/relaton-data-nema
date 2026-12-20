@@ -1,0 +1,56 @@
+---
+id: ANSIC783701997S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Method of Designation for Electric Lamps—Photographic,
+    Stage and Studio
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Method of Designation for Electric Lamps—Photographic,
+    Stage and Studio
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-method-of-designation-for-electric-lampsphotographic-stage-and-studio
+- type: product_id
+  content: prod_01KJWPECQBFBPN65RQTAA1JVFN
+docidentifier:
+- content: ANSI C78.370-1997 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '39'
+  - type: fileSize
+    content: 1.41 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

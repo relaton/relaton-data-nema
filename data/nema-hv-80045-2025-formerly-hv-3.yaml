@@ -1,0 +1,54 @@
+---
+id: NEMAHV800452025FormerlyHV3
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Suggested Purchase Specification Guidelines for High Voltage Insulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Suggested Purchase Specification Guidelines for High Voltage Insulators
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/suggested-purchase-specification-guidelines-for-high-voltage-insulators
+- type: product_id
+  content: prod_01KJDSPVFQRSMSKMA5BR481TJW
+docidentifier:
+- content: NEMA HV 80045 2025 (Formerly HV 3)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 170 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

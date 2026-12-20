@@ -1,0 +1,56 @@
+---
+id: NEMABI500702025PreviouslyNEMATCB42021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for the Selection and Installation of Smooth-Wall Coilable High-Density
+    Polyethylene (HDPE) Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the Selection and Installation of Smooth-Wall Coilable High-Density
+    Polyethylene (HDPE) Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-the-selection-and-installation-of-smooth-wall-coilable-high-density-polyethylene-hdpe-conduit
+- type: product_id
+  content: prod_01KJZW0TK9S188PEDZNA82QPEY
+docidentifier:
+- content: NEMA BI 50070-2025 (Previously NEMA TCB 4-2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 1.00 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAST202021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dry Type Transformers for General Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Dry Type Transformers for General Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/dry-type-transformers-for-general-applications
+- type: product_id
+  content: prod_01KJQZJDCFDFHM2PEB18EQ41MQ
+docidentifier:
+- content: NEMA ST 20-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '110'
+  - type: fileSize
+    content: 2.89 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

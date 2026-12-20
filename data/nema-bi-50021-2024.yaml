@@ -1,0 +1,54 @@
+---
+id: NEMABI500212024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Drain Openings in Boxes and Conduit Bodies Listed for Damp or Wet Locations
+  type: title-main
+- language: en
+  script: Latn
+  content: Drain Openings in Boxes and Conduit Bodies Listed for Damp or Wet Locations
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/drain-openings-in-boxes-and-conduit-bodies-listed-for-damp-or-wet-locations
+- type: product_id
+  content: prod_01KJBHQ4H946AW79S1SG6W4GPP
+docidentifier:
+- content: NEMA BI-50021-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 288 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

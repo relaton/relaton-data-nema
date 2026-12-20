@@ -1,0 +1,58 @@
+---
+id: ANSINEMAC827732025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Electromagnetic Compatibility
+    (EMC) Testing and Measurement Techniques—Radiated, Radio-Frequency Electromagnetic
+    Field Immunity Test
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lighting Equipment—Electromagnetic Compatibility
+    (EMC) Testing and Measurement Techniques—Radiated, Radio-Frequency Electromagnetic
+    Field Immunity Test
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lighting-equipmentelectromagnetic-compatibility-emc-testing-and-measurement-techniquesradiated-radio-frequency-electromagnetic-field-immunity-test
+- type: product_id
+  content: prod_01KJDTKGM2GGZ1XXCGHNZDMSMJ
+docidentifier:
+- content: ANSI NEMA C82.77-3-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 164 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

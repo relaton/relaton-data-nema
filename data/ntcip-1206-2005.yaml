@@ -1,0 +1,54 @@
+---
+id: NTCIP12062005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Object Definitions for Data Collection and Monitoring (DCM) Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Object Definitions for Data Collection and Monitoring (DCM) Devices
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/object-definitions-for-data-collection-and-monitoring-dcm-devices
+- type: product_id
+  content: prod_01KJAQPCHESHQRF2F22RST62KS
+docidentifier:
+- content: NTCIP 1206:2005
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2005-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '288'
+  - type: fileSize
+    content: 2.05 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

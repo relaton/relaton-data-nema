@@ -1,0 +1,56 @@
+---
+id: C7852017R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Performance
+    of Self-ballasted Compact Fluorescent Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for Performance
+    of Self-ballasted Compact Fluorescent Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsspecifications-for-performance-of-self-ballasted-compact-fluorescent-lamps
+- type: product_id
+  content: prod_01KJJNP847JWFN269P8T6HHJS9
+docidentifier:
+- content: C78.5-2017 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 205 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

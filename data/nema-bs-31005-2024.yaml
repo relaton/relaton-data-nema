@@ -1,0 +1,54 @@
+---
+id: NEMABS310052024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Training Manual on Fire Alarm Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Training Manual on Fire Alarm Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/training-manual-on-fire-alarm-systems
+- type: product_id
+  content: prod_01KJQZZ6EGJG87C16H5KTJNX3F
+docidentifier:
+- content: NEMA BS 31005-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '103'
+  - type: fileSize
+    content: 2.61 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

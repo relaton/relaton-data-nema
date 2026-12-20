@@ -1,0 +1,54 @@
+---
+id: NEMABS310432023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Application of Flame Detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Application of Flame Detection
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-application-of-flame-detection
+- type: product_id
+  content: prod_01KJWTJ2HC7F0BHW5VEK0VE4C7
+docidentifier:
+- content: NEMA BS 31043-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '33'
+  - type: fileSize
+    content: 1.10 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

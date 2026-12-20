@@ -1,0 +1,56 @@
+---
+id: ANSINEMAPB212023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Instructions for Proper Handling, Installation, Operation and Maintenance
+    of Deadfront Distribution Switchboards Rated 1000 Volts or Less
+  type: title-main
+- language: en
+  script: Latn
+  content: General Instructions for Proper Handling, Installation, Operation and Maintenance
+    of Deadfront Distribution Switchboards Rated 1000 Volts or Less
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/general-instructions-for-proper-handling-installation-operation-and-maintenance-of-deadfront-distribution-switchboards-rated-1000-volts-or-less
+- type: product_id
+  content: prod_01KJZXK2HHY74GWN15YF9Q82XB
+docidentifier:
+- content: ANSI/NEMA PB 2.1-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 906 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC11962024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Connectors—Non-Sealed, Multiport
+    Connector Systems Rated 600 V or Less for Aluminum and Copper Conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Connectors—Non-Sealed, Multiport
+    Connector Systems Rated 600 V or Less for Aluminum and Copper Conductors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-connectorsnon-sealed-multiport-connector-systems-rated-600-v-or-less-for-aluminum-and-copper-conductors
+- type: product_id
+  content: prod_01KJZWNCH4T3T5Y1RRR47459NY
+docidentifier:
+- content: ANSI NEMA C119.6-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 954 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

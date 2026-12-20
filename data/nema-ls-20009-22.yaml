@@ -1,0 +1,54 @@
+---
+id: NEMALS2000922
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controlled Emergency Lighting, a Technical Clarification Bulletin
+  type: title-main
+- language: en
+  script: Latn
+  content: Controlled Emergency Lighting, a Technical Clarification Bulletin
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/controlled-emergency-lighting-a-technical-clarification-bulletin
+- type: product_id
+  content: prod_01KJJRHMGN8J1PNQB8TZZ21SFW
+docidentifier:
+- content: NEMA LS 20009-22
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 1.01 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

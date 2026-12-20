@@ -1,0 +1,56 @@
+---
+id: ANSIC78221995S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Incandescent Lamps—A, G, PS and Similar
+    Shapes with E39 Mogul Screw Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Incandescent Lamps—A, G, PS and Similar
+    Shapes with E39 Mogul Screw Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-incandescent-lampsa-g-ps-and-similar-shapes-with-e39-mogul-screw-bases
+- type: product_id
+  content: prod_01KK1RBKT9RHTQ4EQ4QZQCG7BC
+docidentifier:
+- content: ANSI C78.22-1995 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 758 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

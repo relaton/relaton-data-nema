@@ -1,0 +1,54 @@
+---
+id: NTCIP1211v02
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Object Definitions for Signal Control and Prioritization (SCP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Object Definitions for Signal Control and Prioritization (SCP)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/object-definitions-for-signal-control-and-prioritization-scp
+- type: product_id
+  content: prod_01KJQJ3Z8CAG6E4YNG033ANJZ4
+docidentifier:
+- content: NTCIP 1211 v02
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2014-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '152'
+  - type: fileSize
+    content: 1.39 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

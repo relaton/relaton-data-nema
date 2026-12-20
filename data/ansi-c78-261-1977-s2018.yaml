@@ -1,0 +1,56 @@
+---
+id: ANSIC782611977S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Specification for Tubular—Incandescent Infrared
+    Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Specification for Tubular—Incandescent Infrared
+    Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-specification-for-tubularincandescent-infrared-lamps
+- type: product_id
+  content: prod_01KJBGS5TT47RZNKBRP3SKTBJY
+docidentifier:
+- content: ANSI C78.261-1977 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 166 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

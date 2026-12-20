@@ -1,0 +1,54 @@
+---
+id: NEMAUS800702026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Real-Time Health Monitoring and Analysis of Switchgear
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Real-Time Health Monitoring and Analysis of Switchgear
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-real-time-health-monitoring-and-analysis-of-switchgear
+- type: product_id
+  content: prod_01KK29D71HWZZR2V7ZB67WJPDS
+docidentifier:
+- content: NEMA US 80070-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 291 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

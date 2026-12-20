@@ -1,0 +1,54 @@
+---
+id: NEMA700172026PreviouslyIRSC1012020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Position on Conformity Assessment (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Position on Conformity Assessment (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-position-on-conformity-assessment-2026
+- type: product_id
+  content: prod_01KK2ATH4D2VP8CRXAE2QX3Z6W
+docidentifier:
+- content: NEMA 70017-2026 Previously (IRSC 101-2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 202 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

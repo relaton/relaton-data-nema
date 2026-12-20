@@ -1,0 +1,54 @@
+---
+id: NEMABI500122023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA GFCI State Adoption Whitepaper
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA GFCI State Adoption Whitepaper
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-gfci-state-adoption-whitepaper
+- type: product_id
+  content: prod_01KJDW2R0PVH781GDWMBFJ23GE
+docidentifier:
+- content: NEMA BI 50012 - 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 154 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

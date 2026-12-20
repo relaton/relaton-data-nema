@@ -1,0 +1,56 @@
+---
+id: ANSIC7814512002S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Use of Protective Shields
+    with Tungsten Halogen (TH) Lamps—Cautionary Notice
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Use of Protective Shields
+    with Tungsten Halogen (TH) Lamps—Cautionary Notice
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsuse-of-protective-shields-with-tungsten-halogen-th-lampscautionary-notice
+- type: product_id
+  content: prod_01KJAWA1TTV43XQ74GV1YMNM8A
+docidentifier:
+- content: ANSI C78.1451-2002 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '2'
+  - type: fileSize
+    content: 405 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

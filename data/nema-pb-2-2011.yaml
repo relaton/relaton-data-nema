@@ -1,0 +1,54 @@
+---
+id: NEMAPB22011
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Deadfront Distribution Switchboards
+  type: title-main
+- language: en
+  script: Latn
+  content: Deadfront Distribution Switchboards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/deadfront-distribution-switchboards
+- type: product_id
+  content: prod_01KJ9190JYTHFR8PV7JGT7PA9T
+docidentifier:
+- content: NEMA PB 2-2011
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2011-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '36'
+  - type: fileSize
+    content: 321 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

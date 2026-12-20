@@ -1,0 +1,56 @@
+---
+id: NEMAHV800362016R2023formerlyNEMA107
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of Measurement of Radio Influence Voltage (RIV) of High Voltage
+    Apparatus
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of Measurement of Radio Influence Voltage (RIV) of High Voltage
+    Apparatus
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/methods-of-measurement-of-radio-influence-voltage-riv-of-high-voltage-apparatus
+- type: product_id
+  content: prod_01KK1YZM06ZVXZC6NNBSRGPK8H
+docidentifier:
+- content: NEMA HV 80036-2016 (R2023) formerly NEMA 107
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-09-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 956 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

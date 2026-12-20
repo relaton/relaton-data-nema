@@ -1,0 +1,58 @@
+---
+id: ANSIC7814132001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Dimensions and Centering Systems for Projection
+    Lamps—51 mm (2 in.) Integral Reflector, Rim Reference Lamps with GX5.3, GY5.3
+    and GU5.3 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Dimensions and Centering Systems for Projection
+    Lamps—51 mm (2 in.) Integral Reflector, Rim Reference Lamps with GX5.3, GY5.3
+    and GU5.3 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-dimensions-and-centering-systems-for-projection-lamps51-mm-2-in-integral-reflector-rim-reference-lamps-with-gx53-gy53-and-gu53-bases
+- type: product_id
+  content: prod_01KJ8WJGY3EK9STKWY8QZKAD6Z
+docidentifier:
+- content: ANSI C78.1413-2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 57.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

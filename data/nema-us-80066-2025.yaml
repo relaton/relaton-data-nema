@@ -1,0 +1,54 @@
+---
+id: NEMAUS800662025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Basic Application Profile for Volt/Var Control
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic Application Profile for Volt/Var Control
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/basic-application-profile-for-voltvar-control
+- type: product_id
+  content: prod_01KJZW55NDBVTW06BRA111FXKZ
+docidentifier:
+- content: NEMA US 80066-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 603 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

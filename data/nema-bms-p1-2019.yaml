@@ -1,0 +1,56 @@
+---
+id: NEMABMSP12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building Management Systems—Optimizing Building Energy Performance and
+    Occupant Comfort, Productivity, Safety, and Security
+  type: title-main
+- language: en
+  script: Latn
+  content: Building Management Systems—Optimizing Building Energy Performance and
+    Occupant Comfort, Productivity, Safety, and Security
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/building-management-systemsoptimizing-building-energy-performance-and-occupant-comfort-productivity-safety-and-security
+- type: product_id
+  content: prod_01KJD6T7219X6RGNYWYWJDF7Y3
+docidentifier:
+- content: NEMA BMS P1-2019
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2019-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 481 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

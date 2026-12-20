@@ -1,0 +1,56 @@
+---
+id: ANSIC7814212002
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Dimensions and Centering Systems for Projection
+    Lamps—35 mm Integral Reflector, Rim Reference Lamps with GZ4 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Dimensions and Centering Systems for Projection
+    Lamps—35 mm Integral Reflector, Rim Reference Lamps with GZ4 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-dimensions-and-centering-systems-for-projection-lamps35-mm-integral-reflector-rim-reference-lamps-with-gz4-bases
+- type: product_id
+  content: prod_01KJ8WBZEZ7Q3PF1Y10AYSQA6A
+docidentifier:
+- content: ANSI C78.1421-2002
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2002-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 56.4 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

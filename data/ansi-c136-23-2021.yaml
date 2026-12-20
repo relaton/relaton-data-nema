@@ -1,0 +1,56 @@
+---
+id: ANSIC136232021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Architectural Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Enclosed
+    Architectural Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentenclosed-architectural-luminaires
+- type: product_id
+  content: prod_01KJJR0T08N4WDWGQMFSH4QEAP
+docidentifier:
+- content: ANSI C136.23-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 253 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

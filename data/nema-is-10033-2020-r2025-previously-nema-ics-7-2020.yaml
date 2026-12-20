@@ -1,0 +1,54 @@
+---
+id: NEMAIS100332020R2025PreviouslyNEMAICS72020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable Speed Drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Adjustable Speed Drives
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/adjustable-speed-drives
+- type: product_id
+  content: prod_01KJJNGFK182C15JDDCNBNH47P
+docidentifier:
+- content: NEMA IS 10033-2020 (R2025) (Previously NEMA ICS 7-2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 228 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC783742015R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Light-Emitting Diode Package
+    Specification Sheet for General Illumination Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Light-Emitting Diode Package
+    Specification Sheet for General Illumination Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampslight-emitting-diode-package-specification-sheet-for-general-illumination-applications
+- type: product_id
+  content: prod_01KJZYW6GEDRYMY3NWNE2GD9N6
+docidentifier:
+- content: ANSI C78.374-2015 (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 415 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: ANSIC7814522004S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Projection Lamps—Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Projection Lamps—Vocabulary
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsprojection-lampsvocabulary
+- type: product_id
+  content: prod_01KK1TMA1JQCBJBNTRJC28Z7PS
+docidentifier:
+- content: ANSI C78.1452-2004 (S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 320 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

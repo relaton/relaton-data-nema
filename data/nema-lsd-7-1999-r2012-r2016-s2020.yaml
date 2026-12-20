@@ -1,0 +1,54 @@
+---
+id: NEMALSD71999R2012R2016S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultraviolet Radiation (UV) from Fluorescent Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Ultraviolet Radiation (UV) from Fluorescent Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/ultraviolet-radiation-uv-from-fluorescent-lamps
+- type: product_id
+  content: prod_01KJAXWFVW142QRBHMTB8K046S
+docidentifier:
+- content: NEMA LSD 7-1999 (R2012, R2016, S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '3'
+  - type: fileSize
+    content: 178 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

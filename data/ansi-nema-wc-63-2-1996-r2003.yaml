@@ -1,0 +1,54 @@
+---
+id: ANSINEMAWC6321996R2003
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Standard for Coaxial Premise Data Communications Cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Standard for Coaxial Premise Data Communications Cables
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/performance-standard-for-coaxial-premise-data-communications-cables
+- type: product_id
+  content: prod_01KJAR6K5TV3VD5C8DK56ZJHR2
+docidentifier:
+- content: ANSI/NEMA WC 63.2-1996 (R2003)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2003-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 179 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

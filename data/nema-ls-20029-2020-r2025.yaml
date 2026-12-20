@@ -1,0 +1,56 @@
+---
+id: NEMALS200292020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement Methods and Performance Variation for Verification Testing
+    of General Purpose Lamps and Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement Methods and Performance Variation for Verification Testing
+    of General Purpose Lamps and Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/measurement-methods-and-performance-variation-for-verification-testing-of-general-purpose-lamps-and-systems
+- type: product_id
+  content: prod_01KJD4X6KVKMYXK7FEJY1F12CQ
+docidentifier:
+- content: NEMA LS 20029-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 528 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

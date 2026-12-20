@@ -1,0 +1,56 @@
+---
+id: NEMA7090112024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 1 Low Voltage Power Distribution Equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 1 Low Voltage Power Distribution Equipment'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-1-low-voltage-power-distribution-equipment
+- type: product_id
+  content: prod_01KJJRF4YE0X77KXXG4M1Z3Q4N
+docidentifier:
+- content: NEMA 70901-1-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 80.3 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

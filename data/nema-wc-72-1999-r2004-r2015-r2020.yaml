@@ -1,0 +1,54 @@
+---
+id: NEMAWC721999R2004R2015R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Continuity of Coating Testing for Electrical Conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuity of Coating Testing for Electrical Conductors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/continuity-of-coating-testing-for-electrical-conductors
+- type: product_id
+  content: prod_01KJDYQCGFSVGWBB50ERVRCTDK
+docidentifier:
+- content: NEMA WC 72-1999 (R2004, R2015, R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 189 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

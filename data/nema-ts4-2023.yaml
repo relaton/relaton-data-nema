@@ -1,0 +1,54 @@
+---
+id: NEMATS42023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hardware Standards for Dynamic Message Signs (DMS) with NTCIP Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardware Standards for Dynamic Message Signs (DMS) with NTCIP Requirements
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/hardware-standards-for-dynamic-message-signs-dms-with-ntcip-requirements
+- type: product_id
+  content: prod_01KJR1R28PF1Y014VR5ZAB49TG
+docidentifier:
+- content: NEMA TS4 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '93'
+  - type: fileSize
+    content: 953 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

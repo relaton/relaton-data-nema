@@ -1,0 +1,54 @@
+---
+id: NEMAMG100522020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: White Paper on Reconditioning of Motors
+  type: title-main
+- language: en
+  script: Latn
+  content: White Paper on Reconditioning of Motors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/white-paper-on-reconditioning-of-motors
+- type: product_id
+  content: prod_01KJDT5QZQQ92XMZ0G0P58NEA6
+docidentifier:
+- content: NEMA MG 10052-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 203 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

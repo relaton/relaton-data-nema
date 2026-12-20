@@ -1,0 +1,56 @@
+---
+id: NEMAUS800692025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Use of Single-Pole DC Pin and Socket Connectors in Photovoltaic
+    (PV) Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Use of Single-Pole DC Pin and Socket Connectors in Photovoltaic
+    (PV) Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-use-of-single-pole-dc-pin-and-socket-connectors-in-photovoltaic-pv-applications
+- type: product_id
+  content: prod_01KJK5AG7Y91Z0E4Z018JTP0X1
+docidentifier:
+- content: NEMA US 80069-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 627 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,55 @@
+---
+id: NEMABI500772025PreviouslyCableTrayInstituteTechnicalBulletinNo22019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal Contraction and Expansion of Cable Tray
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal Contraction and Expansion of Cable Tray
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/thermal-contraction-and-expansion-of-cable-tray
+- type: product_id
+  content: prod_01KJBG2MA0M0KVFA4ENG0HRBS7
+docidentifier:
+- content: NEMA BI 50077-2025 (Previously Cable Tray Institute Technical Bulletin
+    No. 2 - 2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 175 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

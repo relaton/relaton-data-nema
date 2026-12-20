@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC37582020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Switchgear—Indoor AC Medium Voltage Switches
+    for Use in Metal-Enclosed Switchgear—Conformance Test Procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Switchgear—Indoor AC Medium Voltage Switches
+    for Use in Metal-Enclosed Switchgear—Conformance Test Procedures
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-switchgearindoor-ac-medium-voltage-switches-for-use-in-metal-enclosed-switchgearconformance-test-procedures
+- type: product_id
+  content: prod_01KK1W7F2XPR2AHRFX06P0VDSQ
+docidentifier:
+- content: ANSI NEMA C37.58-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 439 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

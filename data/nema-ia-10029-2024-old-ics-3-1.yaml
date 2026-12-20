@@ -1,0 +1,56 @@
+---
+id: NEMAIA100292024oldICS31
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for the Application, Handling, Storage, Installation and Maintenance
+    of Medium Voltage AC Contactors, Controllers and Control Centers
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for the Application, Handling, Storage, Installation and Maintenance
+    of Medium Voltage AC Contactors, Controllers and Control Centers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-the-application-handling-storage-installation-and-maintenance-of-medium-voltage-ac-contactors-controllers-and-control-centers
+- type: product_id
+  content: prod_01KJTNQ6SPQSVCSE965SA5CDZ9
+docidentifier:
+- content: NEMA IA 10029-2024 (old ICS 3.1)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '42'
+  - type: fileSize
+    content: 368 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

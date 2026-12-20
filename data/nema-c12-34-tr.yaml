@@ -1,0 +1,56 @@
+---
+id: NEMAC1234TR
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Comprehensive Semantic Model for Energy Management AC Electricity Smart
+    Meter Generic Companion Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Comprehensive Semantic Model for Energy Management AC Electricity Smart
+    Meter Generic Companion Profile
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/comprehensive-semantic-model-for-energy-management-ac-electricity-smart-meter-generic-companion-profile
+- type: product_id
+  content: prod_01KN7P1BXW9PGCD75BEE93NJR9
+docidentifier:
+- content: NEMA C12.34 TR
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '170'
+  - type: fileSize
+    content: 2,919 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

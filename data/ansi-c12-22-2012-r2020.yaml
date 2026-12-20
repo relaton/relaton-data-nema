@@ -1,0 +1,56 @@
+---
+id: ANSIC12222012R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Protocol Specification for Interfacing to
+    Data Communication Networks
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Protocol Specification for Interfacing to
+    Data Communication Networks
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-protocol-specification-for-interfacing-to-data-communication-networks
+- type: product_id
+  content: prod_01KJQGHXDMN8RZPV1MY8JQDG7R
+docidentifier:
+- content: ANSI C12.22-2012 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '214'
+  - type: fileSize
+    content: 2.94 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: ANSIC1251978R2002R2012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Thermal Demand Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Thermal Demand Meters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-thermal-demand-meters
+- type: product_id
+  content: prod_01KJ901CFJ7KNNCQD1C9Z1WHFM
+docidentifier:
+- content: ANSI C12.5-1978 (R2002, R2012)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2012-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 1.85 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

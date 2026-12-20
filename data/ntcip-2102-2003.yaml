@@ -1,0 +1,54 @@
+---
+id: NTCIP21022003
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Point to Multi-Point Protocol Using FSK Modem Subnetwork Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Point to Multi-Point Protocol Using FSK Modem Subnetwork Profile
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/point-to-multi-point-protocol-using-fsk-modem-subnetwork-profile
+- type: product_id
+  content: prod_01KJARCBFMDGF3WN2X2MTNGQYA
+docidentifier:
+- content: NTCIP 2102:2003
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2005-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '38'
+  - type: fileSize
+    content: 1.10 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

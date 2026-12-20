@@ -1,0 +1,54 @@
+---
+id: NEMAEVSE400072026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Vehicle Supply Equipment (EVSE) Cable Management Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Vehicle Supply Equipment (EVSE) Cable Management Guide
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-vehicle-supply-equipment-evse-cable-management-guide
+- type: product_id
+  content: prod_01KTS45X26GQVRYA8PCMXTQBD6
+docidentifier:
+- content: NEMA EVSE 40007-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 308 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

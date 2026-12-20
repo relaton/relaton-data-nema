@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC8062025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Intermediate Metal Conduit (EIMC)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Intermediate Metal Conduit (EIMC)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-intermediate-metal-conduit-eimc
+- type: product_id
+  content: prod_01KK21HJ7WHAGH2YVE9TP4R81D
+docidentifier:
+- content: ANSI NEMA C80.6-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 460 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

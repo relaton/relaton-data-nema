@@ -1,0 +1,60 @@
+---
+id: ANSINEMAHP82021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic Cross-Linked, Modified Low-Smoke Polyolefin (XLPO)
+    Insulated Hook-Up Wire, Types LS (rated 105°C; 600 V), ZHDM (rated 90°C; 600 V),
+    ZHDH (rated 90°C; 600 V), ZH (rated 125°C; 600 V), and ZHX (rated 125°C; 1,000
+    V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic Cross-Linked, Modified Low-Smoke Polyolefin (XLPO)
+    Insulated Hook-Up Wire, Types LS (rated 105°C; 600 V), ZHDM (rated 90°C; 600 V),
+    ZHDH (rated 90°C; 600 V), ZH (rated 125°C; 600 V), and ZHX (rated 125°C; 1,000
+    V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-cross-linked-modified-low-smoke-polyolefin-xlpo-insulated-hook-up-wire-types-ls-rated-105c-600-v-zhdm-rated-90c-600-v-zhdh-rated-90c-600-v-zh-rated-125c-600-v-and-zhx-rated-125c-1000-v
+- type: product_id
+  content: prod_01KK008AXXG5F79QN03T0W77TY
+docidentifier:
+- content: ANSI/NEMA HP 8-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '24'
+  - type: fileSize
+    content: 367 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

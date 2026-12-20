@@ -1,0 +1,54 @@
+---
+id: NEMABI500642025PreviouslyTC72021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid-Wall Coilable and Straight Electrical Polyethylene Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid-Wall Coilable and Straight Electrical Polyethylene Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/solid-wall-coilable-and-straight-electrical-polyethylene-conduit
+- type: product_id
+  content: prod_01KNMMWJWTP8B51B5XHZ5QC6CT
+docidentifier:
+- content: NEMA BI 50064-2025 (Previously TC 7-2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 504 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

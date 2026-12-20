@@ -1,0 +1,54 @@
+---
+id: NEMAIA100062026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Remote Software/Firmware Updating of Transfer Switch Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote Software/Firmware Updating of Transfer Switch Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/remote-softwarefirmware-updating-of-transfer-switch-equipment
+- type: product_id
+  content: prod_01M4E6M2A3MWZR2WM70D7A3CFN
+docidentifier:
+- content: NEMA IA 10006-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 243 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

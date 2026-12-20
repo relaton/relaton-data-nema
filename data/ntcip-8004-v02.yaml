@@ -1,0 +1,54 @@
+---
+id: NTCIP8004v02
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Structure and Identification of Management Information (SMI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Structure and Identification of Management Information (SMI)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/structure-and-identification-of-management-information-smi
+- type: product_id
+  content: prod_01KJTJ44DNN1J3MGEVCZ0FNYPY
+docidentifier:
+- content: NTCIP 8004 v02
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '57'
+  - type: fileSize
+    content: 685 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAIA100472025PreviouslyIS072019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Harmonics Requirements for Products in North American Public Networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Harmonics Requirements for Products in North American Public Networks
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/harmonics-requirements-for-products-in-north-american-public-networks
+- type: product_id
+  content: prod_01KJAYVTW4AVX32C40YFY2FR59
+docidentifier:
+- content: NEMA IA 10047-2025 (Previously IS07-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 124 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

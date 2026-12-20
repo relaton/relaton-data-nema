@@ -1,0 +1,56 @@
+---
+id: NEMAICS111984R1988R1993R1998R2003R2009R2015R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Guidelines for the Application, Installation and Maintenance of
+    Solid State Control
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Guidelines for the Application, Installation and Maintenance of
+    Solid State Control
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safety-guidelines-for-the-application-installation-and-maintenance-of-solid-state-control
+- type: product_id
+  content: prod_01KJKCXDH4WR0XJ91XQR5792SA
+docidentifier:
+- content: NEMA ICS 1.1-1984 (R1988, R1993, R1998, R2003, R2009, R2015, R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 111 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

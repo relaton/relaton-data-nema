@@ -1,0 +1,59 @@
+---
+id: ANSINEMAC78603602002S2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Lamps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard Method of Measurement of Lamp Cap Temperature Rise
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Lamps - Standard Method of Measurement of Lamp Cap Temperature
+    Rise
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electric-lamps-standard-method-of-measurement-of-lamp-cap-temperature-rise
+- type: product_id
+  content: prod_01KMKB3ZJS5MKXP5TCNGW1KZ0Z
+docidentifier:
+- content: ANSI NEMA C78.60360-2002 (S2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 1,158 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

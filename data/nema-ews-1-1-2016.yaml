@@ -1,0 +1,54 @@
+---
+id: NEMAEWS112016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Market Potential for Electricity Efficiency in Urban Water Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Market Potential for Electricity Efficiency in Urban Water Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/market-potential-for-electricity-efficiency-in-urban-water-systems
+- type: product_id
+  content: prod_01KJBJ88BAQ7ZC4EX0AKRW6JJ9
+docidentifier:
+- content: NEMA EWS 1.1-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 682 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMABS310352023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Position Paper on Carbon Monoxide
+  type: title-main
+- language: en
+  script: Latn
+  content: Position Paper on Carbon Monoxide
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/position-paper-on-carbon-monoxide
+- type: product_id
+  content: prod_01KQ8B9AZ386W8SJNDAMYC4YB4
+docidentifier:
+- content: NEMA BS 31035 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '1'
+  - type: fileSize
+    content: 630 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NTCIP11022004
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Octet Encoding Rules (OER) Base Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Octet Encoding Rules (OER) Base Protocol
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/octet-encoding-rules-oer-base-protocol
+- type: product_id
+  content: prod_01KJAR3F4AAPW5DY9A837T7QWM
+docidentifier:
+- content: NTCIP 1102:2004
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2006-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '42'
+  - type: fileSize
+    content: 143 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

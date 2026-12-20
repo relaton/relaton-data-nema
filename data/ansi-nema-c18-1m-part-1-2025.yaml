@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC181MPart12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Portable Primary Cells and Batteries with
+    Aqueous Electrolyte—General and Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Portable Primary Cells and Batteries with
+    Aqueous Electrolyte—General and Specifications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-portable-primary-cells-and-batteries-with-aqueous-electrolytegeneral-and-specifications
+- type: product_id
+  content: prod_01KJTHGFQD1VKD6650PZRT9Y9T
+docidentifier:
+- content: ANSI NEMA C18.1M, Part 1-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '57'
+  - type: fileSize
+    content: 885 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMA70901112026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 11 Electric Vehicle Supply Equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 11 Electric Vehicle Supply Equipment'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-11-electric-vehicle-supply-equipment
+- type: product_id
+  content: prod_01KK2HV0B7GNVY9ADR8VY3KYYE
+docidentifier:
+- content: NEMA 70901-11 2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 304 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

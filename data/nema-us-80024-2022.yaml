@@ -1,0 +1,54 @@
+---
+id: NEMAUS800242022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distribution Automation in the Energy Transition
+  type: title-main
+- language: en
+  script: Latn
+  content: Distribution Automation in the Energy Transition
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/distribution-automation-in-the-energy-transition
+- type: product_id
+  content: prod_01KJBHMJRPERZ9KM71S3S1XCAR
+docidentifier:
+- content: NEMA US 80024 2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 88.9 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAMG100112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power Index Calculation Procedure—Standard Rating Methodology for Power
+    Drive Systems and Complete Drive Modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Power Index Calculation Procedure—Standard Rating Methodology for Power
+    Drive Systems and Complete Drive Modules
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/power-index-calculation-procedurestandard-rating-methodology-for-power-drive-systems-and-complete-drive-modules
+- type: product_id
+  content: prod_01KJTMGGSFVTJH092GP66N05SX
+docidentifier:
+- content: ANSI NEMA MG 10011-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '48'
+  - type: fileSize
+    content: 967 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

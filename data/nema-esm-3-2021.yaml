@@ -1,0 +1,54 @@
+---
+id: NEMAESM32021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Demonstrated Benefits of Stored Energy Performance Data
+  type: title-main
+- language: en
+  script: Latn
+  content: Demonstrated Benefits of Stored Energy Performance Data
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/demonstrated-benefits-of-stored-energy-performance-data
+- type: product_id
+  content: prod_01KJAYM734NGGFFES3MKEEK3E7
+docidentifier:
+- content: NEMA ESM 3-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 174 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

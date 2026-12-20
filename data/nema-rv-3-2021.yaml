@@ -1,0 +1,56 @@
+---
+id: NEMARV32021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application and Installation Guidelines for Flexible and Liquidtight Flexible
+    Metal and Nonmetallic Conduits
+  type: title-main
+- language: en
+  script: Latn
+  content: Application and Installation Guidelines for Flexible and Liquidtight Flexible
+    Metal and Nonmetallic Conduits
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/application-and-installation-guidelines-for-flexible-and-liquidtight-flexible-metal-and-nonmetallic-conduits
+- type: product_id
+  content: prod_01KJWNA9ZR79N8JFJYNYX0J0DA
+docidentifier:
+- content: NEMA RV 3-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '43'
+  - type: fileSize
+    content: 0.98 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

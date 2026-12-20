@@ -1,0 +1,54 @@
+---
+id: NEMAWC732000R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire Selection Guidelines for Wires Rated at 200°C to 450°C
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire Selection Guidelines for Wires Rated at 200°C to 450°C
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/wire-selection-guidelines-for-wires-rated-at-200c-to-450c
+- type: product_id
+  content: prod_01KJZY6KXFCXWRYTFX330SCEMV
+docidentifier:
+- content: NEMA WC 73-2000 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 257 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMASB132020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Proper Use of Smoke Detectors in Duct Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Proper Use of Smoke Detectors in Duct Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-proper-use-of-smoke-detectors-in-duct-applications
+- type: product_id
+  content: prod_01KJWW8PHDA6J0SN7GWW0SSRBN
+docidentifier:
+- content: NEMA SB 13-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '31'
+  - type: fileSize
+    content: 1.12 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

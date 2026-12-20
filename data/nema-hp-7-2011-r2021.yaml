@@ -1,0 +1,58 @@
+---
+id: NEMAHP72011R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and Electronic PVC, PVC/Nylon, and PE/Nylon 105ºC Hook-Up Wire,
+    Types B, C, D, BN, CN, and DN (600, 1000, and 3000 V), and Types J and JN 75ºC
+    (600V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and Electronic PVC, PVC/Nylon, and PE/Nylon 105ºC Hook-Up Wire,
+    Types B, C, D, BN, CN, and DN (600, 1000, and 3000 V), and Types J and JN 75ºC
+    (600V)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-and-electronic-pvc-pvcnylon-and-penylon-105c-hook-up-wire-types-b-c-d-bn-cn-and-dn-600-1000-and-3000-v-and-types-j-and-jn-75c-600v
+- type: product_id
+  content: prod_01KJZZ8343BSAR9QXV8BMNS0PJ
+docidentifier:
+- content: NEMA HP 7-2011 (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 304 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

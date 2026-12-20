@@ -1,0 +1,56 @@
+---
+id: NEMABI500262024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Tray Width Selection for Installations with  2000 Volts or Less,
+    Single Conductor Cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Tray Width Selection for Installations with  2000 Volts or Less,
+    Single Conductor Cables
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-tray-width-selection-for-installations-with-2000-volts-or-less-single-conductor-cables
+- type: product_id
+  content: prod_01KJDTY2F8MY5GW1R1N9A0ED00
+docidentifier:
+- content: NEMA BI 50026-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-07-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 81.9 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

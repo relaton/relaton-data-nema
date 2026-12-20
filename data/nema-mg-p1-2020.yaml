@@ -1,0 +1,56 @@
+---
+id: NEMAMGP12020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Prioritization with a Sense of Proportion: Anhydrides MHHPA and HHPA under
+    the European REACH Directive'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Prioritization with a Sense of Proportion: Anhydrides MHHPA and HHPA under
+    the European REACH Directive'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/prioritization-with-a-sense-of-proportion-anhydrides-mhhpa-and-hhpa-under-the-european-reach-directive
+- type: product_id
+  content: prod_01KJBFV6DT49ERZZY7N1Z09XA3
+docidentifier:
+- content: NEMA MG P1-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 284 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

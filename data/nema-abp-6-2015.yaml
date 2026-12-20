@@ -1,0 +1,54 @@
+---
+id: NEMAABP62015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: What is the Purpose of a Molded Case Circuit Breaker?
+  type: title-main
+- language: en
+  script: Latn
+  content: What is the Purpose of a Molded Case Circuit Breaker?
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/what-is-the-purpose-of-a-molded-case-circuit-breaker
+- type: product_id
+  content: prod_01KJDXPNPBMKE2BMDFR2RSXWBT
+docidentifier:
+- content: NEMA ABP 6-2015
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2015-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 194 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

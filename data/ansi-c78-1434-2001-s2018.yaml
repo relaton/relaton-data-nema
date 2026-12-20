@@ -1,0 +1,56 @@
+---
+id: ANSIC7814342001S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Condensing Dichroic Coated Integral Reflector
+    Side-Pin Tungsten Halogen (TH) Projection Lamps with GX7.9 Bases
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Condensing Dichroic Coated Integral Reflector
+    Side-Pin Tungsten Halogen (TH) Projection Lamps with GX7.9 Bases
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-condensing-dichroic-coated-integral-reflector-side-pin-tungsten-halogen-th-projection-lamps-with-gx79-bases
+- type: product_id
+  content: prod_01KK1RE0P0JE3ZX6010CCZZEZ8
+docidentifier:
+- content: ANSI C78.1434-2001 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 132 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

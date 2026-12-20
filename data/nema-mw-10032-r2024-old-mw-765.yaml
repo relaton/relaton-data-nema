@@ -1,0 +1,54 @@
+---
+id: NEMAMW10032R2024oldMW765
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reclaiming of Magnet Wire Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Reclaiming of Magnet Wire Packaging
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/reclaiming-of-magnet-wire-packaging
+- type: product_id
+  content: prod_01KK1VCG725X3W034SPQ3WB4A4
+docidentifier:
+- content: NEMA MW 10032 (R2024) (old MW 765)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 582 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC136522026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: LED Drivers with Integral Energy Management Means
+  type: title-main
+- language: en
+  script: Latn
+  content: LED Drivers with Integral Energy Management Means
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/led-drivers-with-integral-energy-management-means
+- type: product_id
+  content: prod_01M733WZNZFN30FY4C919PVS5Z
+docidentifier:
+- content: ANSI NEMA C136.52-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '24'
+  - type: fileSize
+    content: 480 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

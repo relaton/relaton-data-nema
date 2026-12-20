@@ -1,0 +1,54 @@
+---
+id: NEMALSD802018R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Installation Guidelines for Outdoor Luminaires—Grounding Considerations
+  type: title-main
+- language: en
+  script: Latn
+  content: Installation Guidelines for Outdoor Luminaires—Grounding Considerations
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/installation-guidelines-for-outdoor-luminairesgrounding-considerations
+- type: product_id
+  content: prod_01KJBHYQH585RZTN48TMTN1M8J
+docidentifier:
+- content: NEMA LSD 80-2018 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 0.98 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

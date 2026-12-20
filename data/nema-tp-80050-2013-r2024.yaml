@@ -1,0 +1,54 @@
+---
+id: NEMATP800502013R2024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transformers, Regulators and Reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: Transformers, Regulators and Reactors
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/transformers-regulators-and-reactors
+- type: product_id
+  content: prod_01KK1RMV9VZK6VHB1MBQAW7EPF
+docidentifier:
+- content: NEMA TP 80050-2013 (R2024)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 164 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

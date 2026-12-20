@@ -1,0 +1,54 @@
+---
+id: NEMAIM600052025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design Considerations for Insulating Material in Data Center Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Considerations for Insulating Material in Data Center Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/design-considerations-for-insulating-material-in-data-center-applications
+- type: product_id
+  content: prod_01KJK50GZ0GGVPKH6S1VR7ZG1M
+docidentifier:
+- content: NEMA IM 60005-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 231 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

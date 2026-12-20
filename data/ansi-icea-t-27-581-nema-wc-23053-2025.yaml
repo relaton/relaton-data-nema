@@ -1,0 +1,56 @@
+---
+id: ANSIICEAT27581NEMAWC230532025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Extruded Dielectric Power, Control, Instrumentation,
+    and Portable Cables for Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Extruded Dielectric Power, Control, Instrumentation,
+    and Portable Cables for Test
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-test-methods-for-extruded-dielectric-power-control-instrumentation-and-portable-cables-for-test
+- type: product_id
+  content: prod_01KJTJHEMEJ4WNVTA9394YCR08
+docidentifier:
+- content: ANSI ICEA T-27-581/NEMA WC 23053-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '52'
+  - type: fileSize
+    content: 617 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

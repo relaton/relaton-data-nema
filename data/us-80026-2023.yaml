@@ -1,0 +1,54 @@
+---
+id: US800262023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Source VA – Infrastructure Sizing for Polyphase Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Source VA – Infrastructure Sizing for Polyphase Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/source-va-infrastructure-sizing-for-polyphase-systems
+- type: product_id
+  content: prod_01KK1YJATAX112SPQ34JHP800B
+docidentifier:
+- content: US 80026 2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 394 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

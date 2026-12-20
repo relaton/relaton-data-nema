@@ -1,0 +1,54 @@
+---
+id: NTCIP1213
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NTCIP 1213 Electrical Lighting and Management Systems v3.0
+  type: title-main
+- language: en
+  script: Latn
+  content: NTCIP 1213 Electrical Lighting and Management Systems v3.0
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/ntcip-1213-electrical-lighting-and-management-systems-v30
+- type: product_id
+  content: prod_01KJQHBDNSQZB77X8X34BKPR9J
+docidentifier:
+- content: NTCIP 1213
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '259'
+  - type: fileSize
+    content: 2.81 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

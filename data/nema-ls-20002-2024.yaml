@@ -1,0 +1,56 @@
+---
+id: NEMALS200022024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Fire Rated Ceilings and Recessed Luminaires: A Technical Clarification
+    Bulletin'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fire Rated Ceilings and Recessed Luminaires: A Technical Clarification
+    Bulletin'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/fire-rated-ceilings-and-recessed-luminaires-a-technical-clarification-bulletin
+- type: product_id
+  content: prod_01KJD7B2D90SX40TS1Z1MDBBF5
+docidentifier:
+- content: NEMA LS 20002-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 132 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

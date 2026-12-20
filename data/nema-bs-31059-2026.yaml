@@ -1,0 +1,54 @@
+---
+id: NEMABS310592026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Proper Use of Smoke Detectors in Duct Applications (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Proper Use of Smoke Detectors in Duct Applications (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-proper-use-of-smoke-detectors-in-duct-applications-2026
+- type: product_id
+  content: prod_01KQ89B1D58TGH84H8AKM0XPNM
+docidentifier:
+- content: NEMA BS 31059-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 705 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

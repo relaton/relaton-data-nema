@@ -1,0 +1,56 @@
+---
+id: ANSIC136502026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy Measurement for a Network Lighting Control (NLC) Device w a Locking
+    Type Receptacle
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy Measurement for a Network Lighting Control (NLC) Device w a Locking
+    Type Receptacle
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/energy-measurement-for-a-network-lighting-control-nlc-device-w-a-locking-type-receptacle
+- type: product_id
+  content: prod_01KR1X5XYPFR2DV6N9EGKDC0M6
+docidentifier:
+- content: ANSI C136.50-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 471 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

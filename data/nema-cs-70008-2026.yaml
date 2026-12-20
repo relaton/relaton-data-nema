@@ -1,0 +1,54 @@
+---
+id: NEMACS700082026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Evaluating Fire- and Heat- Damaged Electrical Equipment (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluating Fire- and Heat- Damaged Electrical Equipment (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/evaluating-fire-and-heat-damaged-electrical-equipment-2026
+- type: product_id
+  content: prod_01KN7M8PCXSN241RAZHCC1CC3S
+docidentifier:
+- content: NEMA CS 70008-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 301 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

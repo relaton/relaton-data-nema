@@ -1,0 +1,54 @@
+---
+id: ANSINEMAMG12021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Motors and Generators (2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Motors and Generators (2021)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/motors-and-generators-2021
+- type: product_id
+  content: prod_01KVV2SPX709G2049V7X19X1XB
+docidentifier:
+- content: ANSI NEMA MG 1-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '648'
+  - type: fileSize
+    content: 16.9 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

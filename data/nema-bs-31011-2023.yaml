@@ -1,0 +1,54 @@
+---
+id: NEMABS310112023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1 HVAC Application Profile R00
+  type: title-main
+- language: en
+  script: Latn
+  content: ClimateTalk 2.1 HVAC Application Profile R00
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/climatetalk-21-hvac-application-profile-r00
+- type: product_id
+  content: prod_01KJWMH5J1VW3QT67ZXZ3THRX3
+docidentifier:
+- content: NEMA BS 31011-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '44'
+  - type: fileSize
+    content: 395 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

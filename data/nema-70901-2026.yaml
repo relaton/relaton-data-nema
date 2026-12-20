@@ -1,0 +1,56 @@
+---
+id: NEMA709012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    for Infrastructure Projects (2026)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    for Infrastructure Projects (2026)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/compliance-with-domestic-preference-requirements-for-infrastructure-projects
+- type: product_id
+  content: prod_01KZF1D7QR1SD4S8TVX5ZWA82Y
+docidentifier:
+- content: NEMA 70901-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 1.73 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

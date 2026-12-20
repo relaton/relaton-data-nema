@@ -1,0 +1,54 @@
+---
+id: ANSIC29192020R2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard for Composite Insulators — Station Post Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard for Composite Insulators — Station Post Type
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/standard-for-composite-insulators-station-post-type
+- type: product_id
+  content: prod_01KQAJBGRKWFWVX9F8673GKVRS
+docidentifier:
+- content: ANSI C29.19-2020 (R2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 506 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

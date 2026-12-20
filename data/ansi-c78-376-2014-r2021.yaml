@@ -1,0 +1,56 @@
+---
+id: ANSIC783762014R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for the Chromaticity
+    of Fluorescent Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Specifications for the Chromaticity
+    of Fluorescent Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsspecifications-for-the-chromaticity-of-fluorescent-lamps
+- type: product_id
+  content: prod_01KJJNRVDJZFJ5NGXDYBG5Q0KP
+docidentifier:
+- content: ANSI C78.376-2014 (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 435 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

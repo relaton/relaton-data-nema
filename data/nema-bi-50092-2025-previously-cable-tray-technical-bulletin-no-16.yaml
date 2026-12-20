@@ -1,0 +1,54 @@
+---
+id: NEMABI500922025PreviouslyCableTrayTechnicalBulletinNo16
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Types of Cable Typically Used in Cable Tray
+  type: title-main
+- language: en
+  script: Latn
+  content: Types of Cable Typically Used in Cable Tray
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/types-of-cable-typically-used-in-cable-tray
+- type: product_id
+  content: prod_01KJK64QVV9YVZZPA5BDQV1EQA
+docidentifier:
+- content: NEMA BI 50092-2025 (Previously Cable Tray Technical Bulletin No. 16)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 217 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

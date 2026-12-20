@@ -1,0 +1,54 @@
+---
+id: NEMASSL12016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Drivers for LED Devices, Arrays or Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic Drivers for LED Devices, Arrays or Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electronic-drivers-for-led-devices-arrays-or-systems
+- type: product_id
+  content: prod_01KK21ZEMDVXRXRBMX8VK4CPAK
+docidentifier:
+- content: NEMA SSL 1-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 124 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

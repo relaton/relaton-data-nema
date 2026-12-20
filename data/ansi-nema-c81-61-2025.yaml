@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC81612025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electrical Lamp Bases—Specifications for
+    Bases (Caps) for Electric Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electrical Lamp Bases—Specifications for
+    Bases (Caps) for Electric Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electrical-lamp-basesspecifications-for-bases-caps-for-electric-lamps
+- type: product_id
+  content: prod_01KJQZ93AKFYBRDVC4Z6P1JQQ8
+docidentifier:
+- content: ANSI NEMA C81.61-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '116'
+  - type: fileSize
+    content: 2.59 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMABI500542025PreviouslyTC22020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Polyvinyl Chloride (PVC) Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Polyvinyl Chloride (PVC) Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/electrical-polyvinyl-chloride-pvc-conduit
+- type: product_id
+  content: prod_01KK1VQ4DA3VG09QWPQB163R21
+docidentifier:
+- content: NEMA BI 50054-2025 (Previously TC 2-2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-01-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 364 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

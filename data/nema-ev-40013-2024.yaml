@@ -1,0 +1,56 @@
+---
+id: NEMAEV400132024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EV Charging Network Interoperability Standard—A Contactless RFID Credential
+    for Authentication (UR Interface)
+  type: title-main
+- language: en
+  script: Latn
+  content: EV Charging Network Interoperability Standard—A Contactless RFID Credential
+    for Authentication (UR Interface)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/ev-charging-network-interoperability-standarda-contactless-rfid-credential-for-authentication-ur-interface
+- type: product_id
+  content: prod_01KJTEM3GXZ94JT910MF0DYKK5
+docidentifier:
+- content: NEMA EV 40013-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '80'
+  - type: fileSize
+    content: 853 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

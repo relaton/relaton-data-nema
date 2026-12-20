@@ -1,0 +1,54 @@
+---
+id: ANSIZ53532022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Criteria for Safety Symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Criteria for Safety Symbols
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-criteria-for-safety-symbols
+- type: product_id
+  content: prod_01KJTHQ9QN5RMSGA2JTS7DW25S
+docidentifier:
+- content: ANSI Z535.3-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '57'
+  - type: fileSize
+    content: 1.93 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

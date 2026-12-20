@@ -1,0 +1,54 @@
+---
+id: NEMABS310492024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Position Paper on 10-Year Battery Mandates
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Position Paper on 10-Year Battery Mandates
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-position-paper-on-10-year-battery-mandates
+- type: product_id
+  content: prod_01KJBFP6F2ARSTCCBV00F2550T
+docidentifier:
+- content: NEMA BS 31049-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-02-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 145 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

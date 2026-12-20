@@ -1,0 +1,54 @@
+---
+id: NEMALS200282024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Guide to Emergency Lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Guide to Emergency Lighting
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-guide-to-emergency-lighting
+- type: product_id
+  content: prod_01KJWW4V2VWH4W4Q65C65659DK
+docidentifier:
+- content: NEMA LS 20028-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '31'
+  - type: fileSize
+    content: 776 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

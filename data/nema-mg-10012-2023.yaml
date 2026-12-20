@@ -1,0 +1,56 @@
+---
+id: NEMAMG100122023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Standard for Construction and Guide for Selection, Installation
+    and Use of Electric Motors and Generators
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Standard for Construction and Guide for Selection, Installation
+    and Use of Electric Motors and Generators
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/safety-standard-for-construction-and-guide-for-selection-installation-and-use-of-electric-motors-and-generators
+- type: product_id
+  content: prod_01KJTNMG5TWGJ5B8R13CNR71GC
+docidentifier:
+- content: NEMA MG 10012-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '35'
+  - type: fileSize
+    content: 348 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAUS800092026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Understanding the Energy Handling Tests of IEEE C62.11-2020
+  type: title-main
+- language: en
+  script: Latn
+  content: Understanding the Energy Handling Tests of IEEE C62.11-2020
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/understanding-the-energy-handling-tests-of-ieee-c6211-2020
+- type: product_id
+  content: prod_01KK29H5Z9B2PRRZSZ0MHAG7FP
+docidentifier:
+- content: NEMA US 80009-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '13'
+  - type: fileSize
+    content: 734 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

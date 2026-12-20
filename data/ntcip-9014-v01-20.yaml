@@ -1,0 +1,56 @@
+---
+id: NTCIP9014v0120
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: National Transportation Communications for ITS Protocol Infrastructure
+    Standards Security Assessment (ISSA)
+  type: title-main
+- language: en
+  script: Latn
+  content: National Transportation Communications for ITS Protocol Infrastructure
+    Standards Security Assessment (ISSA)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/national-transportation-communications-for-its-protocol-infrastructure-standards-security-assessment-issa
+- type: product_id
+  content: prod_01KJQEYB83EPPTBEVXG6AQ8N1H
+docidentifier:
+- content: NTCIP 9014 v01.20
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '245'
+  - type: fileSize
+    content: 2.81 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

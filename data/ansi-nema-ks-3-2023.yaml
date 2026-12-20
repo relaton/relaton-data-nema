@@ -1,0 +1,56 @@
+---
+id: ANSINEMAKS32023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Inspection and Preventive Maintenance of Switches Used in
+    Commercial and Industrial Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Inspection and Preventive Maintenance of Switches Used in
+    Commercial and Industrial Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-inspection-and-preventive-maintenance-of-switches-used-in-commercial-and-industrial-applications
+- type: product_id
+  content: prod_01KK1RY5QM59GHQA4CBHQ52A0X
+docidentifier:
+- content: ANSI/NEMA KS 3-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '28'
+  - type: fileSize
+    content: 778 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

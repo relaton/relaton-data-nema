@@ -1,0 +1,54 @@
+---
+id: ANSINEMAC8012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Rigid Steel Conduit
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Rigid Steel Conduit
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-rigid-steel-conduit
+- type: product_id
+  content: prod_01KK22F7G4QC6TVAQ0YF35S65K
+docidentifier:
+- content: ANSI NEMA C80.1-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 369 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

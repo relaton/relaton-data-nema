@@ -1,0 +1,56 @@
+---
+id: NEMABU112005Spanish
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrucciones Generales para el Manejo, Instalacion, Operacion y Mantenimiento
+    de Electroductos Hasta 600 V Nominales o Menos
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrucciones Generales para el Manejo, Instalacion, Operacion y Mantenimiento
+    de Electroductos Hasta 600 V Nominales o Menos
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/instrucciones-generales-para-el-manejo-instalacion-operacion-y-mantenimiento-de-electroductos-hasta-600-v-nominales-o-menos
+- type: product_id
+  content: prod_01KJAKMMS2S8447TPAAXNP7KTW
+docidentifier:
+- content: NEMA BU 1.1-2005 (Spanish)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2005-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 69.9 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

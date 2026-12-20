@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC2952022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Low and
+    Medium Voltage Types
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Wet-Process Porcelain Insulators—Low and
+    Medium Voltage Types
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-wet-process-porcelain-insulatorslow-and-medium-voltage-types
+- type: product_id
+  content: prod_01KK1W27TQ37PJFNEY73AH0ND2
+docidentifier:
+- content: ANSI/NEMA C29.5-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '20'
+  - type: fileSize
+    content: 971 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

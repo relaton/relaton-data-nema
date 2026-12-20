@@ -1,0 +1,56 @@
+---
+id: ANSIC136262010R2015S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Troubleshooting
+    Guide for High-Intensity Discharge (HID) Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Troubleshooting
+    Guide for High-Intensity Discharge (HID) Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmenttroubleshooting-guide-for-high-intensity-discharge-hid-luminaires
+- type: product_id
+  content: prod_01KJK6Z9YXEYJ8WH3GSMFKW4HE
+docidentifier:
+- content: ANSI C136.26-2010 (R2015, S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 251 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

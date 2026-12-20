@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC12332026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Meters—Code for Electricity Metering—Current
+    Transducers for DC Measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Meters—Code for Electricity Metering—Current
+    Transducers for DC Measurement
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-meterscode-for-electricity-meteringcurrent-transducers-for-dc-measurement
+- type: product_id
+  content: prod_01KXDQ8ACP48T7WPD0AXRY60WJ
+docidentifier:
+- content: ANSI NEMA C12.33-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '48'
+  - type: fileSize
+    content: 1,160 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

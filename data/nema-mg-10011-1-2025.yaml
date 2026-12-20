@@ -1,0 +1,54 @@
+---
+id: NEMAMG1001112025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Validation Analysis of the Power Index Calculation Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Validation Analysis of the Power Index Calculation Procedure
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/validation-analysis-of-the-power-index-calculation-procedure
+- type: product_id
+  content: prod_01KJZVW22WC8A2GJX8VA3DBZR6
+docidentifier:
+- content: NEMA MG 10011-1-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 1.02 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

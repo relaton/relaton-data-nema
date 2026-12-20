@@ -1,0 +1,54 @@
+---
+id: NEMALL82010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Limits on Mercury Content in Self-Ballasted Compact Fluorescent Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits on Mercury Content in Self-Ballasted Compact Fluorescent Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/limits-on-mercury-content-in-self-ballasted-compact-fluorescent-lamps
+- type: product_id
+  content: prod_01KJDVWX18JW12BVZZ7TBXYBZE
+docidentifier:
+- content: NEMA LL 8-2010
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 77.3 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAMG12011Condensed
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information Guide for General Purpose Industrial AC Small and Medium Squirrel-Cage
+    Induction Motor Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Information Guide for General Purpose Industrial AC Small and Medium Squirrel-Cage
+    Induction Motor Standards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/information-guide-for-general-purpose-industrial-ac-small-and-medium-squirrel-cage-induction-motor-standards
+- type: product_id
+  content: prod_01KJTFQ8QXFWE9NRVW4S4KNYY7
+docidentifier:
+- content: NEMA MG 1-2011 Condensed
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2014-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '78'
+  - type: fileSize
+    content: 1.44 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

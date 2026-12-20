@@ -1,0 +1,54 @@
+---
+id: NEMAABP82016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Avoid Arc-Flash Occurrences by Following Industry Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Avoid Arc-Flash Occurrences by Following Industry Standards
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/avoid-arc-flash-occurrences-by-following-industry-standards
+- type: product_id
+  content: prod_01KJD6QP0VWXXXMVM6FMC7RVKB
+docidentifier:
+- content: NEMA ABP 8-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '7'
+  - type: fileSize
+    content: 304 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

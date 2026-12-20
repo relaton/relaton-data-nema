@@ -1,0 +1,56 @@
+---
+id: NTCIP1210v01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Field Management Stations (FMS)—Part 1: Object Definitions for Signal
+    System Masters (SSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Field Management Stations (FMS)—Part 1: Object Definitions for Signal
+    System Masters (SSM)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/field-management-stations-fmspart-1-object-definitions-for-signal-system-masters-ssm
+- type: product_id
+  content: prod_01KJQES48CWSSPKNX3ZCG8XNDF
+docidentifier:
+- content: NTCIP 1210 v01
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '261'
+  - type: fileSize
+    content: 3.84 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

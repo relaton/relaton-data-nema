@@ -1,0 +1,54 @@
+---
+id: NEMALSD492010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid State Lighting for Incandescent Replacement—Best Practices for Dimming
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid State Lighting for Incandescent Replacement—Best Practices for Dimming
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/solid-state-lighting-for-incandescent-replacementbest-practices-for-dimming
+- type: product_id
+  content: prod_01KK1ZQ4M1E9FFGF9QGRTAMN1C
+docidentifier:
+- content: NEMA LSD 49-2010
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 246 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

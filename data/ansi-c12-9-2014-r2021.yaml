@@ -1,0 +1,56 @@
+---
+id: ANSIC1292014R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Test Switches and Plugs for Transformer-Rated
+    Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Test Switches and Plugs for Transformer-Rated
+    Meters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-test-switches-and-plugs-for-transformer-rated-meters
+- type: product_id
+  content: prod_01KK20WD9TKTYXR0GA16W2TVCS
+docidentifier:
+- content: ANSI C12.9-2014 (R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 1.42 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSIC7813811998
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—70 W, M85 Double-Ended Metal
+    Halide Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—70 W, M85 Double-Ended Metal
+    Halide Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lamps70-w-m85-double-ended-metal-halide-lamps
+- type: product_id
+  content: prod_01KK1XVVZACMSY05J8KVDMM2P6
+docidentifier:
+- content: ANSI C78.1381-1998
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '1998-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 665 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

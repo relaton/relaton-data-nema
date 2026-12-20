@@ -1,0 +1,54 @@
+---
+id: NEMABS310072024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Remote Inspection & Testing Whitepaper
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote Inspection & Testing Whitepaper
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/remote-inspection-testing-whitepaper
+- type: product_id
+  content: prod_01KQ8A0GN0NR0YNCYJC99ETA08
+docidentifier:
+- content: NEMA BS 31007-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '8'
+  - type: fileSize
+    content: 470 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

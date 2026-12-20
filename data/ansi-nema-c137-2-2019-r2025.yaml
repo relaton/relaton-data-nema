@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC13722019R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard—Cybersecurity Requirements for Lighting Systems—Parking
+    Lots
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard—Cybersecurity Requirements for Lighting Systems—Parking
+    Lots
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standardcybersecurity-requirements-for-lighting-systemsparking-lots
+- type: product_id
+  content: prod_01KJZVNAG5Q93VEFFBP35GMTQT
+docidentifier:
+- content: ANSI NEMA C137.2-2019 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 716 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

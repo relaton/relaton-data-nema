@@ -1,0 +1,56 @@
+---
+id: ANSIC7815002001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Tungsten Halogen (TH) Lamps with a Light
+    Center Length (LCL) of 89 mm (3½ in.)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Tungsten Halogen (TH) Lamps with a Light
+    Center Length (LCL) of 89 mm (3½ in.)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-tungsten-halogen-th-lamps-with-a-light-center-length-lcl-of-89-mm-3-in
+- type: product_id
+  content: prod_01KJ905HF38V66AZ7TD4FC375X
+docidentifier:
+- content: ANSI C78.1500-2001
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2001-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 608 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

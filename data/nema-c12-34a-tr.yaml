@@ -1,0 +1,54 @@
+---
+id: NEMAC1234ATR
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: AC Electricity Smart Meter Generic Companion Profile North America Annex
+  type: title-main
+- language: en
+  script: Latn
+  content: AC Electricity Smart Meter Generic Companion Profile North America Annex
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/ac-electricity-smart-meter-generic-companion-profile-north-america-annex
+- type: product_id
+  content: prod_01KNMK6J2JEYQ2E4H867BXSQSP
+docidentifier:
+- content: NEMA C12.34A TR
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '121'
+  - type: fileSize
+    content: 1,190 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

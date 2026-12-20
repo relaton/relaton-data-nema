@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136222025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Internal
+    Labeling of Luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Internal
+    Labeling of Luminaires
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentinternal-labeling-of-luminaires
+- type: product_id
+  content: prod_01KJJP6JA9RVN72MJ6FYNA7QQG
+docidentifier:
+- content: ANSI NEMA C136.22-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 316 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMALS200382026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lighting Controls Terminology (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting Controls Terminology (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/lighting-controls-terminology-2026
+- type: product_id
+  content: prod_01KZEYE9ZYEP4WT4AZYJ9Q23VH
+docidentifier:
+- content: NEMA LS 20038-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '12'
+  - type: fileSize
+    content: 313 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

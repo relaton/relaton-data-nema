@@ -1,0 +1,58 @@
+---
+id: NEMASG800372025FormerlySG10
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to OSHA and NFPA 70E Safety Requirements When Servicing and Maintaining
+    Medium-Voltage Switchgear, Circuit Breakers, and Medium-Voltage Controllers Rated
+    above 1000 V
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to OSHA and NFPA 70E Safety Requirements When Servicing and Maintaining
+    Medium-Voltage Switchgear, Circuit Breakers, and Medium-Voltage Controllers Rated
+    above 1000 V
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-to-osha-and-nfpa-70e-safety-requirements-when-servicing-and-maintaining-medium-voltage-switchgear-circuit-breakers-and-medium-voltage-controllers-rated-above-1000-v
+- type: product_id
+  content: prod_01KJKG5P0HJ18T2FXP714PJT61
+docidentifier:
+- content: NEMA SG 80037- 2025 (Formerly SG 10)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 335 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

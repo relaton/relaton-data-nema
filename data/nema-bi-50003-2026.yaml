@@ -1,0 +1,56 @@
+---
+id: NEMABI500032026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines For Fittings for Use in Hazardous
+    (Classified) Locations
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection and Installation Guidelines For Fittings for Use in Hazardous
+    (Classified) Locations
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selection-and-installation-guidelines-for-fittings-for-use-in-hazardous-classified-locations
+- type: product_id
+  content: prod_01KMZEPSWV3QPKM8JAHMPFKBSH
+docidentifier:
+- content: NEMA BI 50003-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '47'
+  - type: fileSize
+    content: 738 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

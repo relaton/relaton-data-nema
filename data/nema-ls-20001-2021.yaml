@@ -1,0 +1,54 @@
+---
+id: NEMALS200012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: White Paper on Unified Glare Rating (UGR)
+  type: title-main
+- language: en
+  script: Latn
+  content: White Paper on Unified Glare Rating (UGR)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/white-paper-on-unified-glare-rating-ugr
+- type: product_id
+  content: prod_01KJWSKK91VJF887YMHBGZ49WZ
+docidentifier:
+- content: NEMA LS 20001-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 1.21 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

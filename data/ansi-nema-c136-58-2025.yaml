@@ -1,0 +1,58 @@
+---
+id: ANSINEMAC136582025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Luminaire
+    Four-Pin Extension Module and Receptacle—Physical and Electrical Interchangeability
+    and Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Luminaire
+    Four-Pin Extension Module and Receptacle—Physical and Electrical Interchangeability
+    and Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentluminaire-four-pin-extension-module-and-receptaclephysical-and-electrical-interchangeability-and-testing
+- type: product_id
+  content: prod_01KJWT8JGMEM07XWK1CSAT4JSW
+docidentifier:
+- content: ANSI NEMA C136.58-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '34'
+  - type: fileSize
+    content: 1.17 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMAUS800762026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Arrester Condition Monitoring Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Arrester Condition Monitoring Guide
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/arrester-condition-monitoring-guide
+- type: product_id
+  content: prod_01KK29P0JXA10XNY5VNZ62R8XX
+docidentifier:
+- content: NEMA US 80076-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 525 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

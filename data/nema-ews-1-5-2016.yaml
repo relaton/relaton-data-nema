@@ -1,0 +1,54 @@
+---
+id: NEMAEWS152016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: U.S. Water-Related Infrastructure Needs and Potential Funding Opportunities
+  type: title-main
+- language: en
+  script: Latn
+  content: U.S. Water-Related Infrastructure Needs and Potential Funding Opportunities
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/us-water-related-infrastructure-needs-and-potential-funding-opportunities
+- type: product_id
+  content: prod_01KJKES4C7QRJ5H4A6YRZ4H0KJ
+docidentifier:
+- content: NEMA EWS 1.5-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 564 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

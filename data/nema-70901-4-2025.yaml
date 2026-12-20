@@ -1,0 +1,56 @@
+---
+id: NEMA7090142025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 4 Connected Building Systems and Controls'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'NEMA Make It American: Compliance with Domestic Preference Requirements
+    Pt. 4 Connected Building Systems and Controls'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-make-it-american-compliance-with-domestic-preference-requirements-pt-4-connected-building-systems-and-controls
+- type: product_id
+  content: prod_01KJK5GY3Q0HRVAT3E4M2968WY
+docidentifier:
+- content: NEMA 70901-4-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '14'
+  - type: fileSize
+    content: 217 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC136482023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard For Roadway and Area Lighting Equipment—Wireless
+    Networked Lighting Controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard For Roadway and Area Lighting Equipment—Wireless
+    Networked Lighting Controllers
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentwireless-networked-lighting-controllers
+- type: product_id
+  content: prod_01KK20ZGT5F95MY63TR0CHDSGP
+docidentifier:
+- content: ANSI NEMA C136.48-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 250 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

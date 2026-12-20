@@ -1,0 +1,54 @@
+---
+id: NEMASB300012021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality Informational Guide for Automatic Fire Detection and Alarm Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality Informational Guide for Automatic Fire Detection and Alarm Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/quality-informational-guide-for-automatic-fire-detection-and-alarm-systems
+- type: product_id
+  content: prod_01KJZX6EDSAGMMP875T9P0YVW5
+docidentifier:
+- content: NEMA SB 30001-2021
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 363 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

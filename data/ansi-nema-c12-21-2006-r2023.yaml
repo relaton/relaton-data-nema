@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC12212006R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Protocol Specification for Telephone Modem
+    Communication
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Protocol Specification for Telephone Modem
+    Communication
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-protocol-specification-for-telephone-modem-communication
+- type: product_id
+  content: prod_01KJTERQGM5A6HT3KSQPHEHM1H
+docidentifier:
+- content: ANSI NEMA C12.21-2006 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '77'
+  - type: fileSize
+    content: 383 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

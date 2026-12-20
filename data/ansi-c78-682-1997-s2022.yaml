@@ -1,0 +1,56 @@
+---
+id: ANSIC786821997S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Standard Method of Measuring
+    the Pinch Temperature of Quartz Tungsten-Halogen Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—Standard Method of Measuring
+    the Pinch Temperature of Quartz Tungsten-Halogen Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampsstandard-method-of-measuring-the-pinch-temperature-of-quartz-tungsten-halogen-lamps
+- type: product_id
+  content: prod_01KK1ZHAAH686R7Q33X7864308
+docidentifier:
+- content: ANSI C78.682-1997 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 480 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMAGD42020Spanish
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: COVID-19 Guía de Limpieza y Desinfección para Equipos EléctricosVersión
+    1, 13 de mayo de 2020
+  type: title-main
+- language: en
+  script: Latn
+  content: COVID-19 Guía de Limpieza y Desinfección para Equipos EléctricosVersión
+    1, 13 de mayo de 2020
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/covid-19-gua-de-limpieza-y-desinfeccin-para-equipos-elctricosversin-1-13-de-mayo-de-2020
+- type: product_id
+  content: prod_01KJB2J8Z87CWZHCQ2V6WKF8N0
+docidentifier:
+- content: NEMA GD 4-2020 (Spanish)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 142 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

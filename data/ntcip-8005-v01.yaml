@@ -1,0 +1,54 @@
+---
+id: NTCIP8005v01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Procedures for Creating Management Information Base (MIB) Files
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedures for Creating Management Information Base (MIB) Files
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/procedures-for-creating-management-information-base-mib-files
+- type: product_id
+  content: prod_01KK1VETNWM7YVQV7M7M60CQ2J
+docidentifier:
+- content: NTCIP 8005 v01
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2010-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 76.5 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

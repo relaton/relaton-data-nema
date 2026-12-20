@@ -1,0 +1,54 @@
+---
+id: NEMART12014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gating Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Gating Interface
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/gating-interface
+- type: product_id
+  content: prod_01KJWVJYHS7MNKW2C052HZNG61
+docidentifier:
+- content: NEMA RT 1-2014
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2014-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '32'
+  - type: fileSize
+    content: 481 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

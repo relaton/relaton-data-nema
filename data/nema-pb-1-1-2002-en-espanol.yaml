@@ -1,0 +1,56 @@
+---
+id: NEMAPB112002enEspanol
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrucciones Generales para la Instalacion, Operacion y el Mantenimiento
+    Correcto de Tableros de Alumbrado y Control Hasta 600 V Nominales o Menos
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrucciones Generales para la Instalacion, Operacion y el Mantenimiento
+    Correcto de Tableros de Alumbrado y Control Hasta 600 V Nominales o Menos
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/instrucciones-generales-para-la-instalacion-operacion-y-el-mantenimiento-correcto-de-tableros-de-alumbrado-y-control-hasta-600-v-nominales-o-menos
+- type: product_id
+  content: prod_01KJAKS5M71GVQK49AKH3GMMKG
+docidentifier:
+- content: NEMA PB 1.1-2002 (en Espanol)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2002-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '27'
+  - type: fileSize
+    content: 443 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

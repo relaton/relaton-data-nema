@@ -1,0 +1,54 @@
+---
+id: NEMAUS800582024FormerlyRRP12019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Best in Class Roadmap for Resilient Distribution Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Best in Class Roadmap for Resilient Distribution Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/best-in-class-roadmap-for-resilient-distribution-systems
+- type: product_id
+  content: prod_01KJK4Q4Q8MBTDKYGT1G5YD7SG
+docidentifier:
+- content: NEMA US 80058-2024 (Formerly RR P1-2019 )
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '114'
+  - type: fileSize
+    content: 1.01 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

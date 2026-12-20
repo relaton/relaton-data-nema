@@ -1,0 +1,56 @@
+---
+id: ANSIC783802016R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Intensity Discharge
+    (HID)—Method of Designation
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Lamps—High-Intensity Discharge
+    (HID)—Method of Designation
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-lampshigh-intensity-discharge-hidmethod-of-designation
+- type: product_id
+  content: prod_01KJKD8ZWRP30SG9WSDKGPZWJJ
+docidentifier:
+- content: ANSI C78.380-2016 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 339 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMALS200152013S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low Mercury Controllable Fluorescent Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Low Mercury Controllable Fluorescent Systems
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/low-mercury-controllable-fluorescent-systems
+- type: product_id
+  content: prod_01KJDZ6HE3WP9RQKJZSEMS27TE
+docidentifier:
+- content: NEMA LS 20015-2013 (S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 410 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

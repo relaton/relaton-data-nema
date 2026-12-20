@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC37852020R2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alternating-Current High-Voltage Power Vacuum Interrupters Safety Requirements
+    for X-Radiation Limits
+  type: title-main
+- language: en
+  script: Latn
+  content: Alternating-Current High-Voltage Power Vacuum Interrupters Safety Requirements
+    for X-Radiation Limits
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/alternating-current-high-voltage-power-vacuum-interrupters-safety-requirements-for-x-radiation-limits
+- type: product_id
+  content: prod_01KR220DMRG66WW63E60VJC2ZB
+docidentifier:
+- content: ANSI/NEMA C37.85-2020 (R2026)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 444 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

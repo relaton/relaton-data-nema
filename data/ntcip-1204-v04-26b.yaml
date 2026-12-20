@@ -1,0 +1,54 @@
+---
+id: NTCIP1204v0426b
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental Sensor Station (ESS) Interface Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental Sensor Station (ESS) Interface Protocol
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/environmental-sensor-station-ess-interface-protocol
+- type: product_id
+  content: prod_01KJBD3NKYWTWG46QXE2CT7A3A
+docidentifier:
+- content: NTCIP 1204 v04.26b
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '615'
+  - type: fileSize
+    content: 8.47 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

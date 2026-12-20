@@ -1,0 +1,56 @@
+---
+id: ANSIC78LL42003S2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Procedures for Incandescent Lamp Sample
+    Preparation and the Toxicity Characteristic Leaching Procedure (TCLP)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Procedures for Incandescent Lamp Sample
+    Preparation and the Toxicity Characteristic Leaching Procedure (TCLP)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-procedures-for-incandescent-lamp-sample-preparation-and-the-toxicity-characteristic-leaching-procedure-tclp
+- type: product_id
+  content: prod_01KJE08ZR54XG54NYNMJ6PVZXM
+docidentifier:
+- content: ANSI C78.LL4-2003 (S2018)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2018-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '11'
+  - type: fileSize
+    content: 516 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: ANSINEMAC8412020R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Electric Power Systems and Equipment—Voltage
+    Ratings (60 Hz)
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Electric Power Systems and Equipment—Voltage
+    Ratings (60 Hz)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-electric-power-systems-and-equipmentvoltage-ratings-60-hz
+- type: product_id
+  content: prod_01KK03T9R6YVQMWHYG4FYTPEBE
+docidentifier:
+- content: ANSI NEMA C84.1-2020 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 455 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

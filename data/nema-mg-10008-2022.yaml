@@ -1,0 +1,56 @@
+---
+id: NEMAMG100082022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'General Specification for Consultants, Industrial and Municipal: NEMA
+    Premium® Efficiency Electric Motors (600 V or Less)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General Specification for Consultants, Industrial and Municipal: NEMA
+    Premium® Efficiency Electric Motors (600 V or Less)'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/general-specification-for-consultants-industrial-and-municipal-nema-premium-efficiency-electric-motors-600-v-or-less
+- type: product_id
+  content: prod_01KJKE5D9QTEBXXC2DXHQ3N5AX
+docidentifier:
+- content: NEMA MG 10008-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 304 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

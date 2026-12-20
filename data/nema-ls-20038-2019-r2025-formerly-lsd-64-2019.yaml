@@ -1,0 +1,54 @@
+---
+id: NEMALS200382019R2025formerlyLSD642019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lighting Controls Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting Controls Terminology
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/lighting-controls-terminology
+- type: product_id
+  content: prod_01KJDVTM34D8HKQDM5PDFW5YPV
+docidentifier:
+- content: NEMA LS 20038-2019 (R2025) (formerly LSD-64-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 200 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

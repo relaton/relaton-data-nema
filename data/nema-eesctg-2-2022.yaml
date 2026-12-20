@@ -1,0 +1,56 @@
+---
+id: NEMAEESCTG22022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Seismic Certification of Nonstructural Electrical Subcomponents by Shake-Table
+    Testing Independent of the Parent Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Seismic Certification of Nonstructural Electrical Subcomponents by Shake-Table
+    Testing Independent of the Parent Equipment
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/seismic-certification-of-nonstructural-electrical-subcomponents-by-shake-table-testing-independent-of-the-parent-equipment
+- type: product_id
+  content: prod_01KJZX1QFH4ERDRQPPBVRW467H
+docidentifier:
+- content: NEMA EESCTG 2-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '26'
+  - type: fileSize
+    content: 3.01 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

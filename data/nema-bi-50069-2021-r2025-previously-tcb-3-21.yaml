@@ -1,0 +1,56 @@
+---
+id: NEMABI500692021R2025PreviouslyTCB321
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: User's Manual for the Installation of Underground Corrugated Coilable Plastic
+    Utility Duct (CCD)
+  type: title-main
+- language: en
+  script: Latn
+  content: User's Manual for the Installation of Underground Corrugated Coilable Plastic
+    Utility Duct (CCD)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/users-manual-for-the-installation-of-underground-corrugated-coilable-plastic-utility-duct-ccd
+- type: product_id
+  content: prod_01KK21MANENFDSS4HWCP8P6K9Z
+docidentifier:
+- content: NEMA BI 50069-2021 (R2025) (Previously TCB 3-21)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '15'
+  - type: fileSize
+    content: 511 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

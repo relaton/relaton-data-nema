@@ -1,0 +1,56 @@
+---
+id: ANSIC13612012R2018S2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Filament
+    Lamps—A Guide for Selection
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Filament
+    Lamps—A Guide for Selection
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentfilament-lampsa-guide-for-selection
+- type: product_id
+  content: prod_01KJE0HHSARH0Y174SJJJES041
+docidentifier:
+- content: ANSI C136.1-2012 (R2018,S2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '10'
+  - type: fileSize
+    content: 127 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

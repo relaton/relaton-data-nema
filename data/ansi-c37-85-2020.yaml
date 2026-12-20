@@ -1,0 +1,56 @@
+---
+id: ANSIC37852020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for AC High Voltage Power Vacuum Interrupters—Safety
+    Requirements for X-Radiation Limits
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for AC High Voltage Power Vacuum Interrupters—Safety
+    Requirements for X-Radiation Limits
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-ac-high-voltage-power-vacuum-interrupterssafety-requirements-for-x-radiation-limits
+- type: product_id
+  content: prod_01KK22P3AXF2NGB5QJN3N0CAPK
+docidentifier:
+- content: ANSI C37.85-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '17'
+  - type: fileSize
+    content: 293 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

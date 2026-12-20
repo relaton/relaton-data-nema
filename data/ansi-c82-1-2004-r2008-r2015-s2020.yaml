@@ -1,0 +1,56 @@
+---
+id: ANSIC8212004R2008R2015S2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—Line Frequency Fluorescent
+    Lamp Ballasts
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Lamp Ballasts—Line Frequency Fluorescent
+    Lamp Ballasts
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-lamp-ballastsline-frequency-fluorescent-lamp-ballasts
+- type: product_id
+  content: prod_01KK1TG30R0R64249YDZX5SEQE
+docidentifier:
+- content: ANSI C82.1-2004 (R2008, R2015, S2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '19'
+  - type: fileSize
+    content: 256 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

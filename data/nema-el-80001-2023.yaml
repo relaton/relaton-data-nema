@@ -1,0 +1,54 @@
+---
+id: NEMAEL800012023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NEMA Position Paper on Electronic Labeling
+  type: title-main
+- language: en
+  script: Latn
+  content: NEMA Position Paper on Electronic Labeling
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/nema-position-paper-on-electronic-labeling
+- type: product_id
+  content: prod_01KJDZ9X9R0SPWMG3Y1VWVP80W
+docidentifier:
+- content: NEMA EL 80001-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 369 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

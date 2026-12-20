@@ -1,0 +1,56 @@
+---
+id: ANSINEMA6180032022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems Part 3: EMC requirements
+    and specific test methods for PDS and machine tools'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Adjustable Speed Electrical Power Drive Systems Part 3: EMC requirements
+    and specific test methods for PDS and machine tools'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/adjustable-speed-electrical-power-drive-systems-part-3-emc-requirements-and-specific-test-methods-for-pds-and-machine-tools
+- type: product_id
+  content: prod_01KJQQ7329YY9Q06FR88X28Z5B
+docidentifier:
+- content: ANSI NEMA 61800-3-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '149'
+  - type: fileSize
+    content: 3.46 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

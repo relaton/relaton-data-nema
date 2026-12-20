@@ -1,0 +1,54 @@
+---
+id: NEMABS300022022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Impact of UL 268 and UL 217 Fire and Nuisance Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Impact of UL 268 and UL 217 Fire and Nuisance Tests
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/impact-of-ul-268-and-ul-217-fire-and-nuisance-tests
+- type: product_id
+  content: prod_01KJDZ4HY41RVCCA67282K8EHV
+docidentifier:
+- content: NEMA BS 30002-2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '9'
+  - type: fileSize
+    content: 254 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

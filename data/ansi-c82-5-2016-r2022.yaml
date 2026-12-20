@@ -1,0 +1,56 @@
+---
+id: ANSIC8252016R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Reference Ballasts—High-Intensity-Discharge
+    and Low-Pressure Sodium Lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Reference Ballasts—High-Intensity-Discharge
+    and Low-Pressure Sodium Lamps
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-reference-ballastshigh-intensity-discharge-and-low-pressure-sodium-lamps
+- type: product_id
+  content: prod_01KK214AC61EWNPQHGEKWNZJDW
+docidentifier:
+- content: ANSI C82.5-2016 (R2022)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '18'
+  - type: fileSize
+    content: 436 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

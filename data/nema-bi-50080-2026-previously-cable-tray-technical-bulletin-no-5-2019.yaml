@@ -1,0 +1,54 @@
+---
+id: NEMABI500802026PreviouslyCableTrayTechnicalBulletinNo52019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tie Down Practices for Multiconductor Cables in Cable Trays
+  type: title-main
+- language: en
+  script: Latn
+  content: Tie Down Practices for Multiconductor Cables in Cable Trays
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/tie-down-practices-for-multiconductor-cables-in-cable-trays
+- type: product_id
+  content: prod_01KTS9WKGH4S54A3Z3G2X2R6MP
+docidentifier:
+- content: NEMA BI 50080-2026 (Previously Cable Tray Technical Bulletin No. 5-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '4'
+  - type: fileSize
+    content: 177 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

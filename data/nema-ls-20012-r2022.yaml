@@ -1,0 +1,56 @@
+---
+id: NEMALS20012R2022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection of Electronic Ballasts for Fluorescent Lamps in Frequently Switched
+    Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection of Electronic Ballasts for Fluorescent Lamps in Frequently Switched
+    Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/selection-of-electronic-ballasts-for-fluorescent-lamps-in-frequently-switched-applications
+- type: product_id
+  content: prod_01KJD57NXGQQ9Y66H2MBSJW35P
+docidentifier:
+- content: NEMA LS 20012-R2022
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '5'
+  - type: fileSize
+    content: 143 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

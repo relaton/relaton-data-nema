@@ -1,0 +1,54 @@
+---
+id: NEMAIA100302024oldICS6
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Industrial Control and Systems: Enclosures'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial Control and Systems: Enclosures'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/industrial-control-and-systems-enclosures
+- type: product_id
+  content: prod_01KK1QVJHECFHQX7Q8X92PYM91
+docidentifier:
+- content: NEMA IA 10030-2024 (old ICS 6)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '21'
+  - type: fileSize
+    content: 246 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

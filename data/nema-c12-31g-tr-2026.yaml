@@ -1,0 +1,56 @@
+---
+id: NEMAC1231GTR2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for the Measurement of Voltage, Current, Power, Energy, and Power
+    Factor (2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for the Measurement of Voltage, Current, Power, Energy, and Power
+    Factor (2026)
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guide-for-the-measurement-of-voltage-current-power-energy-and-power-factor-2026
+- type: product_id
+  content: prod_01KPNJS8TH5RESHPQJ30ZYH257
+docidentifier:
+- content: NEMA C12.31G-TR-2026
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2026-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '70'
+  - type: fileSize
+    content: 2.45 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

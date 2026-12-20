@@ -1,0 +1,56 @@
+---
+id: NEMABI500482019R2025PreviouslyCableTiesApplicationGuide62019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 6: Application Considerations: Mechanical
+    Properties'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable Ties Application Guide 6: Application Considerations: Mechanical
+    Properties'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-ties-application-guide-6-application-considerations-mechanical-properties
+- type: product_id
+  content: prod_01KJB2D6NDM1N0796KJBB5B7RC
+docidentifier:
+- content: NEMA BI 50048-2019 (R2025) (Previously Cable Ties Application Guide 6-2019)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 150 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

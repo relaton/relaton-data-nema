@@ -1,0 +1,54 @@
+---
+id: NEMAICS192002R2007R2011R2016R2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diagrams, Device Designations and Symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Diagrams, Device Designations and Symbols
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/diagrams-device-designations-and-symbols
+- type: product_id
+  content: prod_01KJWN34YKW1CD0ZX98RAG6TSY
+docidentifier:
+- content: NEMA ICS 19-2002 (R2007, R2011, R2016, R2021)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2021-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '41'
+  - type: fileSize
+    content: 1.11 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

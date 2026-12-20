@@ -1,0 +1,56 @@
+---
+id: ANSINEMAIEC60974122009R2020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 12: Coupling
+    Devices for Welding Cables'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'American National Standard for Arc-Welding Equipment—Part 12: Coupling
+    Devices for Welding Cables'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-arc-welding-equipmentpart-12-coupling-devices-for-welding-cables
+- type: product_id
+  content: prod_01KK1RGDAZ16ZNMDTAS70483QF
+docidentifier:
+- content: ANSI/NEMA/IEC 60974-12-2009 (R2020)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-09-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 472 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,56 @@
+---
+id: NEMABI500682017R2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for the Selection and Installation of Underground Nonmetallic
+    Raceways
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the Selection and Installation of Underground Nonmetallic
+    Raceways
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/guidelines-for-the-selection-and-installation-of-underground-nonmetallic-raceways
+- type: product_id
+  content: prod_01KJWRPK0RJWW6GAR8WXNV4AZ9
+docidentifier:
+- content: NEMA BI 50068-2017 (R2025)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '36'
+  - type: fileSize
+    content: 1.17 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

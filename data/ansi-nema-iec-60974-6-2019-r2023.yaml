@@ -1,0 +1,54 @@
+---
+id: ANSINEMAIEC6097462019R2023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Arc Welding Equipment—Part 6: Limited Duty Equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Arc Welding Equipment—Part 6: Limited Duty Equipment'
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/arc-welding-equipmentpart-6-limited-duty-equipment
+- type: product_id
+  content: prod_01KJWM5Z3XVDFEJNHE0Z9PGPSQ
+docidentifier:
+- content: ANSI/NEMA/IEC 60974-6-2019 (R2023)
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '46'
+  - type: fileSize
+    content: 785 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

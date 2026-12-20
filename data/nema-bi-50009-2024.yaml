@@ -1,0 +1,54 @@
+---
+id: NEMABI500092024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low Voltage Cartridge Fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: Low Voltage Cartridge Fuses
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/low-voltage-cartridge-fuses
+- type: product_id
+  content: prod_01KJTM50W9Y761B7SX0VAARBJM
+docidentifier:
+- content: NEMA BI 50009-2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-07-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '49'
+  - type: fileSize
+    content: 597 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

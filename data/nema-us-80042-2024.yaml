@@ -1,0 +1,54 @@
+---
+id: NEMAUS800422024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Product Guide for Transformers Connected to Inverters
+  type: title-main
+- language: en
+  script: Latn
+  content: Product Guide for Transformers Connected to Inverters
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/product-guide-for-transformers-connected-to-inverters
+- type: product_id
+  content: prod_01KK234582GJW141FC7A8W8WFR
+docidentifier:
+- content: NEMA US 80042 -2024
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2024-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '16'
+  - type: fileSize
+    content: 1.15 MB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

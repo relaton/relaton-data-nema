@@ -1,0 +1,54 @@
+---
+id: NEMAMS122016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantification and Mapping of Geometric Distortion for Special Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Quantification and Mapping of Geometric Distortion for Special Applications
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/quantification-and-mapping-of-geometric-distortion-for-special-applications
+- type: product_id
+  content: prod_01KJZZR1JB6HRR7HYXTT898771
+docidentifier:
+- content: NEMA MS 12-2016
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2016-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '23'
+  - type: fileSize
+    content: 255 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

@@ -1,0 +1,54 @@
+---
+id: NEMABI500792025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Tray Type Selection
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Tray Type Selection
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/cable-tray-type-selection
+- type: product_id
+  content: prod_01KJB2FFV324Z82833BDCFBXJ8
+docidentifier:
+- content: NEMA BI 50079-2025
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2025-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '6'
+  - type: fileSize
+    content: 233 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

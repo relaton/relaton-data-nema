@@ -1,0 +1,58 @@
+---
+id: C136102023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Locking-Type
+    Photocontrol Devices and Mating Receptacles—Physical and Electrical Interchangeability
+    and Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: American National Standard for Roadway and Area Lighting Equipment—Locking-Type
+    Photocontrol Devices and Mating Receptacles—Physical and Electrical Interchangeability
+    and Testing
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/american-national-standard-for-roadway-and-area-lighting-equipmentlocking-type-photocontrol-devices-and-mating-receptaclesphysical-and-electrical-interchangeability-and-testing
+- type: product_id
+  content: prod_01KJZXSXGBRDX3MJPCHMXTV5TX
+docidentifier:
+- content: C136.10-2023
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2023-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '25'
+  - type: fileSize
+    content: 565 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema

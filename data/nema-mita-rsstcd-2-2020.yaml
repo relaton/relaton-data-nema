@@ -1,0 +1,56 @@
+---
+id: NEMAMITARSSTCD22020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 21 CFR Subchapter J to IEC Comparison Table for Medical X-Ray Imaging Devices
+    Mammography
+  type: title-main
+- language: en
+  script: Latn
+  content: 21 CFR Subchapter J to IEC Comparison Table for Medical X-Ray Imaging Devices
+    Mammography
+  type: main
+source:
+- type: src
+  content: https://www.makeitelectric.store/us/view-details/21-cfr-subchapter-j-to-iec-comparison-table-for-medical-x-ray-imaging-devices-mammography
+- type: product_id
+  content: prod_01KK1RJF60TB88H35ENFCTPK7M
+docidentifier:
+- content: NEMA/MITA RSSTCD 2-2020
+  type: NEMA
+  primary: true
+date:
+- type: published
+  at: '2020-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: National Electrical Manufacturers Association
+    abbreviation:
+      content: NEMA
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+size:
+  value:
+  - type: pages
+    content: '22'
+  - type: fileSize
+    content: 299 KB
+  - type: format
+    content: PDF
+ext:
+  doctype:
+    content: standard
+  flavor: nema
