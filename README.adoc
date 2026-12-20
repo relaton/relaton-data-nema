@@ -30,6 +30,10 @@ such designation.
 `index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Nema::Identifier`)
   index
 
+The first crawl (2026-12-20) wrote 927 records; `index-v2.yaml` carries the
+423 designations `Pubid::Nema` reads, the other 504 being written to `data/`
+and reported but unindexed.
+
 The machine index (manifest and shards) is published on GitHub Pages at
 https://relaton.github.io/relaton-data-nema/. `Relaton::Nema::Bibliography`
 searches it and reads documents from
