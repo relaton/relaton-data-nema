@@ -18,14 +18,6 @@
 - :id:
     _type: pubid:nema:standard
     number: '01000'
-    series: XW
-    year: '2021'
-    affirmation_kind: R
-    affirmation_year: '2026'
-  :file: data/nema-xw-01000-2021-r2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '01000'
     copublishers:
     - body: ANSI
     series: MW
@@ -33,50 +25,12 @@
   :file: data/ansi-nema-mw-01000-2025.yaml
 - :id:
     _type: pubid:nema:standard
-    number: '1'
-    series: PE
-    year: '2012'
+    number: '01000'
+    series: XW
+    year: '2021'
     affirmation_kind: R
-    affirmation_year: '2017'
-  :file: data/nema-pe-1-2012-r2017.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: RV
-    year: '2021'
-  :file: data/nema-rv-1-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: NS
-    year: '2005'
-  :file: data/nema-ns-1-2005.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: VSP
-    year: '2017'
-  :file: data/nema-vsp-1-2017.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: IOTP
-    year: '2018'
-  :file: data/nema-iotp-1-2018.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    copublishers:
-    - body: ANSI
-    series: FI
-    year: '2004'
-  :file: data/ansi-nema-fi-1-2004.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: SM
-    year: '2021'
-  :file: data/nema-sm-1-2021.yaml
+    affirmation_year: '2026'
+  :file: data/nema-xw-01000-2021-r2026.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1'
@@ -89,6 +43,64 @@
 - :id:
     _type: pubid:nema:standard
     number: '1'
+    series: NS
+    year: '2005'
+  :file: data/nema-ns-1-2005.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: FI
+    year: '2004'
+  :file: data/ansi-nema-fi-1-2004.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: SBP
+    year: '2010'
+  :file: data/nema-sbp-1-2010.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: BWCP
+    year: '2017'
+  :file: data/nema-bwcp-1-2017.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: CG
+    year: '2013'
+  :file: data/nema-cg-1-2013.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: IOTP
+    year: '2018'
+  :file: data/nema-iotp-1-2018.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: PE
+    year: '2012'
+    affirmation_kind: R
+    affirmation_year: '2017'
+  :file: data/nema-pe-1-2012-r2017.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: VSP
+    year: '2017'
+  :file: data/nema-vsp-1-2017.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: SM
+    year: '2021'
+  :file: data/nema-sm-1-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
     copublishers:
     - body: ANSI
     series: C12
@@ -98,13 +110,29 @@
 - :id:
     _type: pubid:nema:standard
     number: '1'
-    copublishers:
-    - body: ANSI
-    series: CC
-    year: '2018'
+    series: CB
+    year: '2000'
     affirmation_kind: R
-    affirmation_year: '2023'
-  :file: data/ansi-nema-cc-1-2018-r2023.yaml
+    affirmation_year: '2012'
+  :file: data/nema-cb-1-2000-r2012.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: BC
+    year: '2020'
+  :file: data/nema-bc-1-2020.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: ICS
+    year: '2022'
+  :file: data/nema-ics-1-2022.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: ABP
+    year: '2016'
+  :file: data/nema-abp-1-2016.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1'
@@ -118,10 +146,17 @@
     number: '1'
     copublishers:
     - body: ANSI
-    series: C29
-    series_separator: "."
+    series: CC
     year: '2018'
-  :file: data/ansi-nema-c29-1-2018.yaml
+    affirmation_kind: R
+    affirmation_year: '2023'
+  :file: data/ansi-nema-cc-1-2018-r2023.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: RV
+    year: '2021'
+  :file: data/nema-rv-1-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1'
@@ -133,104 +168,15 @@
 - :id:
     _type: pubid:nema:standard
     number: '1'
-    series: ICS
-    year: '2022'
-  :file: data/nema-ics-1-2022.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: SBP
-    year: '2010'
-  :file: data/nema-sbp-1-2010.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
     series: MGRD
     year: '2016'
   :file: data/nema-mgrd-1-2016.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1'
-    copublishers:
-    - body: ANSI
-    series: C84
-    series_separator: "."
-    year: '2020'
-    affirmation_kind: R
-    affirmation_year: '2025'
-  :file: data/ansi-nema-c84-1-2020-r2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: BWCP
-    year: '2017'
-  :file: data/nema-bwcp-1-2017.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: ABP
-    year: '2016'
-  :file: data/nema-abp-1-2016.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    copublishers:
-    - body: ANSI
-    series: C80
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c80-1-2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: SSL
-    year: '2016'
-  :file: data/nema-ssl-1-2016.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    copublishers:
-    - body: ANSI
-    series: SC
-    year: '2020'
-  :file: data/ansi-nema-sc-1-2020.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
     series: RT
     year: '2014'
   :file: data/nema-rt-1-2014.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: CB
-    year: '2000'
-    affirmation_kind: R
-    affirmation_year: '2012'
-  :file: data/nema-cb-1-2000-r2012.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    copublishers:
-    - body: ANSI
-    series: MG
-    year: '2021'
-  :file: data/ansi-nema-mg-1-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    copublishers:
-    - body: ANSI
-    series: C29
-    series_separator: "."
-    year: '2026'
-  :file: data/ansi-nema-c29-1-2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1'
-    series: CG
-    year: '2013'
-  :file: data/nema-cg-1-2013.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1'
@@ -246,9 +192,69 @@
 - :id:
     _type: pubid:nema:standard
     number: '1'
-    series: BC
+    copublishers:
+    - body: ANSI
+    series: C84
+    series_separator: "."
     year: '2020'
-  :file: data/nema-bc-1-2020.yaml
+    affirmation_kind: R
+    affirmation_year: '2025'
+  :file: data/ansi-nema-c84-1-2020-r2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: SC
+    year: '2020'
+  :file: data/ansi-nema-sc-1-2020.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: C29
+    series_separator: "."
+    year: '2018'
+  :file: data/ansi-nema-c29-1-2018.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    series: SSL
+    year: '2016'
+  :file: data/nema-ssl-1-2016.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: C80
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c80-1-2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: C29
+    series_separator: "."
+    year: '2026'
+  :file: data/ansi-nema-c29-1-2026.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1'
+    copublishers:
+    - body: ANSI
+    series: MG
+    year: '2021'
+  :file: data/ansi-nema-mg-1-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '1.1'
+    series: EWS
+    year: '2016'
+  :file: data/nema-ews-1-1-2016.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1.1'
@@ -257,12 +263,6 @@
     series: PB
     year: '2023'
   :file: data/ansi-nema-pb-1-1-2023.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '1.1'
-    series: EWS
-    year: '2016'
-  :file: data/nema-ews-1-1-2016.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1.2'
@@ -284,18 +284,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '10'
-    copublishers:
-    - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2024'
-  :file: data/ansi-nema-c137-10-2024.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '10'
-    series: MG
-    year: '2017'
-  :file: data/nema-mg-10-2017.yaml
+    series: ABP
+    year: '2015'
+  :file: data/nema-abp-10-2015.yaml
 - :id:
     _type: pubid:nema:standard
     number: '10'
@@ -308,9 +299,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '10'
-    series: ABP
-    year: '2015'
-  :file: data/nema-abp-10-2015.yaml
+    series: MG
+    year: '2017'
+  :file: data/nema-mg-10-2017.yaml
 - :id:
     _type: pubid:nema:standard
     number: '10'
@@ -319,10 +310,19 @@
   :file: data/nema-sb-10-2016.yaml
 - :id:
     _type: pubid:nema:standard
+    number: '10'
+    copublishers:
+    - body: ANSI
+    series: C137
+    series_separator: "."
+    year: '2024'
+  :file: data/ansi-nema-c137-10-2024.yaml
+- :id:
+    _type: pubid:nema:standard
     number: '100'
-    series: BIM
-    year: '2021'
-  :file: data/nema-bim-100-2021.yaml
+    series: IRSC
+    year: '2020'
+  :file: data/nema-irsc-100-2020.yaml
 - :id:
     _type: pubid:nema:standard
     number: '100'
@@ -337,9 +337,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '100'
-    series: IRSC
-    year: '2020'
-  :file: data/nema-irsc-100-2020.yaml
+    series: BIM
+    year: '2021'
+  :file: data/nema-bim-100-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1000'
@@ -551,16 +551,22 @@
     copublishers:
     - body: ANSI
     series: EN
-    year: '2026'
-  :file: data/ansi-nema-en-10250-2026.yaml
+    year: '2024'
+  :file: data/ansi-nema-en-10250-2024.yaml
 - :id:
     _type: pubid:nema:standard
     number: '10250'
     copublishers:
     - body: ANSI
     series: EN
-    year: '2024'
-  :file: data/ansi-nema-en-10250-2024.yaml
+    year: '2026'
+  :file: data/ansi-nema-en-10250-2026.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '11'
+    series: ABP
+    year: '2016'
+  :file: data/nema-abp-11-2016.yaml
 - :id:
     _type: pubid:nema:standard
     number: '11'
@@ -581,10 +587,13 @@
   :file: data/ansi-nema-c29-11-2020.yaml
 - :id:
     _type: pubid:nema:standard
-    number: '11'
-    series: ABP
-    year: '2016'
-  :file: data/nema-abp-11-2016.yaml
+    number: '12'
+    copublishers:
+    - body: ANSI
+    series: C29
+    series_separator: "."
+    year: '2020'
+  :file: data/ansi-nema-c29-12-2020.yaml
 - :id:
     _type: pubid:nema:standard
     number: '12'
@@ -596,30 +605,21 @@
     number: '12'
     copublishers:
     - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2026'
-  :file: data/ansi-nema-c137-12-2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '12'
-    copublishers:
-    - body: ANSI
-    series: C29
-    series_separator: "."
-    year: '2020'
-  :file: data/ansi-nema-c29-12-2020.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '12'
-    copublishers:
-    - body: ANSI
     series: C29
     series_separator: "."
     year: '2020'
     affirmation_kind: R
     affirmation_year: '2026'
   :file: data/ansi-nema-c29-12-2020-r2026.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '12'
+    copublishers:
+    - body: ANSI
+    series: C137
+    series_separator: "."
+    year: '2026'
+  :file: data/ansi-nema-c137-12-2026.yaml
 - :id:
     _type: pubid:nema:standard
     number: '12.1'
@@ -637,6 +637,24 @@
     affirmation_kind: R
     affirmation_year: '2025'
   :file: data/ansi-nema-c82-13-2020-r2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '13'
+    copublishers:
+    - body: ANSI
+    series: C136
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c136-13-2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '13'
+    copublishers:
+    - body: ANSI
+    series: C29
+    series_separator: "."
+    year: '2018'
+  :file: data/ansi-nema-c29-13-2018.yaml
 - :id:
     _type: pubid:nema:standard
     number: '13'
@@ -663,28 +681,13 @@
   :file: data/ansi-nema-c29-13-2026.yaml
 - :id:
     _type: pubid:nema:standard
-    number: '13'
-    copublishers:
-    - body: ANSI
-    series: C29
-    series_separator: "."
-    year: '2018'
-  :file: data/ansi-nema-c29-13-2018.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '13'
+    number: '14'
     copublishers:
     - body: ANSI
     series: C136
     series_separator: "."
     year: '2025'
-  :file: data/ansi-nema-c136-13-2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '14'
-    series: ICS
-    year: '2023'
-  :file: data/nema-ics-14-2023.yaml
+  :file: data/ansi-nema-c136-14-2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '14'
@@ -694,12 +697,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '14'
-    copublishers:
-    - body: ANSI
-    series: C136
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c136-14-2025.yaml
+    series: ICS
+    year: '2023'
+  :file: data/nema-ics-14-2023.yaml
 - :id:
     _type: pubid:nema:standard
     number: '1401'
@@ -714,18 +714,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '15'
-    series: ICS
-    year: '2022'
-  :file: data/nema-ics-15-2022.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '15'
     copublishers:
     - body: ANSI
     series: C136
     series_separator: "."
     year: '2025'
   :file: data/ansi-nema-c136-15-2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '15'
+    series: ICS
+    year: '2022'
+  :file: data/nema-ics-15-2022.yaml
 - :id:
     _type: pubid:nema:standard
     number: '15.1'
@@ -788,12 +788,6 @@
 - :id:
     _type: pubid:nema:standard
     number: '2'
-    series: GD
-    year: '2021'
-  :file: data/nema-gd-2-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '2'
     series: PB
     year: '2011'
   :file: data/nema-pb-2-2011.yaml
@@ -803,6 +797,12 @@
     series: CG
     year: '2004'
   :file: data/nema-cg-2-2004.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '2'
+    series: GD
+    year: '2021'
+  :file: data/nema-gd-2-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '2'
@@ -948,18 +948,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '20'
+    series: ST
+    year: '2021'
+  :file: data/nema-st-20-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '20'
     copublishers:
     - body: ANSI
     series: C136
     series_separator: "."
     year: '2026'
   :file: data/ansi-nema-c136-20-2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '20'
-    series: ST
-    year: '2021'
-  :file: data/nema-st-20-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '20000'
@@ -1122,6 +1122,15 @@
     number: '21'
     copublishers:
     - body: ANSI
+    series: C136
+    series_separator: "."
+    year: '2024'
+  :file: data/ansi-nema-c136-21-2024.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '21'
+    copublishers:
+    - body: ANSI
     series: C12
     series_separator: "."
     year: '2006'
@@ -1130,22 +1139,12 @@
   :file: data/ansi-nema-c12-21-2006-r2023.yaml
 - :id:
     _type: pubid:nema:standard
-    number: '21'
-    copublishers:
-    - body: ANSI
-    series: C136
-    series_separator: "."
-    year: '2024'
-  :file: data/ansi-nema-c136-21-2024.yaml
-- :id:
-    _type: pubid:nema:standard
     number: '22'
-    copublishers:
-    - body: ANSI
-    series: C12
-    series_separator: "."
-    year: '2026'
-  :file: data/ansi-nema-c12-22-2026.yaml
+    series: LSD
+    year: '2001'
+    affirmation_kind: R
+    affirmation_year: '2020'
+  :file: data/nema-lsd-22-2001-r2020.yaml
 - :id:
     _type: pubid:nema:standard
     number: '22'
@@ -1166,11 +1165,12 @@
 - :id:
     _type: pubid:nema:standard
     number: '22'
-    series: LSD
-    year: '2001'
-    affirmation_kind: R
-    affirmation_year: '2020'
-  :file: data/nema-lsd-22-2001-r2020.yaml
+    copublishers:
+    - body: ANSI
+    series: C12
+    series_separator: "."
+    year: '2026'
+  :file: data/ansi-nema-c12-22-2026.yaml
 - :id:
     _type: pubid:nema:standard
     number: '23'
@@ -1217,18 +1217,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '25'
-    series: XR
-    year: '2019'
-  :file: data/nema-xr-25-2019.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '25'
     copublishers:
     - body: ANSI
     series: C136
     series_separator: "."
     year: '2025'
   :file: data/ansi-nema-c136-25-2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '25'
+    series: XR
+    year: '2019'
+  :file: data/nema-xr-25-2019.yaml
 - :id:
     _type: pubid:nema:standard
     number: '26'
@@ -1238,17 +1238,17 @@
 - :id:
     _type: pubid:nema:standard
     number: '27'
+    series: LSD
+    year: '2012'
+  :file: data/nema-lsd-27-2012.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '27'
     series: XR
     year: '2013'
     affirmation_kind: R
     affirmation_year: '2018'
   :file: data/nema-xr-27-2013-r2018.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '27'
-    series: LSD
-    year: '2012'
-  :file: data/nema-lsd-27-2012.yaml
 - :id:
     _type: pubid:nema:standard
     number: '27500'
@@ -1268,23 +1268,38 @@
     number: '3'
     copublishers:
     - body: ANSI
-    series: KS
-    year: '2023'
-  :file: data/ansi-nema-ks-3-2023.yaml
+    series: FI
+    year: '2004'
+  :file: data/ansi-nema-fi-3-2004.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '3'
+    series: ESM
+    year: '2021'
+  :file: data/nema-esm-3-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '3'
+    copublishers:
+    - body: ANSI
+    series: C136
+    series_separator: "."
+    year: '2024'
+  :file: data/ansi-nema-c136-3-2024.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '3'
+    series: BL
+    year: '2013'
+    affirmation_kind: R
+    affirmation_year: '2021'
+  :file: data/nema-bl-3-2013-r2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '3'
     series: SBP
     year: '2017'
   :file: data/nema-sbp-3-2017.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '3'
-    copublishers:
-    - body: ANSI
-    series: FI
-    year: '2004'
-  :file: data/ansi-nema-fi-3-2004.yaml
 - :id:
     _type: pubid:nema:standard
     number: '3'
@@ -1299,29 +1314,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '3'
-    series: ESM
+    series: RV
     year: '2021'
-  :file: data/nema-esm-3-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '3'
-    series: CPSP
-    year: '2019'
-  :file: data/nema-cpsp-3-2019.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '3'
-    series: TC
-    year: '2021'
-  :file: data/nema-tc-3-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '3'
-    series: BL
-    year: '2013'
-    affirmation_kind: R
-    affirmation_year: '2021'
-  :file: data/nema-bl-3-2013-r2021.yaml
+  :file: data/nema-rv-3-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '3'
@@ -1333,18 +1328,23 @@
 - :id:
     _type: pubid:nema:standard
     number: '3'
-    series: RV
+    series: TC
     year: '2021'
-  :file: data/nema-rv-3-2021.yaml
+  :file: data/nema-tc-3-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '3'
     copublishers:
     - body: ANSI
-    series: C136
-    series_separator: "."
-    year: '2024'
-  :file: data/ansi-nema-c136-3-2024.yaml
+    series: KS
+    year: '2023'
+  :file: data/ansi-nema-ks-3-2023.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '3'
+    series: CPSP
+    year: '2019'
+  :file: data/nema-cpsp-3-2019.yaml
 - :id:
     _type: pubid:nema:standard
     number: '30000'
@@ -1678,20 +1678,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '4'
-    copublishers:
-    - body: ANSI
-    series: HP
+    series: CPSP
     year: '2021'
-  :file: data/ansi-nema-hp-4-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '4'
-    copublishers:
-    - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c137-4-2025.yaml
+  :file: data/nema-cpsp-4-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '4'
@@ -1712,6 +1701,14 @@
     number: '4'
     copublishers:
     - body: ANSI
+    series: HP
+    year: '2021'
+  :file: data/ansi-nema-hp-4-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '4'
+    copublishers:
+    - body: ANSI
     series: AB
     year: '2023'
   :file: data/ansi-nema-ab-4-2023.yaml
@@ -1724,15 +1721,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '4'
-    series: ICS
-    year: '2015'
-  :file: data/nema-ics-4-2015.yaml
+    copublishers:
+    - body: ANSI
+    series: C137
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c137-4-2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '4'
-    series: CPSP
-    year: '2021'
-  :file: data/nema-cpsp-4-2021.yaml
+    series: ICS
+    year: '2015'
+  :file: data/nema-ics-4-2015.yaml
 - :id:
     _type: pubid:nema:standard
     number: '40'
@@ -1885,17 +1885,23 @@
 - :id:
     _type: pubid:nema:standard
     number: '5'
-    copublishers:
-    - body: ANSI
-    series: HP
-    year: '2021'
-  :file: data/ansi-nema-hp-5-2021.yaml
+    series: PE
+    year: '1997'
+    affirmation_kind: R
+    affirmation_year: '2003'
+  :file: data/nema-pe-5-1997-r2003.yaml
 - :id:
     _type: pubid:nema:standard
     number: '5'
-    series: MS
-    year: '2018'
-  :file: data/nema-ms-5-2018.yaml
+    series: SBP
+    year: '2015'
+  :file: data/nema-sbp-5-2015.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '5'
+    series: CPSP
+    year: '2023'
+  :file: data/nema-cpsp-5-2023.yaml
 - :id:
     _type: pubid:nema:standard
     number: '5'
@@ -1905,9 +1911,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '5'
-    series: CPSP
-    year: '2023'
-  :file: data/nema-cpsp-5-2023.yaml
+    copublishers:
+    - body: ANSI
+    series: C80
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c80-5-2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '5'
+    series: TS
+    year: '2021'
+  :file: data/nema-ts-5-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '5'
@@ -1922,41 +1937,9 @@
     number: '5'
     copublishers:
     - body: ANSI
-    series: C137
-    series_separator: "."
+    series: HP
     year: '2021'
-    affirmation_kind: R
-    affirmation_year: '2026'
-  :file: data/ansi-nema-c137-5-2021-r2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '5'
-    series: SBP
-    year: '2015'
-  :file: data/nema-sbp-5-2015.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '5'
-    copublishers:
-    - body: ANSI
-    series: C80
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c80-5-2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '5'
-    series: PE
-    year: '1997'
-    affirmation_kind: R
-    affirmation_year: '2003'
-  :file: data/nema-pe-5-1997-r2003.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '5'
-    series: TS
-    year: '2021'
-  :file: data/nema-ts-5-2021.yaml
+  :file: data/ansi-nema-hp-5-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '5'
@@ -1974,13 +1957,21 @@
   :file: data/ansi-nema-c29-5-2022.yaml
 - :id:
     _type: pubid:nema:standard
-    number: '50'
+    number: '5'
+    series: MS
+    year: '2018'
+  :file: data/nema-ms-5-2018.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '5'
     copublishers:
     - body: ANSI
-    series: C78
+    series: C137
     series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c78-50-2025.yaml
+    year: '2021'
+    affirmation_kind: R
+    affirmation_year: '2026'
+  :file: data/ansi-nema-c137-5-2021-r2026.yaml
 - :id:
     _type: pubid:nema:standard
     number: '50'
@@ -1992,6 +1983,15 @@
     affirmation_kind: R
     affirmation_year: '2025'
   :file: data/ansi-nema-c37-50-2018-r2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '50'
+    copublishers:
+    - body: ANSI
+    series: C78
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c78-50-2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '50000'
@@ -2205,21 +2205,21 @@
     number: '54'
     copublishers:
     - body: ANSI
-    series: C37
-    series_separator: "."
-    year: '2024'
-  :file: data/ansi-nema-c37-54-2024.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '54'
-    copublishers:
-    - body: ANSI
     series: C78
     series_separator: "."
     year: '2019'
     affirmation_kind: R
     affirmation_year: '2023'
   :file: data/ansi-nema-c78-54-2019-r2023.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '54'
+    copublishers:
+    - body: ANSI
+    series: C37
+    series_separator: "."
+    year: '2024'
+  :file: data/ansi-nema-c37-54-2024.yaml
 - :id:
     _type: pubid:nema:standard
     number: '55'
@@ -2231,21 +2231,21 @@
     number: '55'
     copublishers:
     - body: ANSI
-    series: C37
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c37-55-2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '55'
-    copublishers:
-    - body: ANSI
     series: C78
     series_separator: "."
     year: '2020'
     affirmation_kind: R
     affirmation_year: '2025'
   :file: data/ansi-nema-c78-55-2020-r2025.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '55'
+    copublishers:
+    - body: ANSI
+    series: C37
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c37-55-2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '55021'
@@ -2266,18 +2266,18 @@
 - :id:
     _type: pubid:nema:standard
     number: '58'
+    series: LSD
+    year: '2021'
+  :file: data/nema-lsd-58-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '58'
     copublishers:
     - body: ANSI
     series: C136
     series_separator: "."
     year: '2025'
   :file: data/ansi-nema-c136-58-2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '58'
-    series: LSD
-    year: '2021'
-  :file: data/nema-lsd-58-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '58'
@@ -2301,9 +2301,48 @@
 - :id:
     _type: pubid:nema:standard
     number: '6'
+    copublishers:
+    - body: ANSI
+    series: HP
+    year: '2021'
+  :file: data/ansi-nema-hp-6-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '6'
+    series: MP
+    year: '2019'
+  :file: data/nema-mp-6-2019.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '6'
     series: ABP
     year: '2015'
   :file: data/nema-abp-6-2015.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '6'
+    series: SSL
+    year: '2010'
+  :file: data/nema-ssl-6-2010.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '6'
+    copublishers:
+    - body: ANSI
+    series: WD
+    year: '2021'
+  :file: data/ansi-nema-wd-6-2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '6'
+    copublishers:
+    - body: ANSI
+    series: C82
+    series_separator: "."
+    year: '2015'
+    affirmation_kind: S
+    affirmation_year: '2025'
+  :file: data/ansi-nema-c82-6-2015-s2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '6'
@@ -2327,36 +2366,6 @@
     number: '6'
     copublishers:
     - body: ANSI
-    series: C82
-    series_separator: "."
-    year: '2015'
-    affirmation_kind: S
-    affirmation_year: '2025'
-  :file: data/ansi-nema-c82-6-2015-s2025.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '6'
-    copublishers:
-    - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2021'
-    affirmation_kind: R
-    affirmation_year: '2026'
-  :file: data/ansi-nema-c137-6-2021-r2026.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '6'
-    copublishers:
-    - body: ANSI
-    series: WD
-    year: '2021'
-  :file: data/ansi-nema-wd-6-2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '6'
-    copublishers:
-    - body: ANSI
     series: C80
     series_separator: "."
     year: '2025'
@@ -2373,23 +2382,14 @@
 - :id:
     _type: pubid:nema:standard
     number: '6'
-    series: MP
-    year: '2019'
-  :file: data/nema-mp-6-2019.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '6'
-    series: SSL
-    year: '2010'
-  :file: data/nema-ssl-6-2010.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '6'
     copublishers:
     - body: ANSI
-    series: HP
+    series: C137
+    series_separator: "."
     year: '2021'
-  :file: data/ansi-nema-hp-6-2021.yaml
+    affirmation_kind: R
+    affirmation_year: '2026'
+  :file: data/ansi-nema-c137-6-2021-r2026.yaml
 - :id:
     _type: pubid:nema:standard
     number: '60'
@@ -2510,9 +2510,14 @@
 - :id:
     _type: pubid:nema:standard
     number: '7'
-    series: PE
-    year: '2018'
-  :file: data/nema-pe-7-2018.yaml
+    copublishers:
+    - body: ANSI
+    series: C137
+    series_separator: "."
+    year: '2020'
+    affirmation_kind: R
+    affirmation_year: '2025'
+  :file: data/ansi-nema-c137-7-2020-r2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '7'
@@ -2522,9 +2527,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '7'
-    series: TC
-    year: '2021'
-  :file: data/nema-tc-7-2021.yaml
+    series: PE
+    year: '2018'
+  :file: data/nema-pe-7-2018.yaml
 - :id:
     _type: pubid:nema:standard
     number: '7'
@@ -2536,14 +2541,9 @@
 - :id:
     _type: pubid:nema:standard
     number: '7'
-    copublishers:
-    - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2020'
-    affirmation_kind: R
-    affirmation_year: '2025'
-  :file: data/ansi-nema-c137-7-2020-r2025.yaml
+    series: TC
+    year: '2021'
+  :file: data/nema-tc-7-2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '7'
@@ -2616,19 +2616,19 @@
 - :id:
     _type: pubid:nema:standard
     number: '73'
-    series: WC
-    year: '2000'
-    affirmation_kind: R
-    affirmation_year: '2023'
-  :file: data/nema-wc-73-2000-r2023.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '73'
     series: LSD
     year: '2015'
     affirmation_kind: R
     affirmation_year: '2021'
   :file: data/nema-lsd-73-2015-r2021.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '73'
+    series: WC
+    year: '2000'
+    affirmation_kind: R
+    affirmation_year: '2023'
+  :file: data/nema-wc-73-2000-r2023.yaml
 - :id:
     _type: pubid:nema:standard
     number: '75'
@@ -2670,12 +2670,15 @@
 - :id:
     _type: pubid:nema:standard
     number: '8'
-    copublishers:
-    - body: ANSI
-    series: C29
-    series_separator: "."
-    year: '2023'
-  :file: data/ansi-nema-c29-8-2023.yaml
+    series: ABP
+    year: '2016'
+  :file: data/nema-abp-8-2016.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '8'
+    series: LL
+    year: '2010'
+  :file: data/nema-ll-8-2010.yaml
 - :id:
     _type: pubid:nema:standard
     number: '8'
@@ -2687,15 +2690,12 @@
 - :id:
     _type: pubid:nema:standard
     number: '8'
-    series: LL
-    year: '2010'
-  :file: data/nema-ll-8-2010.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '8'
-    series: ABP
-    year: '2016'
-  :file: data/nema-abp-8-2016.yaml
+    copublishers:
+    - body: ANSI
+    series: C29
+    series_separator: "."
+    year: '2023'
+  :file: data/ansi-nema-c29-8-2023.yaml
 - :id:
     _type: pubid:nema:standard
     number: '80'
@@ -2972,6 +2972,12 @@
 - :id:
     _type: pubid:nema:standard
     number: '9'
+    series: ABP
+    year: '2015'
+  :file: data/nema-abp-9-2015.yaml
+- :id:
+    _type: pubid:nema:standard
+    number: '9'
     copublishers:
     - body: ANSI
     series: C29
@@ -2983,26 +2989,20 @@
     number: '9'
     copublishers:
     - body: ANSI
-    series: HP
-    year: '2014'
-    affirmation_kind: R
-    affirmation_year: '2021'
-  :file: data/ansi-nema-hp-9-2014-r2021.yaml
-- :id:
-    _type: pubid:nema:standard
-    number: '9'
-    series: ABP
-    year: '2015'
-  :file: data/nema-abp-9-2015.yaml
+    series: C137
+    series_separator: "."
+    year: '2025'
+  :file: data/ansi-nema-c137-9-2025.yaml
 - :id:
     _type: pubid:nema:standard
     number: '9'
     copublishers:
     - body: ANSI
-    series: C137
-    series_separator: "."
-    year: '2025'
-  :file: data/ansi-nema-c137-9-2025.yaml
+    series: HP
+    year: '2014'
+    affirmation_kind: R
+    affirmation_year: '2021'
+  :file: data/ansi-nema-hp-9-2014-r2021.yaml
 - :id:
     _type: pubid:nema:standard
     number: '9'
