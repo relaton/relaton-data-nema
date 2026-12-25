@@ -1,0 +1,2567 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 504,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/ac-10000-2023.yaml",
+        "id": "AC 10000-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 4."
+      },
+      {
+        "file": "data/advanced-manufacturing-standards-roadmap.yaml",
+        "id": "Advanced Manufacturing Standards Roadmap",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/ansi-c119-0-2022.yaml",
+        "id": "ANSI C119.0-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c119-1-2023.yaml",
+        "id": "ANSI C119.1-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c119-4-2022.yaml",
+        "id": "ANSI C119.4-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-19-2021.yaml",
+        "id": "ANSI C12.19-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-20-2015.yaml",
+        "id": "ANSI C12.20-2015",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-22-2012-r2020.yaml",
+        "id": "ANSI C12.22-2012 (R2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-30.yaml",
+        "id": "ANSI C12.30",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-32-2021.yaml",
+        "id": "ANSI C12.32-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-4-1984-r2002-r2011.yaml",
+        "id": "ANSI C12.4-1984 (R2002, R2011)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-5-1978-r2002-r2012.yaml",
+        "id": "ANSI C12.5-1978 (R2002, R2012)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-6-1987-r2002-r2012-r2016.yaml",
+        "id": "ANSI C12.6-1987 (R2002, R2012, R2016)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-7-2022.yaml",
+        "id": "ANSI C12.7-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-9-2014-r2021.yaml",
+        "id": "ANSI C12.9-2014 (R2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-iec-62056-5-3-ed-4.yaml",
+        "id": "ANSI C12 IEC 62056-5-3 ED 4",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-iec-62056-6-1-ed-4.yaml",
+        "id": "ANSI C12 IEC 62056-6-1 ED 4",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-iec-62056-8-20-ed1-0.yaml",
+        "id": "ANSI C12/IEC 62056-8-20 ED1.0",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-iec-62056-8-8-2020-ed-1.yaml",
+        "id": "ANSI C12 IEC 62056-8-8 2020 ED 1",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c12-iec-62056-9-7-ed1-0.yaml",
+        "id": "ANSI C12-IEC 62056-9-7 ED1.0",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-1-2012-r2018-s2022.yaml",
+        "id": "ANSI C136.1-2012 (R2018,S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-11-2011-r2016-s2021.yaml",
+        "id": "ANSI C136.11-2011 (R2016, S2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-16-2019.yaml",
+        "id": "ANSI C136.16-2019",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-17-2005-r2010-s2017.yaml",
+        "id": "ANSI C136.17-2005 (R2010, S2017)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-18-2023.yaml",
+        "id": "ANSI C136.18-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-19-2017-r2022.yaml",
+        "id": "ANSI C136.19-2017 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-20-2012-r2021.yaml",
+        "id": "ANSI C136.20-2012 (R2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-23-2021.yaml",
+        "id": "ANSI C136.23-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-24-2020.yaml",
+        "id": "ANSI C136.24-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-26-2010-r2015-s2020.yaml",
+        "id": "ANSI C136.26-2010 (R2015, S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-27-2021.yaml",
+        "id": "ANSI C136.27-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-28-2006-r2011-s2017.yaml",
+        "id": "ANSI C136.28-2006 (R2011, S2017)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-29-2011-r2018-s2022.yaml",
+        "id": "ANSI C136.29-2011 (R2018, S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-32-2020.yaml",
+        "id": "ANSI C136.32-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-34-2020-r2024.yaml",
+        "id": "ANSI C136.34-2020 (R2024)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-37-2019.yaml",
+        "id": "ANSI C136.37-2019",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-38-2015-r2020.yaml",
+        "id": "ANSI C136.38-2015 (R2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-45-2011-r2016-s2021.yaml",
+        "id": "ANSI C136.45-2011 (R2016, S2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-47-2010-r2015-s2021.yaml",
+        "id": "ANSI C136.47-2010 (R2015, S2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-5-2003-r2013-s2019.yaml",
+        "id": "ANSI C136.5-2003 (R2013, S2019)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-50-2021.yaml",
+        "id": "ANSI C136.50-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-50-2026.yaml",
+        "id": "ANSI C136.50-2026",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-52-2021.yaml",
+        "id": "ANSI C136.52-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-6-2004-r2018-s2022.yaml",
+        "id": "ANSI C136.6-2004 (R2018,S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c136-9-2003-r2018-s2022.yaml",
+        "id": "ANSI C136.9-2003 ( R2018, S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-0-2022.yaml",
+        "id": "ANSI C137.0-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-1-2022.yaml",
+        "id": "ANSI C137.1-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-3-2017-r2022.yaml",
+        "id": "ANSI C137.3-2017 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-5-2021.yaml",
+        "id": "ANSI C137.5-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-6-2021.yaml",
+        "id": "ANSI C137.6-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c137-63103-2021.yaml",
+        "id": "ANSI C137.63103-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c18-2m-part-2-2021.yaml",
+        "id": "ANSI C18.2M, Part 2-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c18-4m-2023.yaml",
+        "id": "ANSI C18.4M-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c18-5m-part-1-2023.yaml",
+        "id": "ANSI C18.5M, Part 1-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c29-11-2020-r2026.yaml",
+        "id": "ANSI C29.11-2020 (R2026)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c29-19-2020-r2026.yaml",
+        "id": "ANSI C29.19-2020 (R2026)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c37-57-2003-r2010.yaml",
+        "id": "ANSI C37.57-2003 (R2010)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c37-85-2020.yaml",
+        "id": "ANSI C37.85-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c62-61-1993.yaml",
+        "id": "ANSI C62.61-1993",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1195-2016-2022.yaml",
+        "id": "ANSI C78.1195-2016 (2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1199-2016-r2022.yaml",
+        "id": "ANSI C78.1199-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1381-1998.yaml",
+        "id": "ANSI C78.1381-1998",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1402-2004-s2018.yaml",
+        "id": "ANSI C78.1402-2004 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1403-1997-s2018.yaml",
+        "id": "ANSI C78.1403-1997 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1406-2004-s2020.yaml",
+        "id": "ANSI C78.1406-2004(S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1408-2004-r2008-r2015-s2020.yaml",
+        "id": "ANSI C78.1408-2004 (R2008, R2015, S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1413-2001.yaml",
+        "id": "ANSI C78.1413-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1417-1997.yaml",
+        "id": "ANSI C78.1417-1997",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1420-2001-s2018.yaml",
+        "id": "ANSI C78.1420-2001 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1421-2002.yaml",
+        "id": "ANSI C78.1421-2002",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1430-1997-s2022.yaml",
+        "id": "ANSI C78.1430-1997 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1431-1997-s2022.yaml",
+        "id": "ANSI C78.1431-1997 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1432-1997-s2018.yaml",
+        "id": "ANSI C78.1432-1997(S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1433-2001-s2018.yaml",
+        "id": "ANSI C78.1433-2001 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1434-2001-s2018.yaml",
+        "id": "ANSI C78.1434-2001 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1435-2002-s2018.yaml",
+        "id": "ANSI C78.1435-2002 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1450-1983-s2018.yaml",
+        "id": "ANSI C78.1450-1983 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1451-2002-s2018.yaml",
+        "id": "ANSI C78.1451-2002 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1452-2004-s2020.yaml",
+        "id": "ANSI C78.1452-2004 (S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1460-2004-s2020.yaml",
+        "id": "ANSI C78.1460-2004 (S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1500-2001.yaml",
+        "id": "ANSI C78.1500-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1501-2016-2022.yaml",
+        "id": "ANSI C78.1501-2016 (2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1503-2001.yaml",
+        "id": "ANSI C78.1503-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1504-2001.yaml",
+        "id": "ANSI C78.1504-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-1505-2001.yaml",
+        "id": "ANSI C78.1505-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-180-2003-s2022.yaml",
+        "id": "ANSI C78.180-2003 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-20-2022.yaml",
+        "id": "ANSI C78.20-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-21-2022.yaml",
+        "id": "ANSI C78.21-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-22-1995-s2018.yaml",
+        "id": "ANSI C78.22-1995 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-23-1995-s2018.yaml",
+        "id": "ANSI C78.23-1995 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-24-2001.yaml",
+        "id": "ANSI C78.24-2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-260-2002-s2018.yaml",
+        "id": "ANSI C78.260-2002 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-261-1977-s2018.yaml",
+        "id": "ANSI C78.261-1977 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-30-1997-s2018.yaml",
+        "id": "ANSI C78.30-1997 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-357-2010.yaml",
+        "id": "ANSI C78.357-2010",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-370-1997-s2018.yaml",
+        "id": "ANSI C78.370-1997 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-374-2015-r2021.yaml",
+        "id": "ANSI C78.374-2015 (R2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-376-2014-r2021.yaml",
+        "id": "ANSI C78.376-2014 (R2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-380-2016-r2022.yaml",
+        "id": "ANSI C78.380-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-381-1961-r2011-s2016.yaml",
+        "id": "ANSI C78.381-1961 (R2011, S2016)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-381-1961-s2026.yaml",
+        "id": "ANSI C78.381-1961 (S2026)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-385-1961-s2016.yaml",
+        "id": "ANSI C78.385-1961 (S2016)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-389-2004-s2018.yaml",
+        "id": "ANSI C78.389-2004 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-390-2006-s2020.yaml",
+        "id": "ANSI C78.390-2006 (S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-391-2004-s2022.yaml",
+        "id": "ANSI C78.391-2004 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-40-2016-r2022.yaml",
+        "id": "ANSI C78.40-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-41-2016.yaml",
+        "id": "ANSI C78.41-2016",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-42-2009-s2022.yaml",
+        "id": "ANSI C78.42-2009 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-43-2022.yaml",
+        "id": "ANSI C78.43-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-44-2016.yaml",
+        "id": "ANSI C78.44-2016",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-45-2016-r2022.yaml",
+        "id": "ANSI C78.45-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-52-2017-r2022.yaml",
+        "id": "ANSI C78.52-2017 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-60360-2002-s2016.yaml",
+        "id": "ANSI C78.60360-2002 (S2016)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-60432-1-2007-s2018.yaml",
+        "id": "ANSI C78.60432:1-2007 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-60432-2-2007-s2018.yaml",
+        "id": "ANSI C78.60432.2-2007 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-60432-3-2007-s2018.yaml",
+        "id": "ANSI C78.60432.3-2007 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-62035-2016-r2022.yaml",
+        "id": "ANSI C78.62035-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-62612-2018-r2023.yaml",
+        "id": "ANSI C78.62612-2018 (R2023)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-62717-2018-r2023.yaml",
+        "id": "ANSI C78.62717-2018 (R2023)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-682-1997-s2022.yaml",
+        "id": "ANSI C78.682-1997 (S2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-81-2016-r2022.yaml",
+        "id": "ANSI C78.81-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-901-2016-r2022.yaml",
+        "id": "ANSI C78.901-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-ll-1256-2003-s2020.yaml",
+        "id": "ANSI C78.LL 1256-2003 (S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-ll-3-2003-s2020.yaml",
+        "id": "ANSI C78.LL 3-2003 (S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c78-ll4-2003-s2018.yaml",
+        "id": "ANSI C78.LL4-2003 (S2018)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c80-3-2020.yaml",
+        "id": "ANSI C80.3-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c81-64-2005-r2014-s2020.yaml",
+        "id": "ANSI C81.64-2005 (R2014, S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-1-2004-r2008-r2015-s2020.yaml",
+        "id": "ANSI C82.1-2004 (R2008, R2015, S2020)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-11-2023.yaml",
+        "id": "ANSI C82.11-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-14-2016-r2022.yaml",
+        "id": "ANSI C82.14-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-15-2021.yaml",
+        "id": "ANSI C82.15-2021",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-17-2017-r2022.yaml",
+        "id": "ANSI C82.17-2017 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-18-2023.yaml",
+        "id": "ANSI C82.18-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-2-2002-r2007-r2016-s2021.yaml",
+        "id": "ANSI C82.2-2002 (R2007, R2016, S2021)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-3-2016-2022.yaml",
+        "id": "ANSI C82.3-2016 (2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-4-2017-r2022.yaml",
+        "id": "ANSI C82.4-2017 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-5-2016-r2022.yaml",
+        "id": "ANSI C82.5-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-1-2020.yaml",
+        "id": "ANSI C82.77-1-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-2-2020.yaml",
+        "id": "ANSI C82.77-2-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-2002.yaml",
+        "id": "ANSI C82.77-2002",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-4-2020.yaml",
+        "id": "ANSI C82.77-4-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-8-2020.yaml",
+        "id": "ANSI C82.77-8-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-77-9-2020.yaml",
+        "id": "ANSI C82.77-9-2020",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-c82-9-2016-r2022.yaml",
+        "id": "ANSI C82.9-2016 (R2022)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-icea-p-54-440-2009-nema-wc-51-2009-r2024.yaml",
+        "id": "ANSI ICEA P-54-440-2009/NEMA WC-51-2009 (R2024)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-icea-t-26-465-nema-wc-54-2023.yaml",
+        "id": "ANSI ICEA T-26-465/NEMA WC 54-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-icea-t-27-581-nema-wc-23053-2025.yaml",
+        "id": "ANSI ICEA T-27-581/NEMA WC 23053-2025",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-iec-60529-2020.yaml",
+        "id": "ANSI/IEC 60529-2020",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 9."
+      },
+      {
+        "file": "data/ansi-iec-60974-8-2009-r2020.yaml",
+        "id": "ANSI/IEC 60974-8-2009 (R2020)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 9."
+      },
+      {
+        "file": "data/ansi-iec-62430-2010.yaml",
+        "id": "ANSI/IEC 62430-2010",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 9."
+      },
+      {
+        "file": "data/ansi-nema-61800-1-2024-edition-2.yaml",
+        "id": "ANSI NEMA 61800-1-2024 Edition 2",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-61800-3-2022.yaml",
+        "id": "ANSI NEMA 61800-3-2022",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-ab-3-2013-r2023.yaml",
+        "id": "ANSI NEMA AB 3 2013 (R2023)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 15."
+      },
+      {
+        "file": "data/ansi-nema-c12-iec-62056-6-2-ed-4.yaml",
+        "id": "ANSI NEMA C12-IEC 62056-6-2 ED 4",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ', '.'] at line 1 char 14."
+      },
+      {
+        "file": "data/ansi-nema-c136-12-2014-r2019-s2024.yaml",
+        "id": "ANSI NEMA C136.12-2014 (R2019, S2024)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 30."
+      },
+      {
+        "file": "data/ansi-nema-c136-49-2021-r2025.yaml",
+        "id": "ANSI NEMA C136.49-2021(R2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 23."
+      },
+      {
+        "file": "data/ansi-nema-c18-1m-part-1-2025.yaml",
+        "id": "ANSI NEMA C18.1M, Part 1-2025",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c18-1m-part-2-2024.yaml",
+        "id": "ANSI NEMA C18.1M Part 2-2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c18-2m-part-1-2025.yaml",
+        "id": "ANSI NEMA C18.2M, Part 1-2025",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c18-2m-part-2-2026.yaml",
+        "id": "ANSI NEMA C18.2M Part 2-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c18-3m-part-1-2024.yaml",
+        "id": "ANSI NEMA C18.3M Part 1-2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c18-3m-part-2-2024.yaml",
+        "id": "ANSI NEMA C18.3M, Part 2-2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-10-2017-r2023.yaml",
+        "id": "ANSI/NEMA C29.10 2017 (R2023)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-c29-2a-2020.yaml",
+        "id": "ANSI/NEMA C29.2A-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-2a-2026.yaml",
+        "id": "ANSI NEMA C29.2A-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-2b-2013-r2023.yaml",
+        "id": "ANSI NEMA C29.2B 2013 (R2023)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-2b-2026.yaml",
+        "id": "ANSI NEMA C29.2B-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-4-2022.yaml",
+        "id": "ANSI/NEMA C29.4 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-c29-7-2015-r2023.yaml",
+        "id": "ANSI NEMA C29.7- 2015 (R2023)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-c78-375a-2014-s2025.yaml",
+        "id": "ANSI NEMA C78.375A-2014 (S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-1-2026.yaml",
+        "id": "ANSI NEMA C82.77-1-2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-10-2024.yaml",
+        "id": "ANSI NEMA C82.77-10-2024",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-3-2025.yaml",
+        "id": "ANSI NEMA C82.77-3-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-5-2023.yaml",
+        "id": "ANSI NEMA C82.77-5-2023",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-6-2023.yaml",
+        "id": "ANSI NEMA C82.77-6-2023",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-7-2025.yaml",
+        "id": "ANSI NEMA C82.77-7-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-c82-77-9-2026.yaml",
+        "id": "ANSI NEMA C82.77-9-2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/ansi-nema-icea-s-75-381-nema-wc-23058-2025.yaml",
+        "id": "ANSI NEMA ICEA S-75-381 NEMA WC 23058-2025",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-1-2019-r2023.yaml",
+        "id": "ANSI/NEMA/IEC 60974-1-2019 (R2023)",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-11-2009-r2020.yaml",
+        "id": "ANSI/NEMA/IEC 60974-11-2009 (R2020)",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-12-2009-r2020.yaml",
+        "id": "ANSI/NEMA/IEC 60974-12-2009 (R2020)",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-2-2021-r2026.yaml",
+        "id": "ANSI NEMA IEC 60974-2-2021 (R2026)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 21."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-2-2021.yaml",
+        "id": "ANSI/NEMA/IEC 60974-2-2021",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-3-2021-r2026.yaml",
+        "id": "ANSI NEMA IEC 60974-3-2021 (R2026)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 21."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-3-2021.yaml",
+        "id": "ANSI/NEMA/IEC 60974-3-2021",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-5-2021-r2026.yaml",
+        "id": "ANSI NEMA IEC 60974-5-2021 (R2026)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 21."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-5-2021.yaml",
+        "id": "ANSI/NEMA/IEC 60974-5-2021",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-6-2019-r2023.yaml",
+        "id": "ANSI/NEMA/IEC 60974-6-2019 (R2023)",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-7-2021-r2026.yaml",
+        "id": "ANSI NEMA IEC 60974-7-2021 (R2026)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 21."
+      },
+      {
+        "file": "data/ansi-nema-iec-60974-7-2021.yaml",
+        "id": "ANSI/NEMA/IEC 60974-7-2021",
+        "error": "Failed to match: expected one of [' '] at line 1 char 10."
+      },
+      {
+        "file": "data/ansi-nema-mw-1000-2023-supplement.yaml",
+        "id": "ANSI NEMA MW 1000-2023 Supplement",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 23."
+      },
+      {
+        "file": "data/ansi-nema-pb-1-1-2023-french.yaml",
+        "id": "ANSI/NEMA PB 1.1-2023 - French",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 22."
+      },
+      {
+        "file": "data/ansi-nema-sg-ic-1-2013.yaml",
+        "id": "ANSI/NEMA SG-IC 1-2013",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 13."
+      },
+      {
+        "file": "data/ansi-nema-sg-iprm-2024.yaml",
+        "id": "ANSI NEMA SG-IPRM 2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 13."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-1-2025.yaml",
+        "id": "ANSI NEMA SM 31000-1-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-2-2025.yaml",
+        "id": "ANSI NEMA SM 31000-2-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-4-2025.yaml",
+        "id": "ANSI NEMA SM 31000-4-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-7-2021.yaml",
+        "id": "ANSI/NEMA SM 31000-7-2021",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-7-2026.yaml",
+        "id": "ANSI NEMA SM 31000-7-2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-sm-31000-9.yaml",
+        "id": "ANSI/NEMA SM 31000-9",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/ansi-nema-wc-23076-2018-r2026.yaml",
+        "id": "ANSI/NEMA WC 23076-2018- (R2026)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 24."
+      },
+      {
+        "file": "data/ansi-nema-wc-23100-icea-s-129-755-2026.yaml",
+        "id": "ANSI/NEMA WC 23100/ICEA S-129-755-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/ansi-nema-wc-57-icea-s-73-532-2021.yaml",
+        "id": "ANSI/NEMA WC 57/ICEA S-73-532-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-wc-61-1992-r2005-r2015-r2020.yaml",
+        "id": "ANSI/NEMA WC 61-1992 (R2005, R2015, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 28."
+      },
+      {
+        "file": "data/ansi-nema-wc-66-icea-s-116-732-r2024.yaml",
+        "id": "ANSI NEMA WC 66/ICEA S-116-732 (R2024)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-wc-70-icea-s-95-658-2021.yaml",
+        "id": "ANSI/NEMA WC 70/ICEA S-95-658-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-wc-71-icea-s-96-659-2014.yaml",
+        "id": "ANSI/NEMA WC 71/ICEA S-96-659-2014",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-wc-74-icea-s-93-639-2022.yaml",
+        "id": "ANSI/NEMA WC 74/ICEA S-93-639-2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/ansi-nema-z535-2-2023.yaml",
+        "id": "ANSI NEMA Z535.2 - 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-z535-4-2023.yaml",
+        "id": "ANSI NEMA Z535.4 -2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-nema-z535-7-2024.yaml",
+        "id": "ANSI NEMA Z535.7 2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 17."
+      },
+      {
+        "file": "data/ansi-z535-1-2022.yaml",
+        "id": "ANSI Z535.1-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-z535-3-2022.yaml",
+        "id": "ANSI Z535.3-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/ansi-z535-5-2022.yaml",
+        "id": "ANSI Z535.5-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 6."
+      },
+      {
+        "file": "data/bs-31002.yaml",
+        "id": "BS 31002",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 4."
+      },
+      {
+        "file": "data/c136-10-2023.yaml",
+        "id": "C136.10-2023",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c136-53-2022.yaml",
+        "id": "C136.53-2022",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c136-56-2022.yaml",
+        "id": "C136.56-2022",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c136-57-2022.yaml",
+        "id": "C136.57-2022",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c78-1407-2004-s2020.yaml",
+        "id": "C78.1407-2004 (S2020)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c78-379-2006-s2020.yaml",
+        "id": "C78.379-2006 (S2020)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/c78-5-2017-r2022.yaml",
+        "id": "C78.5-2017 (R2022)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/electrical-installation-requirements-a-global-perspective.yaml",
+        "id": "Electrical Installation Requirements: A Global Perspective",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/guide-to-preparing-a-design-proposal.yaml",
+        "id": "Guide to Preparing a Design Proposal",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 2."
+      },
+      {
+        "file": "data/ia-10046-2025-previously-position-paper-on-ul-1741-&-ieee-1547-particularly-addressing-regeneration-2014.yaml",
+        "id": "IA 10046-2025 (Previously Position Paper on UL 1741 & IEEE 1547, Particularly Addressing Regeneration-2014)",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 4."
+      },
+      {
+        "file": "data/ls-20018-2023.yaml",
+        "id": "LS 20018-2023",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 4."
+      },
+      {
+        "file": "data/ms-8-2016-r2023.yaml",
+        "id": "MS-8-2016 (R2023)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/', ' '] at line 1 char 3."
+      },
+      {
+        "file": "data/nema-250-2014.yaml",
+        "id": "NEMA 250- 2014",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-5g-1-2020.yaml",
+        "id": "NEMA 5G 1-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 7."
+      },
+      {
+        "file": "data/nema-61800-2-2023.yaml",
+        "id": "NEMA 61800-2-2023",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-1-2013.yaml",
+        "id": "NEMA 62321-1:2013",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-10-2020.yaml",
+        "id": "NEMA 62321-10:2020",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-2-2013.yaml",
+        "id": "NEMA 62321-2:2013",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-3-1-2013.yaml",
+        "id": "NEMA 62321-3-1:2013",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-3-2-2020.yaml",
+        "id": "NEMA 62321-3-2:2020",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-4-2013.yaml",
+        "id": "NEMA 62321-4:2013",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-5-2013.yaml",
+        "id": "NEMA 62321-5:2013",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-6-2015.yaml",
+        "id": "NEMA 62321-6:2015",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-7-1-2015.yaml",
+        "id": "NEMA 62321-7-1:2015",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-7-2-2017.yaml",
+        "id": "NEMA 62321-7-2:2017",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-62321-8-2017.yaml",
+        "id": "NEMA 62321-8:2017",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70016-2026-previously-irsc-100-2020.yaml",
+        "id": "NEMA 70016-2026 Previously (IRSC 100-2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-70017-2026-previously-irsc-101-2020.yaml",
+        "id": "NEMA 70017-2026 Previously (IRSC 101-2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-70901-1-2024.yaml",
+        "id": "NEMA 70901-1-2024",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-10-2026.yaml",
+        "id": "NEMA 70901-10 2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-11-2026.yaml",
+        "id": "NEMA 70901-11 2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-12-2026.yaml",
+        "id": "NEMA 70901-12-2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-2-2024.yaml",
+        "id": "NEMA 70901-2-2024",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-3-2025.yaml",
+        "id": "NEMA 70901-3-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-4-2025.yaml",
+        "id": "NEMA 70901-4-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-5-2025.yaml",
+        "id": "NEMA 70901-5-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-6-2025.yaml",
+        "id": "NEMA 70901-6-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-7-2025.yaml",
+        "id": "NEMA 70901-7-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-70901-9-2026.yaml",
+        "id": "NEMA 70901-9-2026",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-ansi-c136-30-2023.yaml",
+        "id": "NEMA ANSI C136.30-2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-ashrae-p90-1-2019.yaml",
+        "id": "NEMA ASHRAE P90.1-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 13."
+      },
+      {
+        "file": "data/nema-aw-10003-2022.yaml",
+        "id": "NEMA AW 10003 (2022)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-be-p1-2018.yaml",
+        "id": "NEMA BE P1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-bi-50001-–-2022.yaml",
+        "id": "NEMA BI 50001 – 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bi-50004-2026-formerly-fb-1.yaml",
+        "id": "NEMA BI 50004-2026 (Formerly FB 1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50006-2024-formally-rn1.yaml",
+        "id": "NEMA BI-50006 -2024 (Formally RN1)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50012-2023.yaml",
+        "id": "NEMA BI 50012 - 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bi-50014-–-2024.yaml",
+        "id": "NEMA BI 50014 – 2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bi-50016-2024-ve2.yaml",
+        "id": "NEMA BI 50016-2024 (VE2)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50017-2024.yaml",
+        "id": "NEMA BI- 50017- 2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50020-2024-can-wd-ag-1-can.yaml",
+        "id": "NEMA BI-50020-2024-CAN (WD-AG 1 CAN)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50021-2024.yaml",
+        "id": "NEMA BI-50021-2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50022-2024.yaml",
+        "id": "NEMA BI-50022-2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50023-2024-spanish.yaml",
+        "id": "NEMA BI 50023-2024 (Spanish)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-bi-50025-2024.yaml",
+        "id": "NEMA BI-50025-2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50027-2026-previously-spd1-1.yaml",
+        "id": "NEMA BI 50027-2026 (Previously SPD1.1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50028-2025-previously-vsp-1-2017.yaml",
+        "id": "NEMA BI 50028-2025 (Previously VSP 1-2017)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50029-2025-previously-vsp-2-2019.yaml",
+        "id": "NEMA BI 50029-2025 (Previously VSP 2-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50031-formerly-fb-2-20-2026.yaml",
+        "id": "NEMA BI 50031 (formerly FB 2.20) - 2026",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-bi-50032-2025.yaml",
+        "id": "NEMA BI 50032 - 2025",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bi-50035-2025-formerly-eesctg-1.yaml",
+        "id": "NEMA BI 50035-2025 (Formerly EESCTG 1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50036-2025-formerly-os-3.yaml",
+        "id": "NEMA BI 50036-2025 (Formerly OS 3)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50037-2025.yaml",
+        "id": "NEMA BI-50037-2025",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50038-2026.yaml",
+        "id": "NEMA BI 50038 - 2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bi-50045-2021-r2025-previously-cable-ties-application-guide-3-2021.yaml",
+        "id": "NEMA BI 50045-2021(R2025) (Previously Cable Ties Application Guide 3-2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50046-2021-r2025-previously-cable-ties-application-guide-4-2021.yaml",
+        "id": "NEMA BI 50046-2021(R2025) (Previously Cable Ties Application Guide 4 - 2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50047-2021-r2025-previously-cable-ties-application-guide-5-2022.yaml",
+        "id": "NEMA BI 50047-2021(R2025) (Previously Cable Ties Application Guide 5-2022)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50048-2019-r2025-previously-cable-ties-application-guide-6-2019.yaml",
+        "id": "NEMA BI 50048-2019 (R2025) (Previously Cable Ties Application Guide 6-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50052-2025-previously-cb-15000-2020.yaml",
+        "id": "NEMA BI 50052-2025 (Previously CB 15000-2020)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50054-2025-previously-tc-2-2020.yaml",
+        "id": "NEMA BI 50054-2025 (Previously TC 2-2020)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50055-2024.yaml",
+        "id": "NEMA BI-50055 - 2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50056-2014-r2019-s2025.yaml",
+        "id": "NEMA BI 50056-2014 (R2019,S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50057-2014-r2019-s2025.yaml",
+        "id": "NEMA BI 50057-2014 (R2019,S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50058-2014-r2019-s2025.yaml",
+        "id": "NEMA BI 50058-2014 (R2019,S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50060-2021-r2025-previously-ssc-1-2021.yaml",
+        "id": "NEMA BI 50060-2021(R2025) (Previously SSC 1-2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50061-2021-r2025.yaml",
+        "id": "NEMA BI 50061-2021(R2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50063-2025-previously-tc-6-and-8-2020.yaml",
+        "id": "NEMA BI 50063-2025 (Previously TC 6 and 8 - 2020)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50064-2025-previously-tc-7-2021.yaml",
+        "id": "NEMA BI 50064-2025 (Previously TC 7-2021)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50065-2020-r2026-previously-nema-tc-9-2020.yaml",
+        "id": "NEMA BI 50065-2020 (R2026) Previously NEMA TC 9-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50066-2015-r2020-s2025.yaml",
+        "id": "NEMA BI 50066-2015 (R2020, S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50067-2017-r2025.yaml",
+        "id": "NEMA BI 50067-2017(R2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50069-2021-r2025-previously-tcb-3-21.yaml",
+        "id": "NEMA BI 50069-2021 (R2025) (Previously TCB 3-21)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50070-2025-previously-nema-tcb-4-2021.yaml",
+        "id": "NEMA BI 50070-2025 (Previously NEMA TCB 4-2021)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50073-2021-2025-previously-application-guide-vibration-2021.yaml",
+        "id": "NEMA BI 50073- 2021 (2025) (Previously Application Guide Vibration-2021)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-bi-50074-2026-formerly-os-1.yaml",
+        "id": "NEMA BI-50074 - 2026 (Formerly OS 1)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50075-2026-formerly-os-2.yaml",
+        "id": "NEMA BI-50075 - 2026 (Formerly OS 2)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-bi-50076-2025-previously-cable-tray-technical-bulletin-no-1-2019.yaml",
+        "id": "NEMA BI 50076-2025 (Previously Cable Tray Technical Bulletin No.1 - 2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50077-2025-previously-cable-tray-institute-technical-bulletin-no-2-2019.yaml",
+        "id": "NEMA BI 50077-2025 (Previously Cable Tray Institute Technical Bulletin No. 2 - 2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50078-2019-r2025-previously-cable-tray-technical-bulletin-no-3.yaml",
+        "id": "NEMA BI 50078-2019 (R2025) (Previously Cable Tray Technical Bulletin No. 3)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50080-2026-previously-cable-tray-technical-bulletin-no-5-2019.yaml",
+        "id": "NEMA BI 50080-2026 (Previously Cable Tray Technical Bulletin No. 5-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50084-2019-r2025-previously-cable-tray-technical-bulletin-no-9-2019.yaml",
+        "id": "NEMA BI 50084-2019 (R2025) (Previously Cable Tray Technical Bulletin No.9-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50085-2025-previously-cable-tray-technical-bulletin-no-10-2019.yaml",
+        "id": "NEMA BI 50085-2025 (Previously Cable Tray Technical Bulletin No. 10-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50087-2019-r2025-previously-cable-tray-technical-bulletin-no-12-2019.yaml",
+        "id": "NEMA BI 50087-2019(R2025)(Previously Cable Tray Technical Bulletin No. 12-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-bi-50088-2019-r2025-previously-cable-tray-bulletin-no-13-2019.yaml",
+        "id": "NEMA BI 50088-2019 (R2025) (Previously Cable Tray Bulletin No. 13-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50090-2015-r2020-s2025.yaml",
+        "id": "NEMA BI 50090-2015 (R2020,S2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50091-2015-r2020-s2025-previously-tc-14-xw-2015-r2020.yaml",
+        "id": "NEMA BI 50091-2015 (R2020, S2025) (Previously TC 14.XW-2015 (R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-bi-50092-2025-previously-cable-tray-technical-bulletin-no-16.yaml",
+        "id": "NEMA BI 50092-2025 (Previously Cable Tray Technical Bulletin No. 16)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50095-2026-formerly-eesctg-2.yaml",
+        "id": "NEMA BI 50095-2026 (Formerly EESCTG 2)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bi-50101-2026-previously-cb-15001-2022.yaml",
+        "id": "NEMA BI 50101-2026 (Previously CB 15001-2022)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-bms-p1-2019.yaml",
+        "id": "NEMA BMS P1-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-bms-p2-2020.yaml",
+        "id": "NEMA BMS P2-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-bs-30003-2023.yaml",
+        "id": "NEMA BS 30003 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bs-30004-2023.yaml",
+        "id": "NEMA BS 30004 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bs-31035-2023.yaml",
+        "id": "NEMA BS 31035 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bs-31050-2010-r2024.yaml",
+        "id": "NEMA BS 31050 - 2010 (R2024)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-bs-31051-2002-r2024.yaml",
+        "id": "NEMA BS 31051- 2002 (R2024)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-bu-1-1-2005-spanish.yaml",
+        "id": "NEMA BU 1.1-2005 (Spanish)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 20."
+      },
+      {
+        "file": "data/nema-c12-24-tr-2022.yaml",
+        "id": "NEMA C12.24 TR-2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c12-29-tr.yaml",
+        "id": "NEMA C12.29 TR",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c12-31g-tr-2024.yaml",
+        "id": "NEMA C12.31G TR - 2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c12-31g-tr-2026.yaml",
+        "id": "NEMA C12.31G-TR-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c12-34-tr.yaml",
+        "id": "NEMA C12.34 TR",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c12-34a-tr.yaml",
+        "id": "NEMA C12.34A TR",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c137-tr-1-2024.yaml",
+        "id": "NEMA C137 TR 1-2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-c29-14a-2019.yaml",
+        "id": "NEMA C29.14a-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-c29-14b-2021.yaml",
+        "id": "NEMA C29.14b-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 12."
+      },
+      {
+        "file": "data/nema-cs-70018-2026-provisional.yaml",
+        "id": "NEMA CS 70018-2026 (Provisional)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-cttc-p1-2020.yaml",
+        "id": "NEMA CTTC P1-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-db-tr-10118-2026.yaml",
+        "id": "NEMA DB TR 10118-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-dc-10-2009-r2014-2021.yaml",
+        "id": "NEMA DC 10-2009 (R2014, 2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-dc-20-1992-r2003-r2009-r2014-r2022.yaml",
+        "id": "NEMA DC 20-1992 (R2003, R2009, R2014, R2022)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-edm-p1-2019.yaml",
+        "id": "NEMA EDM P1-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-ee-s1-2018.yaml",
+        "id": "NEMA EE S1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-ew-3-1983-r1995-r1999-r2002-r2020.yaml",
+        "id": "NEMA EW 3-1983 (R1995, R1999, R2002, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-fi-2-1992-r1999-r2004.yaml",
+        "id": "NEMA FI 2-1992 (R1999, R2004)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-gd-3-2019-spanish.yaml",
+        "id": "NEMA GD 3-2019 (Spanish)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/nema-gd-4-2020-spanish.yaml",
+        "id": "NEMA GD 4-2020 (Spanish)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 18."
+      },
+      {
+        "file": "data/nema-gfci-p1-2019.yaml",
+        "id": "NEMA GFCI P1-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-gfp-p2-2021.yaml",
+        "id": "NEMA GFP P2-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-gr1.yaml",
+        "id": "NEMA GR1",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ', '.'] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-grid-mod-r1-2018.yaml",
+        "id": "NEMA GRID MOD R1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-hv-80011-2025.yaml",
+        "id": "NEMA HV 80011 2025",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-hv-80036-2016-r2023-formerly-nema-107.yaml",
+        "id": "NEMA HV 80036-2016 (R2023) formerly NEMA 107",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-hv-80045-2025-formerly-hv-3.yaml",
+        "id": "NEMA HV 80045 2025 (Formerly HV 3)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-hvm-s1-2018.yaml",
+        "id": "NEMA HVM S1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-ia-10028-2024-old-ics-2-3.yaml",
+        "id": "NEMA IA 10028-2024 (old ICS 2.3)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10029-2024-old-ics-3-1.yaml",
+        "id": "NEMA IA 10029-2024 (old ICS 3.1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10030-2024-old-ics-6.yaml",
+        "id": "NEMA IA 10030-2024 (old ICS 6)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10031-2024-old-ics-8.yaml",
+        "id": "NEMA IA 10031-2024 (old ICS 8)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10036-2026-old-ics-2.yaml",
+        "id": "NEMA IA 10036-2026 (old ICS 2)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10039-2025-old-ics-5.yaml",
+        "id": "NEMA IA 10039-2025 (old ICS 5)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10042-1-2025.yaml",
+        "id": "NEMA IA 10042-1-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ia-10042-2-2025.yaml",
+        "id": "NEMA IA 10042-2-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ia-10042-3-2024.yaml",
+        "id": "NEMA IA 10042-3-2024",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ia-10042-4-2025.yaml",
+        "id": "NEMA IA 10042-4-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ia-10047-2025-previously-is07-2019.yaml",
+        "id": "NEMA IA 10047-2025 (Previously IS07-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10056-2026-former-ics-2-4.yaml",
+        "id": "NEMA IA 10056-2026 (former ICS 2.4)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10057-2026-former-ics-15-1.yaml",
+        "id": "NEMA IA 10057-2026 (former ICS 15.1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-10065-2026-formerly-ics-1-1.yaml",
+        "id": "NEMA IA 10065-2026 (formerly ICS 1.1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ia-2-7-2005-r2021.yaml",
+        "id": "NEMA IA 2.7-2005  (R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 17."
+      },
+      {
+        "file": "data/nema-ics-1-1-1984-r1988-r1993-r1998-r2003-r2009-r2015-r2020.yaml",
+        "id": "NEMA ICS 1.1-1984 (R1988, R1993, R1998, R2003, R2009, R2015, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 25."
+      },
+      {
+        "file": "data/nema-ics-19-2002-r2007-r2011-r2016-r2021.yaml",
+        "id": "NEMA ICS 19-2002 (R2007, R2011, R2016, R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 24."
+      },
+      {
+        "file": "data/nema-ics-2-2000-r2005-r2020.yaml",
+        "id": "NEMA ICS 2-2000 (R2005, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-ics-2-2002-part-9-r2007-r2013.yaml",
+        "id": "NEMA ICS 2-2002, Part 9 (R2007, R2013)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-ics-61131-1-2005-r2013-2021-formerly-nema-ia-2-1-2005.yaml",
+        "id": "NEMA ICS 61131-1-2005 (R2013, 2021) (Formerly NEMA IA 2.1-2005)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-ics-61131-4-2005-r2013-r2021-formerly-nema-ia-2-4-2005.yaml",
+        "id": "NEMA ICS 61131-4-2005 (R2013, R2021) (Formerly NEMA IA 2.4-2005)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-ics-61800-9-1-2023.yaml",
+        "id": "NEMA ICS 61800-9-1-2023",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-ics-p10-1-2022.yaml",
+        "id": "NEMA ICS P10.1-2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-ics-p10-2-2023.yaml",
+        "id": "NEMA ICS P10.2-2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-ics-p10-3-2022.yaml",
+        "id": "NEMA ICS P10.3-2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-iic-1-v03-2026.yaml",
+        "id": "NEMA IIC 1 v03-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-iic-1-v05-2024.yaml",
+        "id": "NEMA IIC 1 v05-2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-iic-1-v05-2026.yaml",
+        "id": "NEMA IIC 1 v05-2026",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-iot-p2-2019.yaml",
+        "id": "NEMA IOT P2-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-is-10014-2023.yaml",
+        "id": "NEMA IS 10014 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-is-10033-2020-r2025-previously-nema-ics-7-2020.yaml",
+        "id": "NEMA IS 10033-2020 (R2025) (Previously NEMA ICS 7-2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-is-10033-2026-previously-nema-ics-7-2020.yaml",
+        "id": "NEMA IS 10033-2026 (Previously NEMA ICS 7-2020)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-is-10034-2022-r2025-previously-nema-ics-7-1-2022.yaml",
+        "id": "NEMA IS 10034-2022(R2025) (Previously NEMA ICS 7.1-2022)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-is-10035-2021-r2025.yaml",
+        "id": "NEMA IS 10035-2021(R2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-jsc-10410-former-nema-410.yaml",
+        "id": "NEMA  JSC 10410  (former NEMA 410)",
+        "error": "Failed to match: expected one of ['Standard', [\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 6."
+      },
+      {
+        "file": "data/nema-lc-1-2007-r2013-2018.yaml",
+        "id": "NEMA LC 1-2007 (R2013, 2018)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-lc-p1-2019.yaml",
+        "id": "NEMA LC P1-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-ls-20006-2022.yaml",
+        "id": "NEMA LS 20006 - 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-ls-20008-2023.yaml",
+        "id": "NEMA LS 20008 - 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-ls-20009-22.yaml",
+        "id": "NEMA LS 20009-22",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ls-20011-s2022-previously-lsd-14-2012-r2019.yaml",
+        "id": "NEMA LS 20011 S2022 (Previously LSD 14-2012 (R2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-ls-20012-r2022.yaml",
+        "id": "NEMA LS 20012-R2022",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-ls-20014-2022.yaml",
+        "id": "NEMA LS 20014 - 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-ls-20019-2023-previously-lsd-57-2018.yaml",
+        "id": "NEMA LS 20019-2023 (Previously LSD 57-2018)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ls-20020-2023-previously-le-4-2012-r2018.yaml",
+        "id": "NEMA LS 20020-2023 (Previously LE-4-2012 (R2018)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ls-20021-2023-previously-lsd-29-2019.yaml",
+        "id": "NEMA LS 20021-2023 (Previously LSD 29-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-ls-20022-2019-r2023-previously-lsd-21-2019.yaml",
+        "id": "NEMA LS 20022-2019(R2023) (Previously LSD 21-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-ls-20023-2019-r2023-previously-lsd-24-2019.yaml",
+        "id": "NEMA LS 20023-2019(R2023)  (Previously LSD 24-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-ls-20024-2014-r2019-s2023.yaml",
+        "id": "NEMA LS 20024-2014 (R2019, S2023)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-ls-20025-2019-r2023-previously-lsd-40-2019.yaml",
+        "id": "NEMA LS 20025-2019 (R2023) (Previously LSD 40-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-ls-20038-2019-r2025-formerly-lsd-64-2019.yaml",
+        "id": "NEMA LS 20038-2019 (R2025) (formerly LSD-64-2019)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-lscr-pp-1-2015.yaml",
+        "id": "NEMA LSCR-PP 1-2015",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-lsd-1-2003-r2016-s2020.yaml",
+        "id": "NEMA LSD 1-2003 (R2016, S2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-lsd-2-2012-r2016-s2020.yaml",
+        "id": "NEMA LSD 2-2012 (R2016, S2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-lsd-7-1999-r2012-r2016-s2020.yaml",
+        "id": "NEMA LSD 7-1999 (R2012, R2016, S2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-lsd-9-2000-r2011-r2017-s2021.yaml",
+        "id": "NEMA LSD 9-2000 (R2011, R2017, S2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-lsd-t-83-2020.yaml",
+        "id": "NEMA LSD T 83-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-mg-1-2011-condensed.yaml",
+        "id": "NEMA MG 1-2011 Condensed",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-mg-10011-1-2025.yaml",
+        "id": "NEMA MG 10011-1-2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-mg-10062-2026-old-sm-1.yaml",
+        "id": "NEMA MG 10062-2026 (old SM 1)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-mg-3-1974-r1995-r2000-r2006-r2012-r2014-r2021.yaml",
+        "id": "NEMA MG 3-1974 (R1995, R2000, R2006, R2012, R2014, R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-mg-60034-31-2024.yaml",
+        "id": "NEMA MG 60034-31-2024",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-mg-g2-2021.yaml",
+        "id": "NEMA MG G2-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-mg-p1-2020.yaml",
+        "id": "NEMA MG P1-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-mgrd-r2-1-2018.yaml",
+        "id": "NEMA MGRD R2.1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-mgrd-r2-2018.yaml",
+        "id": "NEMA MGRD R2-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-mgrdsp-1-2016-en-espanol.yaml",
+        "id": "NEMA MGRDSP 1-2016 (en Espanol)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-mita-1-2015.yaml",
+        "id": "NEMA/MITA 1-2015",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-mita-2-2019.yaml",
+        "id": "NEMA/MITA 2-2019",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-mita-dd-p1-2019.yaml",
+        "id": "NEMA/MITA DD P1-2019",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-mita-jsc-51500-2023.yaml",
+        "id": "NEMA MITA JSC 51500 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-mita-rsstcd-1-2019.yaml",
+        "id": "NEMA/MITA RSSTCD 1-2019",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-mita-rsstcd-2-2020.yaml",
+        "id": "NEMA/MITA RSSTCD 2-2020",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-mita-wp-1-2017.yaml",
+        "id": "NEMA/MITA WP 1-2017",
+        "error": "Failed to match: expected one of [' '] at line 1 char 5."
+      },
+      {
+        "file": "data/nema-ms-1-2008-r2014-r2020.yaml",
+        "id": "NEMA MS 1-2008 (R2014, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-ms-2-2008-r2014-r2020.yaml",
+        "id": "NEMA MS 2-2008 (R2014, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-ms-3-2008-r2014-r2020.yaml",
+        "id": "NEMA MS 3-2008 (R2014, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-ms-6-2008-r2014-r2020.yaml",
+        "id": "NEMA MS 6-2008 (R2014, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-ms-9-2008-r2014-r2020.yaml",
+        "id": "NEMA MS 9-2008 (R2014, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-mw-10032-r2024-old-mw-765.yaml",
+        "id": "NEMA MW 10032 (R2024) (old MW 765)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-mw-10060-2026-old-mw-750.yaml",
+        "id": "NEMA MW 10060-2026 (old MW 750)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-mw-780-2005-r2011-r2016-r2022.yaml",
+        "id": "NEMA MW 780-2005 (R2011 R2016 R2022)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 24."
+      },
+      {
+        "file": "data/nema-nu-1-2023.yaml",
+        "id": "NEMA NU 1 - 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-pb-1-1-2002-en-espanol.yaml",
+        "id": "NEMA PB 1.1-2002 (en Espanol)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-sb-50-2021-spanish.yaml",
+        "id": "NEMA SB 50-2021 SPANISH",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-sem-s1-2018.yaml",
+        "id": "NEMA SEM S1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-sg-80037-2025-formerly-sg-10.yaml",
+        "id": "NEMA SG 80037- 2025 (Formerly SG 10)",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-sg-80040-2024.yaml",
+        "id": "NEMA SG 80040 2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-ssl-7a-2015-r2021.yaml",
+        "id": "NEMA SSL 7A-2015 (R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-tf-1-1993-r2000-r2005.yaml",
+        "id": "NEMA TF 1-1993 (R2000, R2005)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-ts-40001-1989-r2000-r2005-r2010-r2019-r2025.yaml",
+        "id": "NEMA TS 40001-1989 (R2000, R2005, R2010, R2019, R2025)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 26."
+      },
+      {
+        "file": "data/nema-us-80023-2022.yaml",
+        "id": "NEMA US 80023 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-us-80024-2022.yaml",
+        "id": "NEMA US 80024 2022",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-us-80027-2023.yaml",
+        "id": "NEMA US 80027 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-us-80028-2023.yaml",
+        "id": "NEMA US 80028 2023",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-us-80042-2024.yaml",
+        "id": "NEMA US 80042 -2024",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 14."
+      },
+      {
+        "file": "data/nema-us-80058-2024-formerly-rr-p1-2019.yaml",
+        "id": "NEMA US 80058-2024 (Formerly RR P1-2019 )",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-us-80059-2024-formerly-utn-p1-2019.yaml",
+        "id": "NEMA US 80059-2024 (Formerly UTN P1-2019)",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 21."
+      },
+      {
+        "file": "data/nema-us-80062-2025.yaml",
+        "id": "NEMA US-80062-2025",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-us-80063-2025.yaml",
+        "id": "NEMA US 80063- 2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-us-80065-2025-formerly-vt-p1-2018.yaml",
+        "id": "NEMA US-80065-2025 (Formerly VT-P1-2018)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/nema-us-80074-2025.yaml",
+        "id": "NEMA US 80074- 2025",
+        "error": "Failed to match: expected one of ['19', '20'] at line 1 char 15."
+      },
+      {
+        "file": "data/nema-us-g-111-2021.yaml",
+        "id": "NEMA US G 111-2021",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-user-guide.yaml",
+        "id": "NEMA USER GUIDE",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-ute-s1-2018.yaml",
+        "id": "NEMA UTE S1-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-uv-p2-2018.yaml",
+        "id": "NEMA UV P2-2018",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 9."
+      },
+      {
+        "file": "data/nema-ve-1-2017-español.yaml",
+        "id": "NEMA VE 1 2017-ESPAÑOL",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-vsp-p2-2019.yaml",
+        "id": "NEMA VSP P2-2019",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-vsp-p3-2020.yaml",
+        "id": "NEMA VSP P3-2020",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/nema-wc-23004-2024-revision-of-wc-56-1986-r2018.yaml",
+        "id": "NEMA WC 23004-2024 Revision of WC 56-1986 (R2018)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-wc-26-eemac-201-2008.yaml",
+        "id": "NEMA WC 26/EEMAC 201-2008",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', ':', ' ('] at line 1 char 11."
+      },
+      {
+        "file": "data/nema-wc-62-1992-r1999-r2004-r2021.yaml",
+        "id": "NEMA WC 62-1992 (R1999, R2004, R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-wc-65-1995-r2003-r2015-r2022.yaml",
+        "id": "NEMA WC 65-1995 (R2003, R2015, R2022)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-wc-72-1999-r2004-r2015-r2020.yaml",
+        "id": "NEMA WC 72-1999 (R2004, R2015, R2020)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-wd-50094-8-2025.yaml",
+        "id": "NEMA WD 50094 (8) -2025",
+        "error": "Failed to match: expected one of ['RA', 'R', 'S'] at line 1 char 16."
+      },
+      {
+        "file": "data/nema-wd-50102-2011-r2026-formerly-wd-7.yaml",
+        "id": "NEMA WD 50102-2011(R2026) formerly WD 7",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ' ('] at line 1 char 19."
+      },
+      {
+        "file": "data/nema-wd-7-2011-r2016-r2021.yaml",
+        "id": "NEMA WD 7-2011 (R2016, R2021)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 22."
+      },
+      {
+        "file": "data/nema-xr-15-1991-r1996-r2001.yaml",
+        "id": "NEMA XR 15-1991 (R1996, R2001)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-xr-16-1991-r1996-r2001.yaml",
+        "id": "NEMA XR 16-1991 (R1996, R2001)",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ')'] at line 1 char 23."
+      },
+      {
+        "file": "data/nema-xr-28-2018-r2023.yaml",
+        "id": "NEMA XR-28-2018 (R2023)",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], ' ', '.'] at line 1 char 8."
+      },
+      {
+        "file": "data/ntcip-1102-2004.yaml",
+        "id": "NTCIP 1102:2004",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1103-v03.yaml",
+        "id": "NTCIP 1103 v03",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1104-v01.yaml",
+        "id": "NTCIP 1104 v01",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1201-v03.yaml",
+        "id": "NTCIP 1201 v03",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1202-v03.yaml",
+        "id": "NTCIP 1202 v03",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1203-v03.yaml",
+        "id": "NTCIP 1203 v03",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1204-v04-26b.yaml",
+        "id": "NTCIP 1204 v04.26b",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1205-2001.yaml",
+        "id": "NTCIP 1205:2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1206-2005.yaml",
+        "id": "NTCIP 1206:2005",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1207-v02.yaml",
+        "id": "NTCIP 1207 v02",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1208-2005.yaml",
+        "id": "NTCIP 1208:2005",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1209-v02.yaml",
+        "id": "NTCIP 1209 v02",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1210-v01.yaml",
+        "id": "NTCIP 1210 v01",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1211-v02.yaml",
+        "id": "NTCIP 1211 v02",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-1213.yaml",
+        "id": "NTCIP 1213",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2101-2001.yaml",
+        "id": "NTCIP 2101:2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2102-2003.yaml",
+        "id": "NTCIP 2102:2003",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2103-v02.yaml",
+        "id": "NTCIP 2103 v02",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2104-2003.yaml",
+        "id": "NTCIP 2104:2003",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2201-2003.yaml",
+        "id": "NTCIP 2201:2003",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2202-2001.yaml",
+        "id": "NTCIP 2202:2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2302-2001.yaml",
+        "id": "NTCIP 2302:2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2303-2001.yaml",
+        "id": "NTCIP 2303:2001",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2304-2002.yaml",
+        "id": "NTCIP 2304:2002",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-2306-v01.yaml",
+        "id": "NTCIP 2306 v01",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-8004-v02.yaml",
+        "id": "NTCIP 8004 v02",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-8005-v01.yaml",
+        "id": "NTCIP 8005 v01",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-8007-v01.yaml",
+        "id": "NTCIP 8007 v01",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/ntcip-9014-v01-20.yaml",
+        "id": "NTCIP 9014 v01.20",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 7."
+      },
+      {
+        "file": "data/us-80021-2022.yaml",
+        "id": "US 80021-2022",
+        "error": "Failed to match: expected one of ['NEMA'] at line 1 char 4."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [
+    "unindexed"
+  ],
+  "started_at": "2026-12-25T20:04:24+00:00",
+  "finished_at": "2026-12-25T20:04:37+00:00",
+  "duration_seconds": 13.654,
+  "version": 1,
+  "dataset": "nema",
+  "repository": "relaton/relaton-data-nema",
+  "run_id": "51840613754",
+  "source_revision": "49a18e73a80079267d5ec88e40f636449059ceca",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
