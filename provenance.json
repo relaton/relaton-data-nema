@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-nema",
   "workflow": "Crawler",
-  "run_id": "52617723803",
+  "run_id": "52837617599",
   "run_attempt": "1",
-  "source_revision": "08815bc4b152ff39c6b02564411fe0920f23562d",
+  "source_revision": "26980ae43d6bf58a0bb273521a0721bb642ceb1f",
   "crawler": "bundle exec relaton-fetch nema",
-  "crawled_at": "2026-12-29T21:30:16Z"
+  "crawled_at": "2026-12-30T20:52:57Z"
 }
