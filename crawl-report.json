@@ -2526,14 +2526,14 @@
   "lists_truncated": [
     "unindexed"
   ],
-  "started_at": "2026-12-30T20:52:45+00:00",
-  "finished_at": "2026-12-30T20:52:57+00:00",
-  "duration_seconds": 11.521,
+  "started_at": "2026-12-31T21:00:52+00:00",
+  "finished_at": "2026-12-31T21:01:05+00:00",
+  "duration_seconds": 12.438,
   "version": 1,
   "dataset": "nema",
   "repository": "relaton/relaton-data-nema",
-  "run_id": "52837617599",
-  "source_revision": "26980ae43d6bf58a0bb273521a0721bb642ceb1f",
+  "run_id": "53037459083",
+  "source_revision": "880ad4e1276e151c558e3cb45e380568a3bd13d4",
   "options": {
     "output": ".",
     "limit": null,
